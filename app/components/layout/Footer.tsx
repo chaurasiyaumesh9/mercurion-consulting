@@ -10,23 +10,23 @@ export function Footer() {
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Services</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/services/angular-migration-modernization" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Angular Migration & Modernization
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                  SuiteCommerce Advanced Development
                 </Link>
               </li>
               <li>
-                <Link href="/services/enterprise-angular-development" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Enterprise Angular Development
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                  SuiteScript Development
                 </Link>
               </li>
               <li>
-                <Link href="/services/frontend-performance-optimization" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Frontend Performance Optimization
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                  NetSuite System Integrations
                 </Link>
               </li>
               <li>
-                <Link href="/services/frontend-delivery-enablement" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Frontend Delivery & Enablement
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                  Angular Frontend Engineering
                 </Link>
               </li>
             </ul>
@@ -37,17 +37,17 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/blogs" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Angular Consulting Insights Blog
+                  NetSuite Consulting Insights
                 </Link>
               </li>
               <li>
                 <Link href="/#professional-projects" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Professional Project Case Studies
+                  NetSuite Case Studies
                 </Link>
               </li>
               <li>
-                <Link href="/hire-angular-consultant" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  Hire an Angular Consultant
+                <Link href="/#contact" className="text-slate-400 hover:text-slate-200 transition-colors">
+                  Hire a NetSuite Consultant
                 </Link>
               </li>
             </ul>

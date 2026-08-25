@@ -2,7 +2,6 @@ import dynamic from "next/dynamic";
 import { Navigation } from "./components/layout/Navigation";
 import { Footer } from "./components/layout/Footer";
 import HeroSection from "./components/sections/HeroSection";
-import { Expertise } from "./components/sections/Expertise";
 import { ConsultingServices } from "./components/sections/ConsultingServices";
 
 const ProfessionalProjects = dynamic(
@@ -37,7 +36,6 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       <Navigation />
       <HeroSection />
-      <Expertise />
       <ConsultingServices />
       <ProfessionalProjects />
       <ConsultingApproach />

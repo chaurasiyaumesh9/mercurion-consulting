@@ -4,15 +4,12 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Contact Angular Consultant | Free Consultation - Mercurion Consulting",
+    "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
   description:
-    "Contact Umesh Chaurasiya for Angular consulting services. Get expert help with Angular migration, performance optimization, and enterprise development. Free initial consultation for qualified projects.",
+    "Contact Umesh Chaurasiya for NetSuite SuiteCommerce Advanced development, SuiteScript automation, and eCommerce integration consulting.",
 
   keywords: [
-    "Contact Angular Consultant",
-    "Hire Angular Developer",
-    "Angular Consulting Enquiry",
-    "Angular Expert Contact",
+    "Contact NetSuite Consultant", "Hire SuiteCommerce Developer", "SuiteScript Consulting Enquiry", "NetSuite Technical Consultant",
   ],
 
   alternates: {
@@ -20,25 +17,25 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Contact Angular Consultant | Free Consultation",
+    title: "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
     description:
-      "Get expert Angular consulting help. Contact for migration, performance optimization, and enterprise development services.",
+      "Get expert NetSuite, SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting help.",
     url: "https://mercurionconsulting.com/contact",
     images: [
       {
         url: "https://mercurionconsulting.com/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Contact Umesh Chaurasiya - Angular Consultant",
+        alt: "Contact Umesh Chaurasiya - NetSuite Consultant",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Contact Angular Consultant | Free Consultation",
+    title: "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
     description:
-      "Expert Angular consulting services. Get help with migration, performance, and enterprise development.",
+      "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
     images: ["https://mercurionconsulting.com/og-image.webp"],
   },
 };

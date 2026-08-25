@@ -1,159 +1,29 @@
-import { Award, Check, CheckCircle } from "lucide-react";
+import { Check } from "lucide-react";
+
+const projects = [
+  { title: "Inventory Validation for Product, Cart & Checkout", industry: "Specialty Retail & B2B Wholesale", problem: "Prevent overselling by validating inventory consistently across PDP, cart, and checkout journeys.", solution: "Implemented SuiteCommerce Advanced inventory rules for a specialty retail storefront and its companion wholesale site.", technologies: ["SuiteCommerce Advanced", "SuiteScript", "Scriptable Cart"] },
+  { title: "Preorder and Backorder Fulfillment Configuration", industry: "Retail eCommerce", problem: "Ensure mixed carts containing preorder and in-stock products fulfill accurately without manual order intervention.", solution: "Built configurable preorder and backorder logic that separates preordered items from in-stock items at checkout.", technologies: ["SuiteCommerce Advanced", "SuiteScript", "Checkout Customization"] },
+  { title: "Real-Time ShipHawk Checkout Rates", industry: "High-Volume Specialty Retail", problem: "Provide accurate carrier rates during checkout for a high-volume storefront.", solution: "Integrated ShipHawk through a Scriptable Cart implementation and SuiteCommerce extension for real-time shipping calculation.", technologies: ["ShipHawk", "Scriptable Cart", "SuiteCommerce Extension"] },
+  { title: "B2B and B2C Storefront Access Segregation", industry: "Retail & Wholesale eCommerce", problem: "Prevent retail customers from entering wholesale storefronts and wholesale users from accessing retail-only experiences.", solution: "Implemented role-based login and storefront access rules across separate B2B and B2C SuiteCommerce experiences.", technologies: ["SuiteCommerce Advanced", "SuiteScript", "Customer Roles"] },
+  { title: "Checkout Address Intelligence", industry: "eCommerce Delivery Operations", problem: "Reduce failed deliveries caused by incomplete or inaccurate customer-entered shipping addresses.", solution: "Added Google Autocomplete and Google address validation to the SuiteCommerce checkout address flow.", technologies: ["Google Places API", "SuiteCommerce Advanced", "JavaScript"] },
+  { title: "Post-Purchase Marketing and One-Click Reorders", industry: "Customer Retention eCommerce", problem: "Turn past purchases into frictionless reorder journeys from lifecycle marketing campaigns.", solution: "Connected Mailchimp marketing automation and generated reorder links from historical NetSuite sales orders.", technologies: ["Mailchimp", "SuiteScript", "NetSuite Sales Orders"] },
+  { title: "Storefront Lazy Loading Optimization", industry: "Digital Commerce", problem: "Improve shopping and category page performance without compromising product discovery.", solution: "Introduced lazy-loading patterns for SuiteCommerce shopping and category pages to reduce initial page work.", technologies: ["SuiteCommerce Advanced", "Performance Optimization", "JavaScript"] },
+  { title: "Large Marketplace Order-Splitting Automation", industry: "Global Logistics & Freight", problem: "Break oversized marketplace-channel sales orders into fulfillable child orders at scale.", solution: "Automated a multi-order workflow that splits large sales orders into child orders for downstream fulfillment.", technologies: ["SuiteScript", "Map/Reduce", "Order Management"] },
+  { title: "Matrix Item Storefront Implementation", industry: "eCommerce Catalog Management", problem: "Make complex product variations easier to manage and shop across the eCommerce catalog.", solution: "Implemented matrix-item support to improve product variation handling and storefront efficiency.", technologies: ["SuiteCommerce Advanced", "NetSuite Items", "PDP"] },
+  { title: "Self-Service Order Cancellation", industry: "SuiteCommerce Customer Experience", problem: "Give eligible customers a way to cancel orders without creating unnecessary service-team workload.", solution: "Added a controlled self-service cancellation option to the SuiteCommerce storefront.", technologies: ["SuiteCommerce Advanced", "SuiteScript", "Sales Orders"] },
+  { title: "Checkout Financing and Payment Gateway Integration", industry: "eCommerce Payments", problem: "Support financing and alternative payment options within the checkout journey.", solution: "Integrated financing and payment-gateway workflows into the SuiteCommerce checkout flow.", technologies: ["SuiteCommerce Advanced", "Payment Gateway", "Checkout"] },
+  { title: "Affiliate Marketing Program Implementation", industry: "eCommerce Growth", problem: "Enable attribution and operational support for an affiliate marketing program.", solution: "Implemented affiliate-program capabilities aligned to the storefront and NetSuite business workflow.", technologies: ["SuiteCommerce Advanced", "NetSuite", "Marketing Automation"] },
+  { title: "reCAPTCHA v3 Login Protection", industry: "eCommerce Security", problem: "Reduce bot activity and fraudulent login attempts without adding high-friction user challenges.", solution: "Integrated Google reCAPTCHA v3 into the storefront login experience for bot and fraud protection.", technologies: ["Google reCAPTCHA v3", "SuiteCommerce Advanced", "Login"] },
+  { title: "Rules-Based Free Shipping", industry: "Checkout Promotions", problem: "Apply free-shipping eligibility accurately for different customers, locations, order values, and products.", solution: "Configured shipping rules based on customer address, cart subtotal, and specific cart items.", technologies: ["SuiteCommerce Advanced", "Scriptable Cart", "Shipping Rules"] },
+  { title: "Configurable Product Accessories", industry: "Product Detail Page Experience", problem: "Help shoppers select compatible optional accessories while viewing a primary product.", solution: "Added configurable optional accessory selection to product detail pages.", technologies: ["SuiteCommerce Advanced", "PDP", "Product Configuration"] },
+  { title: "Deal of the Day Header Promotion", industry: "eCommerce Merchandising", problem: "Create a visible, reusable way to surface time-sensitive promotions across the storefront.", solution: "Implemented a Deal of the Day promotional ribbon in the site header.", technologies: ["SuiteCommerce Advanced", "Theme Development", "Merchandising"] },
+  { title: "Back-in-Stock Email Subscription", industry: "eCommerce Customer Retention", problem: "Capture demand and re-engage customers when unavailable products return to inventory.", solution: "Added back-in-stock email subscription functionality for out-of-stock products.", technologies: ["SuiteCommerce Advanced", "Email Automation", "Inventory"] },
+  { title: "Gift-With-Purchase Promotion Logic", industry: "eCommerce Promotions", problem: "Automate promotional free-item eligibility for customers who meet order thresholds.", solution: "Built gift-with-purchase logic that adds a promotional item when qualifying cart conditions are met.", technologies: ["SuiteScript", "SuiteCommerce Advanced", "Promotions"] },
+  { title: "Customer and Project Address Synchronization", industry: "NetSuite Record Automation", problem: "Keep customer address books aligned with the addresses stored on linked project records.", solution: "Automated address synchronization between customer and project records in NetSuite.", technologies: ["SuiteScript", "NetSuite Records", "Automation"] },
+  { title: "WooCommerce–NetSuite Data Synchronization", industry: "eCommerce Systems Integration", problem: "Keep WooCommerce and NetSuite data dependable across connected commerce operations.", solution: "Implemented WooCommerce–NetSuite data synchronization through Celigo iPaaS.", technologies: ["Celigo", "WooCommerce", "NetSuite"] },
+];
+const stack = ["SuiteScript 2.x", "SuiteFlow", "SuiteBuilder", "SuiteTalk", "SuiteQL", "SuiteCommerce Advanced", "Celigo", "ShipHawk", "Mailchimp", "Angular", "TypeScript", "RxJS", "NgRx", "Git"];
 
 export function ProfessionalProjects() {
-  const projects = [
-    {
-      title: "Enterprise Tax and Compliance Management Platform",
-      industry: "Financial Services / Tax Compliance",
-      challenge:
-        "Enterprise tax workflow platform built on legacy monolithic Angular architecture experienced performance degradation during peak filing cycles and increasing maintenance overhead across multiple feature teams.",
-      solution: [
-        "Implemented performance-focused frontend architecture improvements including lazy loading strategy refinement, optimized change detection patterns, and modular feature restructuring.",
-        "Supported modernization of core UI workflows to improve scalability and maintainability across distributed engineering teams.",
-      ],
-      results: [
-        "Bundle size reduced by ~15-20% across core modules",
-        "Time to interactive improved across high-traffic workflows",
-        "Improved system stability during peak seasonal load cycles",
-        "Reduced frontend defect rates through standardized module structure",
-      ],
-      technologies: ["Angular 14", "NgRx", "RxJS", "AgGrid", "Rest APIs"],
-    },
-    {
-      title: "Enterprise Ecommerce Platform Modernization",
-      industry: "Retail and Ecommerce (B2C)",
-      challenge:
-        "Legacy AngularJS storefront and internal admin workflows were slowing feature delivery and creating technical debt across product teams.",
-      solution: [
-        "Supported phased migration to modern Angular architecture using incremental module upgrades and hybrid routing strategies.",
-        "Contributed to frontend performance improvements and improved developer workflow efficiency across multi-team environment.",
-      ],
-      results: [
-        "Migration executed with minimal customer-facing downtime",
-        "Frontend deployment cycle improved significantly",
-        "Developer productivity improved across shared UI modules",
-        "Reduced maintenance overhead across legacy components",
-      ],
-      technologies: ["AngularJS", "Angular 2", "Rest APIs", "Bootstrap", "Webpack"],
-    },
-    {
-      title: "High Traffic Angular Commerce Frontend Performance Optimization",
-      industry: "Digital Commerce (B2B)",
-      challenge:
-        "Frontend performance bottlenecks affecting conversion funnel performance and mobile user experience under high concurrent traffic.",
-      solution: [
-        "Implemented caching strategy improvements, rendering optimization, and Core Web Vitals improvement initiatives across checkout and product discovery workflows.",
-      ],
-      results: [
-        "LCP improved significantly across key user journeys",
-        "Improved frontend response consistency under peak load",
-        "Measurable improvements in mobile performance scoring",
-        "Conversion funnel latency reduced across checkout flow",
-      ],
-      technologies: ["Angular 8", "Rest APIs", "RxJS", "Webpack"],
-    },
-  ];
-
-  return (
-    <section
-      id="professional-projects"
-      aria-labelledby="professional-projects-heading"
-      className="bg-slate-50 py-14 md:py-20 scroll-mt-24"
-    >
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
-        <div className="text-center mb-12">
-          <h2 id="professional-projects-heading" className="text-3xl sm:text-4xl text-slate-900 mb-4">
-            Professional Projects
-          </h2>
-          <p className="text-lg text-slate-600">
-            Real-world examples of how I&apos;ve helped organizations transform frontend engineering
-            and deliver measurable outcomes
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
-          {projects.map((project) => (
-            <article
-              key={project.title}
-              itemScope
-              itemType="https://schema.org/CreativeWork"
-              className="bg-white rounded-lg shadow-sm border border-slate-200 p-6 md:p-8 hover:shadow-md transition-shadow"
-            >
-              <header className="mb-4">
-                <h3 itemProp="name" className="text-xl text-slate-900 mb-2">
-                  {project.title}
-                </h3>
-                <p itemProp="about" className="text-blue-700 font-medium">
-                  {project.industry}
-                </p>
-              </header>
-
-              <div className="h-px bg-linear-to-r from-transparent via-slate-300 to-transparent my-4" />
-
-              <div className="space-y-4">
-                <div>
-                  <h4 className="text-slate-900 mb-2">Challenge</h4>
-                  <p itemProp="abstract" className="text-slate-700 text-[1rem]">
-                    {project.challenge}
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="text-slate-900 mb-2">Solution</h4>
-                  <ul className="space-y-1">
-                    {project.solution.map((item) => (
-                      <li key={item} className="flex items-start gap-2 leading-relaxed">
-                        <span className="text-slate-700">
-                            <Check className="w-4 h-4 shrink-0 mt-0.75" />
-                        </span>
-                        <span className="text-slate-700 text-[1rem]">
-                            {item}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div>
-                  <h4 className="text-slate-900 mb-2">Business Impact</h4>
-                  <ul className="grid sm:grid-cols-1 gap-2">
-                    {project.results.map((result) => (
-                      <li key={result} className="flex items-start gap-2 leading-relaxed">
-                        <span className="text-slate-700">
-                            <Check className="w-4 h-4 shrink-0 mt-0.75" />
-                        </span>
-                        <span className="text-slate-700 text-[1rem]">
-                            {result}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div>
-                  <h4 className="text-slate-900 mb-2">Technologies Used</h4>
-                  <ul className="flex flex-wrap gap-2">
-                    {project.technologies.map((tech) => (
-                      <li
-                        key={tech}
-                        itemProp="keywords"
-                        className="px-3 py-1 bg-slate-100 border border-slate-300 rounded-full text-sm text-slate-700"
-                      >
-                        {tech}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
-
-        <p className="text-sm mt-8 text-slate-400">
-          Professional projects reflect technical contributions across enterprise teams while respecting
-          client confidentiality and proprietary implementation details.
-        </p>
-      </div>
-    </section>
-  );
+  return <section id="professional-projects" aria-labelledby="professional-projects-heading" className="bg-slate-50 py-14 md:py-20 scroll-mt-24"><div className="max-w-7xl mx-auto px-6 md:px-8"><div className="text-center mb-12"><h2 id="professional-projects-heading" className="text-3xl sm:text-4xl text-slate-900 mb-4">Featured NetSuite Case Studies</h2><p className="text-lg text-slate-600">Production SuiteCommerce and SuiteScript delivery across retail, wholesale, logistics, and customer-retention workflows.</p></div><div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">{projects.map((project) => <article key={project.title} itemScope itemType="https://schema.org/CreativeWork" className="bg-white rounded-lg shadow-sm border border-slate-200 p-6 md:p-8 hover:shadow-md transition-shadow"><header className="mb-4"><h3 itemProp="name" className="text-xl text-slate-900 mb-2">{project.title}</h3><p itemProp="about" className="text-blue-700 font-medium">{project.industry}</p></header><div className="h-px bg-linear-to-r from-transparent via-slate-300 to-transparent my-4" /><div className="space-y-4"><div><h4 className="text-slate-900 mb-2">Problem</h4><p itemProp="abstract" className="text-slate-700 text-[1rem]">{project.problem}</p></div><div><h4 className="text-slate-900 mb-2">Solution</h4><p className="flex items-start gap-2 text-slate-700 text-[1rem]"><Check className="w-4 h-4 shrink-0 mt-0.75" />{project.solution}</p></div><div><h4 className="text-slate-900 mb-2">Technology</h4><ul className="flex flex-wrap gap-2">{project.technologies.map((tech) => <li key={tech} itemProp="keywords" className="px-3 py-1 bg-slate-100 border border-slate-300 rounded-full text-sm text-slate-700">{tech}</li>)}</ul></div></div></article>)}</div><div className="mt-14 text-center"><h3 className="text-2xl text-slate-900 mb-5">NetSuite Technical Stack</h3><ul className="flex flex-wrap justify-center gap-2">{stack.map((tech) => <li key={tech} className="px-3 py-1.5 bg-white border border-slate-300 rounded-full text-sm text-slate-700">{tech}</li>)}</ul></div><p className="text-sm mt-8 text-slate-400">Case studies describe production contributions while protecting client confidentiality and proprietary implementation details.</p></div></section>;
 }

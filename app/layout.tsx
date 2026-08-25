@@ -21,18 +21,12 @@ const openSans = Open_Sans({
 
 export const metadata: Metadata = {
   title:
-    "Hire Angular Consultant | Trusted by Fortune 500 for Migration & Performance | Free Audit",
+    "NetSuite SuiteCommerce & SuiteScript Consultant | eCommerce Development",
 
   description:
-    "Award-winning Angular consultant helping Fortune 500 companies migrate legacy apps, boost performance 40%+, and scale enterprise platforms. 500+ successful projects. Free consultation.",
+    "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 6+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
   keywords: [
-    "Angular Consultant",
-    "Hire Angular Developer",
-    "Angular Migration Expert",
-    "Enterprise Angular Architect",
-    "Frontend Performance Optimization",
-    "AngularJS Migration Consultant",
-    "Remote Angular Consultant",
+    "NetSuite Consultant", "NetSuite Developer", "SuiteCommerce Advanced Developer", "SuiteCommerce Consultant", "SuiteScript Developer", "SuiteScript Consultant", "NetSuite Technical Consultant", "Celigo Integration Consultant", "NetSuite Integration Developer", "eCommerce Consultant",
   ],
   authors: [{ name: "Umesh Chaurasiya" }],
   creator: "Umesh Chaurasiya",
@@ -53,25 +47,25 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://mercurionconsulting.com",
     title:
-      "Senior Angular Consultant | Enterprise Frontend Performance Specialist",
+      "NetSuite SuiteCommerce & SuiteScript Consultant",
     description:
-      "Helping enterprises modernize Angular applications, improve performance, and scale frontend platforms.",
+      "Production SuiteCommerce Advanced, SuiteScript, integration, and eCommerce consulting.",
     siteName: "Mercurion Consulting",
     images: [
       {
         url: "https://mercurionconsulting.com/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Umesh Chaurasiya - Senior Angular Consultant",
+        alt: "Umesh Chaurasiya - NetSuite SuiteCommerce Consultant",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "Senior Angular Consultant | Enterprise Frontend & Performance Engineering",
+      "NetSuite SuiteCommerce & SuiteScript Consultant",
     description:
-      "Angular migration, performance optimization, and enterprise frontend architecture consulting.",
+      "SuiteCommerce Advanced development, SuiteScript automation, and NetSuite integrations.",
     images: ["https://mercurionconsulting.com/og-image.webp"],
   },
   alternates: {

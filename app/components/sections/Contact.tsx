@@ -11,8 +11,8 @@ export function Contact() {
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl text-slate-300 mb-4">Start a Conversation</h2>
           <p className="text-lg text-slate-200">
-            Whether you need help with a specific project or want to explore how I can help
-            transform your digital presence, I&apos;d love to hear from you.
+            Discuss your SuiteCommerce storefront, SuiteScript automation, NetSuite integration,
+            or eCommerce delivery requirements.
           </p>
         </div>
 
@@ -21,8 +21,8 @@ export function Contact() {
             <div>
               <h3 className="text-2xl text-slate-300 mb-6">Get in Touch</h3>
               <p className="text-slate-300 text-lg leading-relaxed mb-8">
-                I&apos;m currently available for freelance work and consulting projects. Let&apos;s
-                discuss how I can help you achieve your goals.
+                I&apos;m available for NetSuite technical consulting and contract engagements. Let&apos;s
+                discuss the business workflow, integration, or storefront challenge you need to solve.
               </p>
             </div>
 

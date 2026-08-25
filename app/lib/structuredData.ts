@@ -4,7 +4,7 @@ export const personStructuredData = {
   name: "Umesh Chaurasiya",
   url: "https://mercurionconsulting.com",
   image: "https://mercurionconsulting.com/umesh-profile.webp",
-  jobTitle: "Senior Angular Consultant & Enterprise Frontend Engineer",
+  jobTitle: "NetSuite SuiteCommerce & SuiteScript Technical Consultant",
   worksFor: {
     "@type": "Organization",
     name: "Mercurion Consulting",
@@ -14,15 +14,7 @@ export const personStructuredData = {
     "https://github.com/chaurasiyaumesh9",
   ],
   knowsAbout: [
-    "Angular",
-    "Angular Architecture",
-    "Enterprise Frontend Engineering",
-    "Frontend Performance Optimization",
-    "Angular Migration",
-    "Frontend Platform Engineering",
-    "Web Performance Engineering",
-    "Core Web Vitals Optimization",
-    "Enterprise Web Applications",
+    "NetSuite", "SuiteCommerce Advanced", "SuiteScript 2.x", "SuiteScript", "Celigo", "SuiteTalk", "SuiteQL", "eCommerce Integrations",
   ],
 };
 
@@ -35,7 +27,7 @@ export const localBusinessStructuredData = {
   logo: "https://mercurionconsulting.com/logo.webp",
   image: "https://mercurionconsulting.com/og-image.webp",
   description:
-    "Mercurion Consulting is a remote-first Angular consulting firm specializing in AngularJS to Angular 18 migration, enterprise Angular architecture, and performance optimization for financial services and SaaS platforms.",
+    "Mercurion Consulting provides remote NetSuite technical consulting, SuiteCommerce Advanced development, SuiteScript automation, and eCommerce integrations for growing brands.",
   telephone: "+91-840-790-7092",
   priceRange: "$$$$",
 
@@ -63,21 +55,11 @@ export const localBusinessStructuredData = {
   },
 
   serviceType: [
-    "Angular Migration Services",
-    "Enterprise Angular Development",
-    "Frontend Performance Optimization",
-    "Angular Consulting Services"
+    "SuiteCommerce Advanced Development", "SuiteScript Development", "NetSuite Integration Services", "NetSuite Technical Consulting"
   ],
 
   knowsAbout: [
-    "Angular 18",
-    "AngularJS Migration",
-    "Enterprise Angular Architecture",
-    "Frontend Performance Optimization",
-    "NgRx",
-    "RxJS",
-    "Tailwind CSS",
-    "Core Web Vitals"
+    "NetSuite", "SuiteCommerce Advanced", "SuiteScript 2.x", "SuiteFlow", "SuiteBuilder", "SuiteTalk", "SuiteQL", "Celigo"
   ],
 
   openingHoursSpecification: {
@@ -95,7 +77,7 @@ export const organizationStructuredData = {
   url: "https://mercurionconsulting.com",
   logo: "https://mercurionconsulting.com/logo.webp", // Add a logo file
   description:
-    "Enterprise Angular consulting services including modernization, migration, performance optimization, and frontend platform engineering.",
+    "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
   founder: {
     "@type": "Person",
     name: "Umesh Chaurasiya",
@@ -117,7 +99,7 @@ export const serviceStructuredData = {
   logo: "https://mercurionconsulting.com/favicon.ico",
   image: "https://mercurionconsulting.com/umesh-profile.webp",
   description:
-    "Enterprise Angular consulting services including modernization, migration, performance optimization, and frontend platform engineering.",
+    "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
   founder: {
     "@type": "Person",
     name: "Umesh Chaurasiya",
@@ -125,52 +107,48 @@ export const serviceStructuredData = {
   areaServed: "Worldwide",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Angular Consulting Services",
+    name: "NetSuite Consulting Services",
     itemListElement: [
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Angular Migration & Modernization Consulting",
+          name: "SuiteCommerce Advanced Development",
           description:
-            "Expert AngularJS to Angular migration and enterprise Angular upgrade services",
+            "Storefront customization, themes, extensions, checkout work, and SuiteCommerce version upgrades.",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Angular Performance Optimization Consulting",
+          name: "SuiteScript Development",
           description:
-            "Core Web Vitals optimization and runtime performance improvements for Angular applications",
+            "SuiteScript 2.x automation using Map/Reduce, Scheduled, Suitelet, User Event, Client, and Scriptable Cart scripts.",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Enterprise Angular Development Consulting",
+          name: "NetSuite System Integrations",
           description:
-            "Large-scale Angular application architecture and development consulting",
+            "Celigo, ShipHawk, Mailchimp, WooCommerce, REST, and SOAP integration delivery.",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Frontend Delivery Enablement",
+          name: "eCommerce Frontend Engineering",
           description:
-            "Frontend platform engineering and team enablement services",
+            "Complementary frontend development for NetSuite-connected storefront and internal-tool teams.",
         },
       },
     ],
   },
   serviceType: [
-    "Angular Consulting",
-    "Frontend Performance Optimization",
-    "Angular Migration",
-    "Enterprise Frontend Architecture Consulting",
-    "Frontend Modernization Consulting",
+    "NetSuite Technical Consulting", "SuiteCommerce Advanced Development", "SuiteScript Development", "NetSuite Integration Consulting",
   ],
 };
 
@@ -180,26 +158,26 @@ export const faqStructuredData = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Can you be hired as a remote Angular consultant?",
+      name: "Can you be hired as a remote NetSuite consultant?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. I work with global teams as a remote Senior Angular Consultant and enterprise frontend performance specialist. I have experience working with distributed teams across different time zones and can seamlessly integrate into your development workflow.",
+        text: "Yes. I work with global teams as a remote NetSuite SuiteCommerce and SuiteScript consultant, collaborating directly across time zones and delivery workflows.",
       },
     },
     {
       "@type": "Question",
-      name: "Do you provide Angular migration consulting?",
+      name: "Do you provide SuiteCommerce Advanced development?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. I specialize in AngularJS to Angular migration, legacy frontend modernization, and enterprise Angular platform upgrades. I help organizations safely migrate their applications with minimal business disruption using proven incremental migration strategies.",
+        text: "Yes. I deliver SuiteCommerce storefront customization, checkout and cart workflows, themes, extensions, performance improvements, and version upgrades.",
       },
     },
     {
       "@type": "Question",
-      name: "Do you support enterprise Angular performance optimization?",
+      name: "Do you build NetSuite integrations and automation?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. I help improve Core Web Vitals, bundle size optimization, rendering performance, and runtime stability for enterprise Angular applications. This includes profiling, identifying bottlenecks, and implementing performance best practices.",
+        text: "Yes. I build SuiteScript automation and integrations with tools such as Celigo, ShipHawk, Mailchimp, WooCommerce, and REST/SOAP APIs.",
       },
     },
     {
@@ -249,7 +227,7 @@ export const getServicePageSchema = (
   provider: {
     "@type": "Person",
     name: "Umesh Chaurasiya",
-    jobTitle: "Senior Angular Consultant",
+    jobTitle: "NetSuite SuiteCommerce & SuiteScript Consultant",
   },
   areaServed: "Worldwide",
   availableChannel: {

@@ -14,7 +14,7 @@ export default function NotFound() {
 
         <div className="mt-8 space-y-3">
           <p className="text-slate-700 font-medium">
-            Looking for Angular consulting services?
+            Looking for NetSuite consulting services?
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
@@ -25,10 +25,10 @@ export default function NotFound() {
               Go to Homepage
             </Link>
             <Link
-              href="/hire-angular-consultant"
+              href="/#contact"
               className="px-6 py-3 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition"
             >
-              Hire Angular Consultant
+              Hire a NetSuite Consultant
             </Link>
           </div>
         </div>
@@ -39,40 +39,40 @@ export default function NotFound() {
           </h3>
           <div className="grid sm:grid-cols-2 gap-3 text-left max-w-lg mx-auto">
             <Link
-              href="/services/angular-migration-modernization"
+              href="/#services"
               className="p-4 border rounded-lg hover:border-blue-600 hover:bg-blue-50 transition"
             >
               <div className="font-medium text-slate-900">
-                Angular Migration
+                SuiteCommerce Development
               </div>
               <div className="text-sm text-slate-600">
-                AngularJS to Angular upgrades
+                Storefront customization and version upgrades
               </div>
             </Link>
             <Link
-              href="/services/frontend-performance-optimization"
+              href="/#services"
               className="p-4 border rounded-lg hover:border-blue-600 hover:bg-blue-50 transition"
             >
               <div className="font-medium text-slate-900">
                 Performance Optimization
               </div>
               <div className="text-sm text-slate-600">
-                Core Web Vitals improvements
+                Storefront performance optimization
               </div>
             </Link>
             <Link
-              href="/services/enterprise-angular-development"
+              href="/#services"
               className="p-4 border rounded-lg hover:border-blue-600 hover:bg-blue-50 transition"
             >
               <div className="font-medium text-slate-900">
                 Enterprise Development
               </div>
               <div className="text-sm text-slate-600">
-                Large-scale Angular apps
+                SuiteScript automation and integrations
               </div>
             </Link>
             <Link
-              href="/services/frontend-delivery-enablement"
+              href="/#services"
               className="p-4 border rounded-lg hover:border-blue-600 hover:bg-blue-50 transition"
             >
               <div className="font-medium text-slate-900">
