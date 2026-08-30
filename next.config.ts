@@ -10,46 +10,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/hire-angular-consultant/:path*",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/hire-angular-consultant",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/hire-angular-consultant-usa",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/hire-angular-consultant-uk",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/hire-angular-consultant-europe",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/remote-angular-consultant",
-        destination: "/#contact",
-        permanent: true,
-      },
-      {
-        source: "/blogs/:path*",
-        destination: "/",
-        permanent: true,
-      },
-      {
-        source: "/blogs",
-        destination: "/",
-        permanent: true,
-      },
-      {
         source: "/:path*",
         has: [
           {

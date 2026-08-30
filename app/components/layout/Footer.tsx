@@ -36,11 +36,6 @@ export function Footer() {
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Resources</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/blogs" className="text-slate-400 hover:text-slate-200 transition-colors">
-                  NetSuite Consulting Insights
-                </Link>
-              </li>
-              <li>
                 <Link href="/#professional-projects" className="text-slate-400 hover:text-slate-200 transition-colors">
                   NetSuite Case Studies
                 </Link>
