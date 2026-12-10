@@ -1,4 +1,5 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import { TrackedLink } from "../analytics/TrackedLink";
 import ContactForm from "../forms/ContactForm";
 
 export function Contact() {
@@ -31,21 +32,28 @@ export function Contact() {
                 <div className="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mr-4 shrink-0">
                   <Mail size={24} />
                 </div>
-                <a
+                <TrackedLink
                   href="mailto:contact@mercurionconsulting.com"
-                  className="text-slate-300 hover:text-blue-400 transition-colors"
+                  eventName="email_click"
+                  eventParams={{ link_location: "contact_section" }}
+                  className="text-slate-300 hover:text-blue-400 transition-colors inline-flex items-center min-h-11 py-2"
                 >
                   contact@mercurionconsulting.com
-                </a>
+                </TrackedLink>
               </div>
 
               <div className="flex items-center">
                 <div className="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mr-4 shrink-0">
                   <Phone size={24} />
                 </div>
-                <a href="tel:+918707907092" className="text-slate-300 hover:text-blue-400 transition-colors">
+                <TrackedLink
+                  href="tel:+918407907092"
+                  eventName="phone_click"
+                  eventParams={{ link_location: "contact_section" }}
+                  className="text-slate-300 hover:text-blue-400 transition-colors inline-flex items-center min-h-11 py-2"
+                >
                   +91-8407907092
-                </a>
+                </TrackedLink>
               </div>
 
               <div className="flex items-center">

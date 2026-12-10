@@ -1,5 +1,6 @@
 import { Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
+import { TrackedLink } from "../analytics/TrackedLink";
 
 export function Footer() {
   return (
@@ -8,24 +9,24 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-10">
           <div>
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-0 text-sm">
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   SuiteCommerce Advanced Development
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   SuiteScript Development
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   NetSuite System Integrations
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   Angular Frontend Engineering
                 </Link>
               </li>
@@ -34,14 +35,14 @@ export function Footer() {
 
           <div>
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Resources</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-0 text-sm">
               <li>
-                <Link href="/#professional-projects" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#professional-projects" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   NetSuite Case Studies
                 </Link>
               </li>
               <li>
-                <Link href="/#contact" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#contact" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   Hire a NetSuite Consultant
                 </Link>
               </li>
@@ -50,19 +51,19 @@ export function Footer() {
 
           <div>
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Company</h4>
-            <ul className="space-y-2 text-sm">
+            <ul className="space-y-0 text-sm">
               <li>
-                <Link href="/#about" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#about" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   About Mercurion Consulting
                 </Link>
               </li>
               <li>
-                <Link href="/#approach" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/#approach" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   Technical Delivery Approach
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-slate-400 hover:text-slate-200 transition-colors">
+                <Link href="/contact" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
                   Contact & Consultation
                 </Link>
               </li>
@@ -71,19 +72,21 @@ export function Footer() {
 
           <div>
             <h4 className="text-slate-200 text-sm font-semibold mb-4">Connect</h4>
-            <div className="flex items-center gap-6">
-              <a
+            <div className="flex items-center gap-2">
+              <TrackedLink
                 href="mailto:contact@mercurionconsulting.com"
-                className="text-gray-400 hover:text-blue-400 transition-colors"
+                eventName="email_click"
+                eventParams={{ link_location: "footer_social" }}
+                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
                 aria-label="Email"
               >
                 <Mail size={20} />
-              </a>
+              </TrackedLink>
               <a
                 href="https://www.linkedin.com/in/uc1990/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-blue-400 transition-colors"
+                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
                 aria-label="LinkedIn"
               >
                 <Linkedin size={20} />
@@ -92,7 +95,7 @@ export function Footer() {
                 href="https://github.com/chaurasiyaumesh9"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-blue-400 transition-colors"
+                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
                 aria-label="GitHub"
               >
                 <Github size={20} />
@@ -104,15 +107,17 @@ export function Footer() {
         <div className="border-t border-slate-800 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm">© 2026 Mercurion Consulting. All rights reserved.</p>
           <div className="flex items-center gap-4 text-sm">
-            <Link href="/sitemap.xml" className="text-slate-400 hover:text-slate-200 transition-colors">
+            <Link href="/sitemap.xml" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 px-1">
               Sitemap
             </Link>
-            <a
+            <TrackedLink
               href="mailto:contact@mercurionconsulting.com"
-              className="text-slate-400 hover:text-slate-200 transition-colors"
+              eventName="email_click"
+              eventParams={{ link_location: "footer_bottom" }}
+              className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 px-1"
             >
               contact@mercurionconsulting.com
-            </a>
+            </TrackedLink>
           </div>
         </div>
       </div>

@@ -33,7 +33,7 @@ export function Navigation() {
           <Link
             href="/"
             onClick={handleLogoClick}
-            className="text-slate-300 text-lg tracking-tight"
+            className="text-slate-300 text-lg tracking-tight inline-flex items-center min-h-11"
           >
             <span className="block md:hidden">Mercurion Consulting</span>
           </Link>
@@ -53,7 +53,7 @@ export function Navigation() {
           <button
             type="button"
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="md:hidden text-slate-300 hover:text-white"
+            className="md:hidden text-slate-300 hover:text-white min-w-11 min-h-11 inline-flex items-center justify-center -mr-2"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
@@ -69,7 +69,7 @@ export function Navigation() {
                   key={item.label}
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="text-slate-300 hover:text-white transition-colors py-2"
+                  className="text-slate-300 hover:text-white transition-colors min-h-11 inline-flex items-center"
                 >
                   {item.label}
                 </a>

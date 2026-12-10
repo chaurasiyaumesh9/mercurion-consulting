@@ -3,6 +3,11 @@ import { Navigation } from "./components/layout/Navigation";
 import { Footer } from "./components/layout/Footer";
 import HeroSection from "./components/sections/HeroSection";
 import { ConsultingServices } from "./components/sections/ConsultingServices";
+import {
+  organizationStructuredData,
+  personStructuredData,
+  professionalServiceStructuredData,
+} from "./lib/structuredData";
 
 const ProfessionalProjects = dynamic(
   () =>
@@ -34,12 +39,32 @@ const Contact = dynamic(
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(organizationStructuredData),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(personStructuredData),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(professionalServiceStructuredData),
+        }}
+      />
       <Navigation />
-      <HeroSection />
-      <ConsultingServices />
-      <ProfessionalProjects />
-      <ConsultingApproach />
-      <Contact />
+      <main>
+        <HeroSection />
+        <ConsultingServices />
+        <ProfessionalProjects />
+        <ConsultingApproach />
+        <Contact />
+      </main>
       <Footer />
     </div>
   );

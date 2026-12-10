@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle, Mail, Paperclip, Phone, Send } from "lucide-react";
+import { pushDataLayerEvent } from "@/app/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -89,6 +90,11 @@ export default function ContactForm() {
       });
 
       if (!res.ok) throw new Error("Failed");
+
+      pushDataLayerEvent("contact_form_submit", {
+        form_name: "contact_form",
+        page_path: window.location.pathname,
+      });
 
       setStatus("success");
       setForm(INITIAL_FORM);

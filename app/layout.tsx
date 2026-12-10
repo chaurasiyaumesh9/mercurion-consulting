@@ -1,13 +1,6 @@
 import type { Metadata } from "next";
 import { Open_Sans } from "next/font/google";
 import "./globals.css";
-import {
-  faqStructuredData,
-  personStructuredData,
-  serviceStructuredData,
-  organizationStructuredData,
-  localBusinessStructuredData
-} from "./lib/structuredData";
 import Script from "next/script";
 import { BackToTop } from "./components/ui/BackToTop";
 import { Analytics } from '@vercel/analytics/react';
@@ -20,8 +13,7 @@ const openSans = Open_Sans({
 });
 
 export const metadata: Metadata = {
-  title:
-    "NetSuite SuiteCommerce & SuiteScript Consultant | eCommerce Development",
+  title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
 
   description:
     "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 6+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
@@ -46,8 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://mercurionconsulting.com",
-    title:
-      "NetSuite SuiteCommerce & SuiteScript Consultant",
+    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
       "Production SuiteCommerce Advanced, SuiteScript, integration, and eCommerce consulting.",
     siteName: "Mercurion Consulting",
@@ -62,8 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "NetSuite SuiteCommerce & SuiteScript Consultant",
+    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
       "SuiteCommerce Advanced development, SuiteScript automation, and NetSuite integrations.",
     images: ["https://mercurionconsulting.com/og-image.webp"],
@@ -84,40 +74,6 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(personStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(serviceStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqStructuredData),
-          }}
-        />
         {process.env.NODE_ENV === "production" && (
             <Script
                 id="gtm-script"
