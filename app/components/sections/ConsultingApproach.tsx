@@ -31,7 +31,7 @@ const whyMercurionPoints = [
   {
     title: "Direct Client Collaboration",
     description:
-      "We work directly with US clients across requirements, development, releases, and production support, with Umesh leading teams of 3–4 developers and keeping stakeholder communication clear.",
+      "We work directly with US clients across requirements, development, releases and production support. Umesh has led teams of 3-4 developers and keeps stakeholder communication clear.",
   },
 ];
 

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: "https://mercurionconsulting.com/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Contact Umesh Chaurasiya - NetSuite Consultant",
+        alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
       },
     ],
   },
@@ -36,7 +36,12 @@ export const metadata: Metadata = {
     title: "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
     description:
       "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
-    images: ["https://mercurionconsulting.com/og-image.webp"],
+    images: [
+      {
+        url: "https://mercurionconsulting.com/og-image.webp",
+        alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
+      },
+    ],
   },
 };
 
