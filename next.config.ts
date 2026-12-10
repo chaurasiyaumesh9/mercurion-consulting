@@ -1,14 +1,22 @@
 import type { NextConfig } from "next";
 
+const legacyServiceRedirects = [
+  "/services",
+  "/services/angular-migration-modernization",
+  "/services/enterprise-angular-development",
+  "/services/frontend-delivery-enablement",
+  "/services/frontend-performance-optimization",
+].map((source) => ({
+  source,
+  destination: "/#services",
+  permanent: true,
+}));
+
 const nextConfig: NextConfig = {
   // Redirect all HTTP traffic to HTTPS
   async redirects() {
     return [
-      {
-        source: "/services/:path*",
-        destination: "/#services",
-        permanent: true,
-      },
+      ...legacyServiceRedirects,
       {
         source: "/:path*",
         has: [
@@ -69,6 +77,15 @@ const nextConfig: NextConfig = {
           {
             key: "Referrer-Policy",
             value: "origin-when-cross-origin",
+          },
+        ],
+      },
+      {
+        source: "/Umesh-Chaurasiya-CV.pdf",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex",
           },
         ],
       },
