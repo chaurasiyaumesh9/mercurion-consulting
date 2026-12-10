@@ -24,7 +24,7 @@ export const professionalServiceStructuredData = {
   "@id": "https://mercurionconsulting.com/#services",
   name: "Mercurion Consulting",
   url: "https://mercurionconsulting.com",
-  logo: "https://mercurionconsulting.com/logo.webp",
+  logo: "https://mercurionconsulting.com/mercurion-logo.png",
   image: "https://mercurionconsulting.com/og-image.webp",
   description:
     "Mercurion Consulting provides remote NetSuite technical consulting, SuiteCommerce Advanced development, SuiteScript automation, and eCommerce integrations for growing brands.",
@@ -109,7 +109,7 @@ export const organizationStructuredData = {
   "@type": "Organization",
   name: "Mercurion Consulting",
   url: "https://mercurionconsulting.com",
-  logo: "https://mercurionconsulting.com/logo.webp", // Add a logo file
+  logo: "https://mercurionconsulting.com/mercurion-logo.png",
   description:
     "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
   founder: {

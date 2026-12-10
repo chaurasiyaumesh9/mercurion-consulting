@@ -1,11 +1,89 @@
-import { Check, Rocket, ShieldCheck, Users } from "lucide-react";
+const steps = [
+  {
+    title: "1. Understand",
+    description: "Your workflow, store and NetSuite setup.",
+  },
+  {
+    title: "2. Plan",
+    description: "Scope, estimate and timeline, agreed before work starts.",
+  },
+  {
+    title: "3. Build",
+    description: "Development and testing, with regular updates.",
+  },
+  {
+    title: "4. Release",
+    description: "Go-live and production support.",
+  },
+];
 
-const reasons = [
-  { icon: <ShieldCheck size={40} />, title: "NetSuite Ownership + Frontend Leadership", description: "Rare combined ownership of SuiteCommerce/SuiteScript delivery and real Angular frontend engineering leadership when both systems must move together.", items: ["ERP-side and storefront-side context", "Architecture through production support"] },
-  { icon: <Rocket size={40} />, title: "Proven Production Storefront Delivery", description: "A production track record across 10+ live storefronts in retail, wholesale, industrial, gifting, and logistics—not only internal applications.", items: ["Revenue-critical eCommerce workflows", "Checkout, fulfillment, and integration expertise"] },
-  { icon: <Users size={40} />, title: "Direct Client Collaboration", description: "Experienced working directly with US clients, leading requirements, development, releases, and production support without heavy hand-holding.", items: ["Led teams of 3–4 developers", "Clear stakeholder communication"] },
+const whyMercurionPoints = [
+  {
+    title: "NetSuite Ownership + Frontend Leadership",
+    description:
+      "We combine hands-on SuiteCommerce and SuiteScript delivery with Angular frontend engineering leadership led by Umesh, covering both ERP-side and storefront-side work from architecture through production support.",
+  },
+  {
+    title: "Proven Production Storefront Delivery",
+    description:
+      "We bring a track record across 10+ live storefronts in retail, wholesale, industrial, gifting, and logistics—focused on revenue-critical checkout, fulfillment, and integration workflows.",
+  },
+  {
+    title: "Direct Client Collaboration",
+    description:
+      "We work directly with US clients across requirements, development, releases, and production support, with Umesh leading teams of 3–4 developers and keeping stakeholder communication clear.",
+  },
 ];
 
 export function ConsultingApproach() {
-  return <section id="approach" className="bg-white py-14 md:py-20 scroll-mt-24"><div className="max-w-7xl mx-auto px-6 md:px-8"><div className="text-center mb-12"><h2 className="text-3xl sm:text-4xl text-slate-900 mb-4">Why Work With Me</h2><p className="text-lg text-slate-600">A technically grounded NetSuite consultant who can take eCommerce requirements through reliable production delivery.</p></div><div className="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8">{reasons.map((reason, index) => <article key={reason.title} className="relative group bg-white p-6 border border-slate-200 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden"><div className="relative z-10"><div className="flex items-stretch gap-6 mb-6"><div className="flex items-center justify-center min-w-10 text-3xl font-semibold text-slate-300">{index + 1}</div><div className="flex flex-col justify-center border-l border-slate-200 pl-4"><h3 className="text-xl text-slate-900">{reason.title}</h3></div></div><div className="h-px bg-linear-to-r from-transparent via-slate-300 to-transparent my-4" /><p className="text-slate-700 mb-6 leading-relaxed">{reason.description}</p><ul className="space-y-2">{reason.items.map((item) => <li key={item} className="flex items-start gap-2 text-slate-700"><Check className="w-4 h-4 shrink-0 mt-1" />{item}</li>)}</ul></div><div className="absolute bottom-0 right-0 w-32 h-32 bg-linear-to-br from-slate-900 to-blue-950 z-0" style={{ clipPath: "polygon(100% 0, 100% 100%, 0 100%)" }} /><div className="absolute bottom-5 right-5 z-10 text-white">{reason.icon}</div></article>)}</div></div></section>;
+  return (
+    <section
+      id="approach"
+      className="bg-white py-16 md:py-20 scroll-mt-24"
+    >
+      <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-14">
+        <div className="flex flex-col gap-8">
+          <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+            How we work
+          </h2>
+          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {steps.map((step) => (
+              <li
+                key={step.title}
+                className="border-t-[3px] border-[#0D9488] pt-4"
+              >
+                <strong className="block font-heading text-lg text-[#12201F] mb-1">
+                  {step.title}
+                </strong>
+                <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
+                  {step.description}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div className="flex flex-col gap-6 pt-2">
+          <h3 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+            Why Mercurion
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {whyMercurionPoints.map((point) => (
+              <article
+                key={point.title}
+                className="border border-[#D5E5E3] rounded-xl p-6 bg-[#F5F8F8]"
+              >
+                <h4 className="font-heading text-lg font-bold text-[#12201F] mb-2">
+                  {point.title}
+                </h4>
+                <p className="text-[#12201F] text-[15px] md:text-[16px] leading-relaxed">
+                  {point.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }

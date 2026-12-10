@@ -1,32 +1,68 @@
 import { Github, Linkedin, Mail } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { TrackedLink } from "../analytics/TrackedLink";
 
 export function Footer() {
   return (
-    <footer className="bg-linear-to-r from-slate-900 via-blue-950 to-slate-900 text-white py-12">
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
-        <div className="grid md:grid-cols-4 gap-8 mb-10">
+    <footer className="bg-white border-t border-[#D5E5E3] text-[#12201F] py-12">
+      <div className="max-w-[1120px] mx-auto px-6">
+        <h2 className="sr-only">Footer navigation</h2>
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+          <div className="space-y-3">
+            <Link
+              href="/"
+              className="inline-flex items-center min-h-11"
+              aria-label="Mercurion Consulting home"
+            >
+              <Image
+                src="/mercurion-logo.svg"
+                alt="Mercurion Consulting"
+                width={150}
+                height={40}
+                unoptimized
+                className="h-10 w-auto"
+              />
+            </Link>
+            <p className="text-sm text-[#4B5F5D] leading-relaxed">
+              NetSuite SuiteCommerce Advanced, SuiteScript 2.x, and eCommerce integration consulting.
+            </p>
+          </div>
+
           <div>
-            <h4 className="text-slate-200 text-sm font-semibold mb-4">Services</h4>
+            <h3 className="font-heading text-[#12201F] text-sm font-bold mb-2">
+              Services
+            </h3>
             <ul className="space-y-0 text-sm">
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#services"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   SuiteCommerce Advanced Development
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#services"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   SuiteScript Development
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#services"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   NetSuite System Integrations
                 </Link>
               </li>
               <li>
-                <Link href="/#services" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#services"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   Angular Frontend Engineering
                 </Link>
               </li>
@@ -34,87 +70,101 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-slate-200 text-sm font-semibold mb-4">Resources</h4>
+            <h3 className="font-heading text-[#12201F] text-sm font-bold mb-2">
+              Company
+            </h3>
             <ul className="space-y-0 text-sm">
               <li>
-                <Link href="/#professional-projects" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#professional-projects"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   NetSuite Case Studies
                 </Link>
               </li>
               <li>
-                <Link href="/#contact" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
-                  Hire a NetSuite Consultant
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-slate-200 text-sm font-semibold mb-4">Company</h4>
-            <ul className="space-y-0 text-sm">
-              <li>
-                <Link href="/#about" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
+                <Link
+                  href="/#about"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
                   About Mercurion Consulting
                 </Link>
               </li>
               <li>
-                <Link href="/#approach" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
-                  Technical Delivery Approach
+                <Link
+                  href="/#approach"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
+                  How We Work
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 py-2">
-                  Contact & Consultation
+                <Link
+                  href="/contact"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
+                  Contact &amp; Consultation
                 </Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-slate-200 text-sm font-semibold mb-4">Connect</h4>
+            <h3 className="font-heading text-[#12201F] text-sm font-bold mb-2">
+              Connect
+            </h3>
             <div className="flex items-center gap-2">
               <TrackedLink
                 href="mailto:contact@mercurionconsulting.com"
                 eventName="email_click"
                 eventParams={{ link_location: "footer_social" }}
-                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
+                className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors min-w-11 min-h-11 inline-flex items-center justify-center rounded-lg border border-[#D5E5E3]"
                 aria-label="Email"
               >
-                <Mail size={20} />
+                <Mail size={20} aria-hidden="true" />
               </TrackedLink>
               <a
                 href="https://www.linkedin.com/in/uc1990/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
+                className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors min-w-11 min-h-11 inline-flex items-center justify-center rounded-lg border border-[#D5E5E3]"
                 aria-label="LinkedIn"
               >
-                <Linkedin size={20} />
+                <Linkedin size={20} aria-hidden="true" />
               </a>
               <a
                 href="https://github.com/chaurasiyaumesh9"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-blue-400 transition-colors min-w-11 min-h-11 inline-flex items-center justify-center"
+                className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors min-w-11 min-h-11 inline-flex items-center justify-center rounded-lg border border-[#D5E5E3]"
                 aria-label="GitHub"
               >
-                <Github size={20} />
+                <Github size={20} aria-hidden="true" />
               </a>
             </div>
           </div>
         </div>
 
-        <div className="border-t border-slate-800 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-gray-400 text-sm">© 2026 Mercurion Consulting. All rights reserved.</p>
-          <div className="flex items-center gap-4 text-sm">
-            <Link href="/sitemap.xml" className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 px-1">
+        <div className="border-t border-[#D5E5E3] pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#4B5F5D]">
+          <p>© 2026 Mercurion Consulting. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link
+              href="/contact"
+              className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 px-1"
+            >
+              Contact
+            </Link>
+            <Link
+              href="/sitemap.xml"
+              className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 px-1"
+            >
               Sitemap
             </Link>
             <TrackedLink
               href="mailto:contact@mercurionconsulting.com"
               eventName="email_click"
               eventParams={{ link_location: "footer_bottom" }}
-              className="text-slate-400 hover:text-slate-200 transition-colors inline-flex items-center min-h-11 px-1"
+              className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 px-1"
             >
               contact@mercurionconsulting.com
             </TrackedLink>

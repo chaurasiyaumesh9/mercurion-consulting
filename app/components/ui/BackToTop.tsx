@@ -26,7 +26,7 @@ export function BackToTop() {
       type="button"
       onClick={scrollToTop}
       aria-label="Back to top"
-      className={`fixed bottom-6 right-6 z-50 h-11 w-11 rounded-full bg-blue-700 text-white shadow-lg transition-all hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 ${
+      className={`fixed bottom-6 right-6 z-50 h-11 w-11 rounded-full bg-[#0F3D3E] text-white shadow-lg transition-all hover:bg-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#2DD4BF] focus:ring-offset-2 ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 pointer-events-none translate-y-2"
       }`}
     >
