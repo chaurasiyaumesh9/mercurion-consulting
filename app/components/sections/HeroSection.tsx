@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const proofItems = [
   {
-    metric: "6+ years",
+    metric: "8+ years",
     detail: "of production SuiteCommerce Advanced delivery",
   },
   {

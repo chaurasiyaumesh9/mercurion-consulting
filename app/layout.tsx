@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
 
   description:
-    "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 6+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
+    "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 8+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
   keywords: [
     "NetSuite Consultant", "NetSuite Developer", "SuiteCommerce Advanced Developer", "SuiteCommerce Consultant", "SuiteScript Developer", "SuiteScript Consultant", "NetSuite Technical Consultant", "Celigo Integration Consultant", "NetSuite Integration Developer", "eCommerce Consultant",
   ],

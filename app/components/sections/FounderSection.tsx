@@ -15,9 +15,14 @@ export function FounderSection() {
               className="object-cover"
             />
           </div>
-          <h2 className="font-heading text-2xl sm:text-[28px] md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
-            Led by the person who builds
-          </h2>
+          <div>
+            <p className="text-sm font-bold uppercase tracking-wide text-[#0F766E] mb-1">
+              About Us
+            </p>
+            <h2 className="font-heading text-2xl sm:text-[28px] md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
+              Led by the person who builds
+            </h2>
+          </div>
         </div>
 
         <div className="flex-1 flex flex-col gap-3">
@@ -25,7 +30,10 @@ export function FounderSection() {
             <strong>Umesh Chaurasiya</strong>, Founder and Lead Consultant
           </p>
           <p className="text-[17px] text-[#12201F] leading-relaxed">
-            15 years in web development, including 6+ years leading SuiteCommerce Advanced delivery. Umesh stays close to your project from the first call to release.
+            Mercurion Consulting is an India-based NetSuite consultancy working directly with US merchants, NetSuite agencies, and growing eCommerce brands worldwide. We take hands-on technical ownership of SuiteCommerce Advanced storefronts, SuiteScript 2.x automation, and ERP integrations—from requirements and architecture through releases and production support.
+          </p>
+          <p className="text-[17px] text-[#12201F] leading-relaxed">
+            With 15 years in web development, including 8+ years leading SuiteCommerce Advanced delivery across 10+ live storefronts in retail, wholesale, industrial, and gifting, Umesh stays close to your project from the first call to release—bringing both ERP-side depth and Angular frontend leadership when both systems need to move together.
           </p>
           <div className="flex flex-wrap items-center gap-6 pt-1">
             <a
