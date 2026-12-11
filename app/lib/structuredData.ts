@@ -18,91 +18,30 @@ export const personStructuredData = {
   ],
 };
 
-export const localBusinessStructuredData = {
+export const professionalServiceStructuredData = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "@id": "https://mercurionconsulting.com/#services",
   name: "Mercurion Consulting",
   url: "https://mercurionconsulting.com",
-  logo: "https://mercurionconsulting.com/logo.webp",
+  logo: "https://mercurionconsulting.com/mercurion-logo.png",
   image: "https://mercurionconsulting.com/og-image.webp",
   description:
     "Mercurion Consulting provides remote NetSuite technical consulting, SuiteCommerce Advanced development, SuiteScript automation, and eCommerce integrations for growing brands.",
-  telephone: "+91-840-790-7092",
-  priceRange: "$$$$",
-
+  telephone: "+91-8407907092",
+  email: "contact@mercurionconsulting.com",
+  founder: {
+    "@type": "Person",
+    name: "Umesh Chaurasiya",
+  },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://mercurionconsulting.com/"
+    "@id": "https://mercurionconsulting.com/",
   },
-
   provider: {
     "@type": "Organization",
     name: "Mercurion Consulting",
-    url: "https://mercurionconsulting.com"
-  },
-
-  areaServed: [
-    { "@type": "Country", name: "India" },
-    { "@type": "Country", name: "United States" },
-    { "@type": "Country", name: "Germany" },
-    { "@type": "Country", name: "Switzerland" }
-  ],
-
-  address: {
-    "@type": "PostalAddress",
-    addressCountry: "IN"
-  },
-
-  serviceType: [
-    "SuiteCommerce Advanced Development", "SuiteScript Development", "NetSuite Integration Services", "NetSuite Technical Consulting"
-  ],
-
-  knowsAbout: [
-    "NetSuite", "SuiteCommerce Advanced", "SuiteScript 2.x", "SuiteFlow", "SuiteBuilder", "SuiteTalk", "SuiteQL", "Celigo"
-  ],
-
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "11:00",
-    closes: "20:00"
-  }
-};
-
-export const organizationStructuredData = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Mercurion Consulting",
-  url: "https://mercurionconsulting.com",
-  logo: "https://mercurionconsulting.com/logo.webp", // Add a logo file
-  description:
-    "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
-  founder: {
-    "@type": "Person",
-    name: "Umesh Chaurasiya",
-  },
-  contactPoint: {
-    "@type": "ContactPoint",
-    email: "contact@mercurionconsulting.com",
-    contactType: "Customer Service",
-    areaServed: "Worldwide",
-  },
-  sameAs: ["https://www.linkedin.com/in/uc1990/"],
-};
-
-export const serviceStructuredData = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: "Mercurion Consulting",
-  url: "https://mercurionconsulting.com",
-  logo: "https://mercurionconsulting.com/favicon.ico",
-  image: "https://mercurionconsulting.com/umesh-profile.webp",
-  description:
-    "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
-  founder: {
-    "@type": "Person",
-    name: "Umesh Chaurasiya",
+    url: "https://mercurionconsulting.com",
   },
   areaServed: "Worldwide",
   hasOfferCatalog: {
@@ -115,7 +54,7 @@ export const serviceStructuredData = {
           "@type": "Service",
           name: "SuiteCommerce Advanced Development",
           description:
-            "Storefront customization, themes, extensions, checkout work, and SuiteCommerce version upgrades.",
+            "Storefront customization across checkout, cart, PLP, and PDP; SCA theme and extension development; and controlled version upgrades for production eCommerce sites.",
         },
       },
       {
@@ -124,7 +63,7 @@ export const serviceStructuredData = {
           "@type": "Service",
           name: "SuiteScript Development",
           description:
-            "SuiteScript 2.x automation using Map/Reduce, Scheduled, Suitelet, User Event, Client, and Scriptable Cart scripts.",
+            "SuiteScript 2.x development including Map/Reduce, Scheduled, Suitelet, User Event, Client Scripts, and Scriptable Cart automation.",
         },
       },
       {
@@ -133,22 +72,60 @@ export const serviceStructuredData = {
           "@type": "Service",
           name: "NetSuite System Integrations",
           description:
-            "Celigo, ShipHawk, Mailchimp, WooCommerce, REST, and SOAP integration delivery.",
+            "Celigo iPaaS, ShipHawk, Mailchimp, WooCommerce–NetSuite sync, and REST/SOAP API integrations designed around reliable business workflows.",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "eCommerce Frontend Engineering",
+          name: "Angular Frontend Engineering",
           description:
-            "Complementary frontend development for NetSuite-connected storefront and internal-tool teams.",
+            "A complementary capability for teams modernizing storefront or internal-tool frontends alongside NetSuite, backed by enterprise tax-compliance application delivery using ngRx, RxJS, and ag-grid.",
         },
       },
     ],
   },
   serviceType: [
-    "NetSuite Technical Consulting", "SuiteCommerce Advanced Development", "SuiteScript Development", "NetSuite Integration Consulting",
+    "SuiteCommerce Advanced Development",
+    "SuiteScript Development",
+    "NetSuite System Integrations",
+    "Angular Frontend Engineering",
+  ],
+  knowsAbout: [
+    "NetSuite",
+    "SuiteCommerce Advanced",
+    "SuiteScript 2.x",
+    "SuiteFlow",
+    "SuiteBuilder",
+    "SuiteTalk",
+    "SuiteQL",
+    "Celigo",
+  ],
+};
+
+export const organizationStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Mercurion Consulting",
+  url: "https://mercurionconsulting.com",
+  logo: "https://mercurionconsulting.com/mercurion-logo.png",
+  description:
+    "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
+  founder: {
+    "@type": "Person",
+    name: "Umesh Chaurasiya",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    email: "contact@mercurionconsulting.com",
+    telephone: "+91-8407907092",
+    contactType: "Customer Service",
+    areaServed: "Worldwide",
+  },
+  sameAs: [
+    "https://www.linkedin.com/in/uc1990/",
+    "https://github.com/chaurasiyaumesh9",
   ],
 };
 

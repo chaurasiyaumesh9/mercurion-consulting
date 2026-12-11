@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle, Mail, Paperclip, Phone, Send } from "lucide-react";
+import { pushDataLayerEvent } from "@/app/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -90,6 +91,11 @@ export default function ContactForm() {
 
       if (!res.ok) throw new Error("Failed");
 
+      pushDataLayerEvent("contact_form_submit", {
+        form_name: "contact_form",
+        page_path: window.location.pathname,
+      });
+
       setStatus("success");
       setForm(INITIAL_FORM);
       setErrors({});
@@ -102,13 +108,13 @@ export default function ContactForm() {
   const isSubmitting = status === "submitting";
 
   return (
-    <div className="bg-slate-50 rounded-2xl p-8 shadow-xl border border-slate-200">
+    <div className="bg-white rounded-xl p-6 sm:p-8 shadow-sm border border-[#D5E5E3]">
       {status === "submitting" && (
         <div
           aria-hidden="true"
-          className="w-full h-1 bg-blue-100 rounded mb-6 overflow-hidden"
+          className="w-full h-1 bg-[#EEF7F6] rounded mb-6 overflow-hidden"
         >
-          <div className="h-full bg-blue-600 animate-pulse w-full" />
+          <div className="h-full bg-[#0F766E] animate-pulse w-full" />
         </div>
       )}
 
@@ -118,11 +124,11 @@ export default function ContactForm() {
           role="status"
           aria-live="polite"
         >
-          <div className="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mb-6">
-            <CheckCircle size={40} aria-hidden="true" className="text-white" />
+          <div className="w-20 h-20 bg-[#0F3D3E] rounded-full flex items-center justify-center mb-6">
+            <CheckCircle size={40} aria-hidden="true" className="text-[#2DD4BF]" />
           </div>
-          <h3 className="text-2xl font-bold text-slate-900 mb-2">Thank You!</h3>
-          <p className="text-slate-600 text-center">
+          <h3 className="font-heading text-2xl font-bold text-[#12201F] mb-2">Thank You!</h3>
+          <p className="text-[#4B5F5D] text-center">
             Your message has been sent successfully. I&apos;ll get back to you
             soon!
           </p>
@@ -258,7 +264,7 @@ export default function ContactForm() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="flex flex-center bg-blue-700 text-white text-center px-8 py-3 rounded-md shadow-md hover:shadow-lg text-base font-medium hover:bg-blue-800 transition"
+              className="inline-flex items-center justify-center bg-[#0F3D3E] text-white px-8 min-h-12 rounded-lg shadow-sm text-base font-bold hover:bg-[#0F766E] transition-colors disabled:opacity-60"
             >
               <Send size={20} className="mr-2" aria-hidden="true" />
               {isSubmitting ? "Sending..." : "Send Message"}

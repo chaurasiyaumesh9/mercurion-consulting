@@ -1,71 +1,58 @@
 import { Mail, MapPin, Phone } from "lucide-react";
+import { TrackedLink } from "../analytics/TrackedLink";
 import ContactForm from "../forms/ContactForm";
 
 export function Contact() {
   return (
     <section
       id="contact"
-      className="bg-linear-to-r from-slate-900 via-blue-950 to-slate-900 py-14 md:py-20 scroll-mt-24"
+      className="bg-[#0F3D3E] text-white py-16 md:py-20 scroll-mt-24"
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl text-slate-300 mb-4">Start a Conversation</h2>
-          <p className="text-lg text-slate-200">
-            Discuss your SuiteCommerce storefront, SuiteScript automation, NetSuite integration,
-            or eCommerce delivery requirements.
-          </p>
-        </div>
+      <div className="max-w-[1120px] mx-auto px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div className="lg:col-span-5 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-white">
+              Tell us what your store needs
+            </h2>
+            <p className="text-[#E2F3F1] text-lg leading-relaxed">
+              Share the workflow, integration or storefront problem. A job description or RFP helps.
+            </p>
 
-        <div className="grid md:grid-cols-2 gap-12">
-          <div className="space-y-8">
-            <div>
-              <h3 className="text-2xl text-slate-300 mb-6">Get in Touch</h3>
-              <p className="text-slate-300 text-lg leading-relaxed mb-8">
-                I&apos;m available for NetSuite technical consulting and contract engagements. Let&apos;s
-                discuss the business workflow, integration, or storefront challenge you need to solve.
-              </p>
-            </div>
+            <div className="flex flex-col gap-2 pt-2">
+              <TrackedLink
+                href="mailto:contact@mercurionconsulting.com"
+                eventName="email_click"
+                eventParams={{ link_location: "contact_section" }}
+                className="text-[#99F6E4] hover:text-white transition-colors inline-flex items-center gap-3 min-h-11 py-2 font-medium"
+              >
+                <Mail className="w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>contact@mercurionconsulting.com</span>
+              </TrackedLink>
 
-            <div className="space-y-6">
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mr-4 shrink-0">
-                  <Mail size={24} />
-                </div>
-                <a
-                  href="mailto:contact@mercurionconsulting.com"
-                  className="text-slate-300 hover:text-blue-400 transition-colors"
-                >
-                  contact@mercurionconsulting.com
-                </a>
-              </div>
+              <TrackedLink
+                href="tel:+918407907092"
+                eventName="phone_click"
+                eventParams={{ link_location: "contact_section" }}
+                className="text-[#99F6E4] hover:text-white transition-colors inline-flex items-center gap-3 min-h-11 py-2 font-medium"
+              >
+                <Phone className="w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>+91-8407907092</span>
+              </TrackedLink>
 
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mr-4 shrink-0">
-                  <Phone size={24} />
-                </div>
-                <a href="tel:+918707907092" className="text-slate-300 hover:text-blue-400 transition-colors">
-                  +91-8407907092
-                </a>
-              </div>
-
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center text-white mr-4 shrink-0">
-                  <MapPin size={24} />
-                </div>
-                <p className="text-slate-300">Available for remote work worldwide</p>
+              <div className="text-[#E2F3F1] inline-flex items-center gap-3 min-h-11 py-2">
+                <MapPin className="w-5 h-5 shrink-0 text-[#99F6E4]" aria-hidden="true" />
+                <span>Available for remote work worldwide</span>
               </div>
             </div>
 
-            <div className="bg-slate-200 rounded-2xl p-6 text-slate-900">
-              <h4 className="font-bold mb-3">Response Time</h4>
-              <p>
-                I typically respond to all inquiries within 24-48 hours. For urgent matters,
-                mention it in your message.
-              </p>
+            <div className="border-t border-white/15 pt-5 text-sm text-[#E2F3F1] leading-relaxed">
+              We typically respond to all inquiries within 24–48 hours. For urgent matters, mention it in your message.
             </div>
           </div>
 
-          <ContactForm />
+          <div className="lg:col-span-7 text-[#12201F]">
+            <ContactForm />
+          </div>
         </div>
       </div>
     </section>

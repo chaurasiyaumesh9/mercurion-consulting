@@ -1,16 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { type MouseEvent, useState } from "react";
 
-const menuItems = [
-  { label: "About", href: "/#about" },
-  { label: "Services", href: "/#services" },  
-  { label: "Case Studies", href: "/#professional-projects" },
-  { label: "Why Work With Me", href: "/#approach" },
-  { label: "Contact", href: "/#contact" },
+const navItems = [
+  { label: "Services", href: "/#services" },
+  { label: "Case studies", href: "/#professional-projects" },
+  { label: "How we work", href: "/#approach" },
 ];
 
 export function Navigation() {
@@ -22,62 +21,99 @@ export function Navigation() {
     e.preventDefault();
     setIsMenuOpen(false);
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-linear-to-r from-slate-900 via-blue-950 to-slate-900 backdrop-blur-sm">
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
-        <div className="flex justify-between items-center h-20">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-[#D5E5E3]">
+      <div className="max-w-[1120px] mx-auto px-6 py-4">
+        <div className="flex justify-between items-center gap-4">
           <Link
             href="/"
             onClick={handleLogoClick}
-            className="text-slate-300 text-lg tracking-tight"
+            className="inline-flex items-center min-h-11 shrink-0"
+            aria-label="Mercurion Consulting home"
           >
-            <span className="block md:hidden">Mercurion Consulting</span>
+            <Image
+              src="/mercurion-logo.svg"
+              alt="Mercurion Consulting"
+              width={165}
+              height={44}
+              priority
+              unoptimized
+              className="h-11 w-auto"
+            />
           </Link>
 
-          <div className="hidden md:flex items-center gap-8">
-            {menuItems.map((item) => (
-              <a
+          <nav
+            aria-label="Main"
+            className="hidden md:flex items-center gap-6 font-medium text-[16px]"
+          >
+            {navItems.map((item) => (
+              <Link
                 key={item.label}
                 href={item.href}
-                className="text-sm text-slate-300 transition-colors hover:text-white"
+                className="text-[#12201F] hover:text-[#0F766E] transition-colors min-h-11 inline-flex items-center"
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
-          </div>
+            <Link
+              href="/#contact"
+              className="bg-[#0F3D3E] text-white hover:bg-[#0F766E] px-5 min-h-11 inline-flex items-center rounded-lg transition-colors"
+            >
+              Book a consultation
+            </Link>
+          </nav>
 
           <button
             type="button"
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="md:hidden text-slate-300 hover:text-white"
+            className="md:hidden text-[#0F3D3E] hover:text-[#0F766E] min-w-11 min-h-11 inline-flex items-center justify-center -mr-2"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isMenuOpen ? (
+              <X className="w-6 h-6" aria-hidden="true" />
+            ) : (
+              <Menu className="w-6 h-6" aria-hidden="true" />
+            )}
           </button>
         </div>
 
         {isMenuOpen && (
-          <div className="md:hidden py-6 border-t border-slate-700">
-            <div className="flex flex-col gap-4">
-              {menuItems.map((item) => (
-                <a
+          <nav
+            aria-label="Mobile"
+            className="md:hidden pt-4 pb-2 mt-4 border-t border-[#D5E5E3]"
+          >
+            <div className="flex flex-col gap-1 font-medium">
+              {navItems.map((item) => (
+                <Link
                   key={item.label}
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="text-slate-300 hover:text-white transition-colors py-2"
+                  className="text-[#12201F] hover:text-[#0F766E] transition-colors min-h-11 inline-flex items-center"
                 >
                   {item.label}
-                </a>
+                </Link>
               ))}
+              <Link
+                href="/#contact"
+                onClick={() => setIsMenuOpen(false)}
+                className="mt-2 bg-[#0F3D3E] text-white hover:bg-[#0F766E] px-5 min-h-11 inline-flex items-center justify-center rounded-lg transition-colors"
+              >
+                Book a consultation
+              </Link>
             </div>
-          </div>
+          </nav>
         )}
       </div>
-    </nav>
+    </header>
   );
 }

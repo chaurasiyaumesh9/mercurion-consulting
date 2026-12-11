@@ -1,8 +1,26 @@
 import { MetadataRoute } from "next";
 
+const BASE_URL = "https://mercurionconsulting.com";
+
+type SitemapRoute = {
+  path: string;
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
+  priority: number;
+};
+
+// Explicit list of indexable routes. Add new public routes here as pages launch.
+const INDEXABLE_ROUTES: SitemapRoute[] = [
+  { path: "", changeFrequency: "monthly", priority: 1 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    { url: "https://mercurionconsulting.com", lastModified: new Date(), changeFrequency: "monthly", priority: 1 },
-    { url: "https://mercurionconsulting.com/contact", lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
-  ];
+  const lastModified = new Date();
+
+  return INDEXABLE_ROUTES.map((route) => ({
+    url: `${BASE_URL}${route.path}`,
+    lastModified,
+    changeFrequency: route.changeFrequency,
+    priority: route.priority,
+  }));
 }

@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-manrope), sans-serif;
+  --font-heading: var(--font-space-grotesk), sans-serif;
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

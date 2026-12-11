@@ -1,7 +1,65 @@
-import { Check, Github, Linkedin, Mail, MapPin } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
+const proofItems = [
+  {
+    metric: "6+ years",
+    detail: "of production SuiteCommerce Advanced delivery",
+  },
+  {
+    metric: "10+ stores",
+    detail: "live across retail, wholesale, industrial and gifting",
+  },
+  {
+    metric: "US clients",
+    detail: "direct collaboration, with replies in 24 to 48 hours",
+  },
+];
+
 export default function HeroSection() {
-  return <section id="about" className="bg-white scroll-mt-24 pt-16"><div className="min-h-screen flex flex-col md:flex-row"><div className="relative flex-1 flex items-center justify-center overflow-hidden md:p-8"><div className="absolute inset-0 bg-linear-to-br from-slate-900 via-blue-950 to-slate-900 hidden md:block" style={{ clipPath: "polygon(0 0, 100% 0, 80% 100%, 0% 100%)" }} /><div className="relative w-60 h-60 md:w-80 md:h-80 md:rounded-full border-8 border-white overflow-hidden"><Image src="/umesh-profile.webp" alt="Umesh Chaurasiya, NetSuite SuiteCommerce and SuiteScript Consultant" fill sizes="(max-width: 640px) 80vw, (max-width: 1024px) 40vw, 280px" className="object-cover" priority /></div></div><div className="flex-1 p-8 flex justify-center flex-col"><p className="text-xl md:text-2xl text-slate-600 mt-2">Umesh Chaurasiya</p><h1 className="text-3xl md:text-5xl text-gray-900 mt-2">NetSuite SuiteCommerce & SuiteScript Consultant for Growing eCommerce Brands</h1><p className="mt-4 text-md text-slate-600">SuiteCommerce Advanced | SuiteScript 2.x | eCommerce Integrations</p><div className="border-b border-slate-300 py-2" /><p className="mt-4 text-slate-700 text-[1rem]">15 years in web development, including 6+ years leading production NetSuite SuiteCommerce Advanced (SCA) delivery across retail, wholesale, industrial, and gifting eCommerce businesses.</p><p className="mt-4 text-slate-700 text-[1rem]">I bring hands-on NetSuite technical consulting, SuiteScript development, and storefront ownership—from requirements and implementation through release support—plus Angular frontend leadership when teams need both ERP-side and frontend-side expertise.</p><ul className="mt-4 space-y-1 text-slate-700 text-[1rem]"><li className="flex items-start gap-3 leading-relaxed"><Check className="w-5 h-5 shrink-0 mt-0.5" /><span>6+ years delivering production SuiteCommerce Advanced solutions</span></li><li className="flex items-start gap-3 leading-relaxed"><Check className="w-5 h-5 shrink-0 mt-0.5" /><span>10+ live storefronts across multiple eCommerce industries</span></li><li className="flex items-start gap-3 leading-relaxed"><Check className="w-5 h-5 shrink-0 mt-0.5" /><span>Direct US-client collaboration and leadership of 3–4 developers</span></li></ul><div className="mt-6 flex flex-wrap items-center gap-3"><Link href="/contact" className="inline-block bg-slate-800 text-white px-8 py-3 rounded-md text-base font-medium">Book a Consultation</Link><Link href="/#professional-projects" className="inline-block border border-slate-300 text-slate-800 px-8 py-3 rounded-md text-base font-medium hover:bg-slate-100 transition">View Case Studies</Link></div><div className="border-b border-slate-300 py-2" /><div className="mt-4 text-slate-600 text-[1rem] flex items-center gap-1"><MapPin size={20} /><span>Available for remote NetSuite consulting opportunities worldwide</span></div><div className="flex gap-4 pt-6"><Link href="mailto:contact@mercurionconsulting.com" className="w-10 h-10 rounded text-slate-600 bg-slate-200 flex items-center justify-center hover:bg-slate-300 transition" aria-label="Email"><Mail size={20} /></Link><Link href="https://github.com/chaurasiyaumesh9" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded text-slate-600 bg-slate-200 flex items-center justify-center hover:bg-slate-300 transition" aria-label="GitHub"><Github size={20} /></Link><Link href="https://www.linkedin.com/in/uc1990/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded text-slate-600 bg-slate-200 flex items-center justify-center hover:bg-slate-300 transition" aria-label="LinkedIn"><Linkedin size={20} /></Link></div></div></div></section>;
+  return (
+    <>
+      <section id="top" className="bg-[#0F3D3E] text-white">
+        <div className="max-w-[1120px] mx-auto px-6 py-16 md:py-[88px] flex flex-col gap-6 md:gap-7">
+          <p className="text-[#99F6E4] font-bold text-base md:text-[17px]">
+            SuiteCommerce Advanced · SuiteScript 2.x · eCommerce integrations
+          </p>
+          <h1 className="max-w-[900px] font-heading text-3xl sm:text-4xl md:text-[52px] font-bold leading-[1.15] tracking-tight text-white">
+            NetSuite SuiteCommerce &amp; SuiteScript Consultant for Growing eCommerce Brands
+          </h1>
+          <p className="max-w-[680px] text-lg md:text-[20px] leading-relaxed text-[#E2F3F1]">
+            We build, fix and connect NetSuite storefronts for US merchants and agencies, from requirements to release support.
+          </p>
+          <div className="flex flex-wrap gap-4 pt-1">
+            <Link
+              href="/#contact"
+              className="bg-[#2DD4BF] text-[#06201F] hover:bg-[#5EEAD4] font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
+            >
+              Book a consultation
+            </Link>
+            <Link
+              href="/#professional-projects"
+              className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
+            >
+              See case studies
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Experience highlights" className="bg-[#EEF7F6]">
+        <div className="max-w-[1120px] mx-auto px-6 py-8 grid grid-cols-1 sm:grid-cols-3 gap-8">
+          {proofItems.map((item) => (
+            <div key={item.metric}>
+              <div className="font-heading text-[28px] md:text-[32px] font-bold text-[#0F3D3E] leading-tight">
+                {item.metric}
+              </div>
+              <p className="mt-1 text-[#12201F] text-[16px] md:text-[17px]">
+                {item.detail}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </>
+  );
 }

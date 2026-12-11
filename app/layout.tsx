@@ -1,27 +1,29 @@
 import type { Metadata } from "next";
-import { Open_Sans } from "next/font/google";
+import { Manrope, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-import {
-  faqStructuredData,
-  personStructuredData,
-  serviceStructuredData,
-  organizationStructuredData,
-  localBusinessStructuredData
-} from "./lib/structuredData";
 import Script from "next/script";
 import { BackToTop } from "./components/ui/BackToTop";
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
-const openSans = Open_Sans({
+const manrope = Manrope({
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
   display: "swap",
+  variable: "--font-manrope",
+  preload: true,
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["500", "700"],
+  display: "swap",
+  variable: "--font-space-grotesk",
   preload: true,
 });
 
 export const metadata: Metadata = {
-  title:
-    "NetSuite SuiteCommerce & SuiteScript Consultant | eCommerce Development",
+  title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
 
   description:
     "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 6+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
@@ -46,8 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://mercurionconsulting.com",
-    title:
-      "NetSuite SuiteCommerce & SuiteScript Consultant",
+    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
       "Production SuiteCommerce Advanced, SuiteScript, integration, and eCommerce consulting.",
     siteName: "Mercurion Consulting",
@@ -56,17 +57,21 @@ export const metadata: Metadata = {
         url: "https://mercurionconsulting.com/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Umesh Chaurasiya - NetSuite SuiteCommerce Consultant",
+        alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "NetSuite SuiteCommerce & SuiteScript Consultant",
+    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
       "SuiteCommerce Advanced development, SuiteScript automation, and NetSuite integrations.",
-    images: ["https://mercurionconsulting.com/og-image.webp"],
+    images: [
+      {
+        url: "https://mercurionconsulting.com/og-image.webp",
+        alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
+      },
+    ],
   },
   alternates: {
     canonical: "https://mercurionconsulting.com",
@@ -79,45 +84,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${manrope.variable} ${spaceGrotesk.variable}`}>
       <head>
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(personStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(serviceStructuredData),
-          }}
-        />
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqStructuredData),
-          }}
-        />
         {process.env.NODE_ENV === "production" && (
             <Script
                 id="gtm-script"
@@ -134,7 +107,7 @@ export default function RootLayout({
             />
         )}
       </head>
-      <body className={openSans.className}>
+      <body className="font-sans bg-white text-[#12201F] antialiased">
         {process.env.NODE_ENV === "production" && (
             <noscript>
                 <iframe
