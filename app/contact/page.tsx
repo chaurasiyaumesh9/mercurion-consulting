@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
+    "Contact NetSuite SuiteCommerce Consultant | Mercurion",
   description:
     "Contact Umesh Chaurasiya for NetSuite SuiteCommerce Advanced development, SuiteScript automation, and eCommerce integration consulting.",
 
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
+    title: "Contact NetSuite SuiteCommerce Consultant | Mercurion",
     description:
       "Get expert NetSuite, SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting help.",
     url: "https://mercurionconsulting.com/contact",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Contact NetSuite SuiteCommerce Consultant | Free Consultation",
+    title: "Contact NetSuite SuiteCommerce Consultant | Mercurion",
     description:
       "NetSuite SuiteCommerce Advanced, SuiteScript, and eCommerce integration consulting services.",
     images: [

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
 
   description:
-    "NetSuite SuiteCommerce Advanced and SuiteScript consultant with 8+ years delivering production eCommerce storefronts, integrations, checkout customization, and automation.",
+    "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
   keywords: [
     "NetSuite Consultant", "NetSuite Developer", "SuiteCommerce Advanced Developer", "SuiteCommerce Consultant", "SuiteScript Developer", "SuiteScript Consultant", "NetSuite Technical Consultant", "Celigo Integration Consultant", "NetSuite Integration Developer", "eCommerce Consultant",
   ],
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     url: "https://mercurionconsulting.com",
     title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
-      "Production SuiteCommerce Advanced, SuiteScript, integration, and eCommerce consulting.",
+      "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
     siteName: "Mercurion Consulting",
     images: [
       {
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
     description:
-      "SuiteCommerce Advanced development, SuiteScript automation, and NetSuite integrations.",
+      "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
     images: [
       {
         url: "https://mercurionconsulting.com/og-image.webp",
