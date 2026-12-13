@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "shiphawk-live-rates-suitecommerce-checkout",
+    title: "How to Show Live ShipHawk Rates in SuiteCommerce Checkout",
+    metaTitle: "ShipHawk in SuiteCommerce: Live Checkout Rates | Mercurion",
+    description:
+      "How to show live ShipHawk shipping rates in SuiteCommerce checkout: what NetSuite offers, how the connection works, common problems and what to test.",
+    publishedAt: "2026-12-13",
+  },
+  {
     slug: "suitecommerce-preorders-backorders",
     title: "How to Handle Preorders and Backorders in SuiteCommerce",
     metaTitle: "SuiteCommerce Preorders and Backorders: A Guide | Mercurion",

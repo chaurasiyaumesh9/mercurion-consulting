@@ -126,18 +126,24 @@ const relatedWork = [
     title: "Order splitting at scale",
     summary:
       "Oversized marketplace-channel sales orders needed to be broken into fulfillable child orders at scale. We automated a multi-order workflow that splits large sales orders into child orders for downstream fulfillment using SuiteScript, Map/Reduce, and Order Management.",
+    href: "/#professional-projects",
+    linkLabel: "View case studies",
   },
   {
     industry: "High-Volume Specialty Retail",
     title: "Live ShipHawk rates in checkout",
     summary:
       "A high-volume specialty retail storefront needed accurate carrier rates during checkout. We integrated ShipHawk through a Scriptable Cart implementation and a SuiteCommerce extension for real-time shipping calculation.",
+    href: "/blogs/shiphawk-live-rates-suitecommerce-checkout",
+    linkLabel: "Read the ShipHawk rates guide",
   },
   {
     industry: "Retail eCommerce",
     title: "Preorders and backorders",
     summary:
       "Mixed carts containing preorder and in-stock products needed to fulfill accurately without manual order intervention. We built configurable preorder and backorder logic using SuiteCommerce Advanced and SuiteScript to separate preordered items from in-stock items at checkout.",
+    href: "/blogs/suitecommerce-preorders-backorders",
+    linkLabel: "Read the preorder guide",
   },
 ];
 
@@ -443,10 +449,10 @@ export default function SuiteCommerceDevelopmentPage() {
                   </div>
                   <div>
                     <Link
-                      href="/#professional-projects"
+                      href={item.href}
                       className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
                     >
-                      View case studies
+                      {item.linkLabel}
                     </Link>
                   </div>
                 </article>
