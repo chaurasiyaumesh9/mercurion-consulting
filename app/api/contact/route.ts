@@ -43,36 +43,41 @@ async function verifyTurnstileToken(
 export async function POST(req: Request) {
   try {
     const formData = await req.formData();
+    const isCaptchaEnabled = process.env.NEXT_PUBLIC_USE_CAPTCHA === "true";
 
-    const turnstileToken = formData.get("cf-turnstile-response");
-    if (typeof turnstileToken !== "string" || !turnstileToken.trim()) {
-      return NextResponse.json(
-        { success: false, error: "Please complete the verification check." },
-        { status: 400 },
-      );
-    }
+    if (isCaptchaEnabled) {
+      const turnstileToken = formData.get("cf-turnstile-response");
+      if (typeof turnstileToken !== "string" || !turnstileToken.trim()) {
+        return NextResponse.json(
+          { success: false, error: "Please complete the verification check." },
+          { status: 400 },
+        );
+      }
 
-    if (!process.env.TURNSTILE_SECRET_KEY) {
-      console.error("TURNSTILE_SECRET_KEY is missing");
-      return NextResponse.json(
-        { success: false, error: "Verification service is not configured." },
-        { status: 500 },
-      );
-    }
+      if (!process.env.TURNSTILE_SECRET_KEY) {
+        console.error("TURNSTILE_SECRET_KEY is missing");
+        return NextResponse.json(
+          { success: false, error: "Verification service is not configured." },
+          { status: 500 },
+        );
+      }
 
-    const forwardedFor = req.headers.get("x-forwarded-for");
-    const remoteIp = forwardedFor ? forwardedFor.split(",")[0].trim() : null;
+      const forwardedFor = req.headers.get("x-forwarded-for");
+      const remoteIp = forwardedFor
+        ? forwardedFor.split(",")[0].trim()
+        : null;
 
-    const verifyResult = await verifyTurnstileToken(turnstileToken, remoteIp);
-    if (!verifyResult.success) {
-      console.warn(
-        "Turnstile verification rejected:",
-        verifyResult["error-codes"],
-      );
-      return NextResponse.json(
-        { success: false, error: "Verification failed. Please try again." },
-        { status: 400 },
-      );
+      const verifyResult = await verifyTurnstileToken(turnstileToken, remoteIp);
+      if (!verifyResult.success) {
+        console.warn(
+          "Turnstile verification rejected:",
+          verifyResult["error-codes"],
+        );
+        return NextResponse.json(
+          { success: false, error: "Verification failed. Please try again." },
+          { status: 400 },
+        );
+      }
     }
 
     const name = formData.get("name");

@@ -5,6 +5,7 @@ import { CheckCircle, Mail, Paperclip, Phone, Send } from "lucide-react";
 import { pushDataLayerEvent } from "@/app/lib/analytics";
 import { TurnstileWidget } from "./TurnstileWidget";
 
+const IS_CAPTCHA_ENABLED = process.env.NEXT_PUBLIC_USE_CAPTCHA === "true";
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -74,11 +75,16 @@ export default function ContactForm() {
     const validationErrors = validate(form);
     setErrors(validationErrors);
 
-    if (!captchaToken) {
+    if (IS_CAPTCHA_ENABLED && !captchaToken) {
       setCaptchaError("Please complete the verification check.");
     }
 
-    if (Object.keys(validationErrors).length > 0 || !captchaToken) return;
+    if (
+      Object.keys(validationErrors).length > 0 ||
+      (IS_CAPTCHA_ENABLED && !captchaToken)
+    ) {
+      return;
+    }
 
     setStatus("submitting");
     setErrorMessage("");
@@ -90,7 +96,9 @@ export default function ContactForm() {
       formData.append("phone", form.phone);
       formData.append("company", form.company);
       formData.append("message", form.message);
-      formData.append("cf-turnstile-response", captchaToken);
+      if (IS_CAPTCHA_ENABLED) {
+        formData.append("cf-turnstile-response", captchaToken);
+      }
 
       if (form.attachment) {
         formData.append("attachment", form.attachment);
@@ -288,22 +296,24 @@ export default function ContactForm() {
             />
           </div>
 
-          <div>
-            <TurnstileWidget
-              siteKey={TURNSTILE_SITE_KEY}
-              resetKey={turnstileResetKey}
-              onTokenChange={(token) => {
-                setCaptchaToken(token);
-                if (token) setCaptchaError("");
-              }}
-              onError={(msg) => setCaptchaError(msg)}
-            />
-            {captchaError && (
-              <p className="text-red-500 text-xs mt-1" role="alert">
-                {captchaError}
-              </p>
-            )}
-          </div>
+          {IS_CAPTCHA_ENABLED && (
+            <div>
+              <TurnstileWidget
+                siteKey={TURNSTILE_SITE_KEY}
+                resetKey={turnstileResetKey}
+                onTokenChange={(token) => {
+                  setCaptchaToken(token);
+                  if (token) setCaptchaError("");
+                }}
+                onError={(msg) => setCaptchaError(msg)}
+              />
+              {captchaError && (
+                <p className="text-red-500 text-xs mt-1" role="alert">
+                  {captchaError}
+                </p>
+              )}
+            </div>
+          )}
 
           <div className="flex flex-center justify-center">
             <button
