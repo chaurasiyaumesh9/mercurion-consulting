@@ -16,6 +16,11 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     changeFrequency: "monthly",
     priority: 0.8,
   },
+  {
+    path: "/services/suitescript-2-1-migration",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
   { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
 ];
 

@@ -314,6 +314,53 @@ export default function SuiteCommerceDevelopmentPage() {
           </div>
         </section>
 
+        <section className="bg-white py-16 md:py-20 border-b border-[#EEF7F6]">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              Related services
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <article className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
+                <div>
+                  <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
+                    SuiteScript 2.1 Migration Services
+                  </h3>
+                  <p className="text-[#12201F] text-[16px] leading-relaxed">
+                    Audit existing SuiteScript 1.0 and 2.0 scripts, migrate to SuiteScript 2.1, test in a sandbox, and release safely.
+                  </p>
+                </div>
+                <div>
+                  <Link
+                    href="/services/suitescript-2-1-migration"
+                    className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+                  >
+                    Explore SuiteScript 2.1 migration
+                  </Link>
+                </div>
+              </article>
+
+              <article className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
+                <div>
+                  <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
+                    All NetSuite Consulting Services
+                  </h3>
+                  <p className="text-[#12201F] text-[16px] leading-relaxed">
+                    SuiteCommerce Advanced, SuiteScript automation, NetSuite integrations, and Angular frontend engineering.
+                  </p>
+                </div>
+                <div>
+                  <Link
+                    href="/#services"
+                    className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+                  >
+                    View all services
+                  </Link>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section className="bg-white py-16 md:py-20">
           <div className="max-w-[800px] mx-auto px-6 flex flex-col gap-6">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
