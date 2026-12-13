@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { blogPosts } from "@/app/lib/blogPosts";
 
 const BASE_URL = "https://mercurionconsulting.com";
 
@@ -27,6 +28,14 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/blogs", changeFrequency: "weekly", priority: 0.7 },
+  ...blogPosts.map(
+    (post): SitemapRoute => ({
+      path: `/blogs/${post.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }),
+  ),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

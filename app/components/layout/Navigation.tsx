@@ -10,6 +10,7 @@ const navItems = [
   { label: "Services", href: "/#services" },
   { label: "Case studies", href: "/#professional-projects" },
   { label: "How we work", href: "/#approach" },
+  { label: "Blog", href: "/blogs" },
 ];
 
 export function Navigation() {
@@ -53,7 +54,7 @@ export function Navigation() {
 
           <nav
             aria-label="Main"
-            className="hidden md:flex items-center gap-6 font-medium text-[16px]"
+            className="hidden lg:flex items-center gap-6 font-medium text-[16px]"
           >
             {navItems.map((item) => (
               <Link
@@ -75,7 +76,7 @@ export function Navigation() {
           <button
             type="button"
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="md:hidden text-[#0F3D3E] hover:text-[#0F766E] min-w-11 min-h-11 inline-flex items-center justify-center -mr-2"
+            className="lg:hidden text-[#0F3D3E] hover:text-[#0F766E] min-w-11 min-h-11 inline-flex items-center justify-center -mr-2"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
@@ -90,7 +91,7 @@ export function Navigation() {
         {isMenuOpen && (
           <nav
             aria-label="Mobile"
-            className="md:hidden pt-4 pb-2 mt-4 border-t border-[#D5E5E3]"
+            className="lg:hidden pt-4 pb-2 mt-4 border-t border-[#D5E5E3]"
           >
             <div className="flex flex-col gap-1 font-medium">
               {navItems.map((item) => (

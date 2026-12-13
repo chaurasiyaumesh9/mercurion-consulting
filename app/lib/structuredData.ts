@@ -234,6 +234,34 @@ export const getOrganizationServiceSchema = (
   areaServed: "Worldwide",
 });
 
+// Helper function for blog posts
+export const getBlogPostingSchema = (post: {
+  title: string;
+  description: string;
+  url: string;
+  publishedAt: string;
+}) => ({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: post.title,
+  description: post.description,
+  url: post.url,
+  mainEntityOfPage: post.url,
+  image: "https://mercurionconsulting.com/og-image.webp",
+  datePublished: post.publishedAt,
+  author: {
+    "@type": "Person",
+    name: personStructuredData.name,
+    url: personStructuredData.url,
+    sameAs: personStructuredData.sameAs,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: organizationStructuredData.name,
+    url: organizationStructuredData.url,
+  },
+});
+
 // Helper function for FAQPage schema on pages with visible FAQs
 export const getFaqPageSchema = (
   faqs: Array<{ question: string; answer: string }>,
