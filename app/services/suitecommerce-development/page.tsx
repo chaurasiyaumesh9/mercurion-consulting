@@ -61,6 +61,39 @@ const deliverables = [
   "Support after go-live",
 ];
 
+const storeProblems = [
+  {
+    lead: "Slow pages:",
+    detail:
+      "Oversized images, a CDN that is not set up correctly, Item Search API calls that ask for more fields than the page needs, and third-party or blocking scripts are the usual causes. We find which ones affect your store and fix them.",
+  },
+  {
+    lead: "Customizations that break on upgrade:",
+    detail:
+      "When core files are edited directly, or whole files are copied to change one method, every upgrade becomes risky. We move changes into extensions and extend only what needs to change, so upgrades stay manageable.",
+  },
+  {
+    lead: "Slow checkout scripts:",
+    detail:
+      "Scriptable Cart and user event scripts that run on the website when they only need to run in the back office can slow checkout. We review them and move the work to where it belongs.",
+  },
+  {
+    lead: "SEO page generator problems:",
+    detail:
+      "A broken SEO page generator can go unnoticed until search traffic drops. We check what search engines actually receive.",
+  },
+  {
+    lead: "Landing pages that need a developer for every change:",
+    detail:
+      "Hard-coded promotional pages can be rebuilt with CMS page types, so your marketing team can edit them.",
+  },
+  {
+    lead: "Messy category structure:",
+    detail:
+      "Very deep category trees, products assigned to many categories and saved searches used for navigation slow a store down. We simplify them.",
+  },
+];
+
 const processSteps = [
   {
     title: "1. Understand",
@@ -80,24 +113,31 @@ const processSteps = [
   },
 ];
 
+const onboardingChecklist = [
+  "Access to your NetSuite sandbox and the right roles",
+  "Access to the code repository if there is one",
+  "A short description of what you want changed",
+  "A list of the integrations the store uses",
+];
+
 const relatedWork = [
   {
-    industry: "Global logistics and freight",
-    title: "Order splitting",
+    industry: "Global Logistics & Freight",
+    title: "Order splitting at scale",
     summary:
-      "Large marketplace sales orders are split into fulfillable child orders with Map/Reduce.",
+      "Oversized marketplace-channel sales orders needed to be broken into fulfillable child orders at scale. We automated a multi-order workflow that splits large sales orders into child orders for downstream fulfillment using SuiteScript, Map/Reduce, and Order Management.",
   },
   {
-    industry: "High-volume specialty retail",
+    industry: "High-Volume Specialty Retail",
     title: "Live ShipHawk rates in checkout",
     summary:
-      "Carrier rates calculated during checkout through Scriptable Cart and a SuiteCommerce extension.",
+      "A high-volume specialty retail storefront needed accurate carrier rates during checkout. We integrated ShipHawk through a Scriptable Cart implementation and a SuiteCommerce extension for real-time shipping calculation.",
   },
   {
     industry: "Retail eCommerce",
     title: "Preorders and backorders",
     summary:
-      "Mixed carts are separated at checkout so orders fulfill without manual work.",
+      "Mixed carts containing preorder and in-stock products needed to fulfill accurately without manual order intervention. We built configurable preorder and backorder logic using SuiteCommerce Advanced and SuiteScript to separate preordered items from in-stock items at checkout.",
   },
 ];
 
@@ -125,6 +165,26 @@ const faqs = [
     question: "Do you work with US clients from India?",
     answer:
       "Yes. We are based in India and work with US eCommerce brands and US NetSuite agencies. We agree communication, working hours and release steps with you before the work starts.",
+  },
+  {
+    question: "How long does a SuiteCommerce project take?",
+    answer:
+      "Many projects take around two weeks. It depends on the scope, and we tell you what to expect before we start.",
+  },
+  {
+    question: "How are you priced?",
+    answer:
+      "We work on an hourly basis. We agree the scope and the hours to start with before work begins.",
+  },
+  {
+    question: "Can you make my slow SuiteCommerce store faster?",
+    answer:
+      "Yes. We check images, the CDN setup, Item Search API calls, checkout scripts and third-party scripts, and fix what is slowing the store down.",
+  },
+  {
+    question: "Can you fix customizations that break when we upgrade?",
+    answer:
+      "Yes. We move changes into extensions and extend only what needs to change, so upgrades are easier.",
   },
 ];
 
@@ -233,6 +293,32 @@ export default function SuiteCommerceDevelopmentPage() {
           </div>
         </section>
 
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
+            <div className="flex flex-col gap-3">
+              <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+                Problems we look for on SuiteCommerce stores
+              </h2>
+              <p className="text-lg text-[#12201F] leading-relaxed">
+                Most stores that come to us have one or more of these problems.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {storeProblems.map((problem) => (
+                <p
+                  key={problem.lead}
+                  className="bg-white border border-[#D5E5E3] rounded-xl p-6 text-[16px] md:text-[17px] text-[#12201F] leading-relaxed"
+                >
+                  <strong className="font-bold text-[#12201F]">
+                    {problem.lead}
+                  </strong>{" "}
+                  {problem.detail}
+                </p>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="bg-[#EEF7F6] py-14 md:py-16">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-10">
             <div className="flex flex-col gap-3">
@@ -256,25 +342,80 @@ export default function SuiteCommerceDevelopmentPage() {
         </section>
 
         <section className="bg-white py-16 md:py-20">
-          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
-            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
-              How we work
-            </h2>
-            <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              {processSteps.map((step) => (
-                <li
-                  key={step.title}
-                  className="border-t-[3px] border-[#0D9488] pt-4"
-                >
-                  <strong className="block font-heading text-lg text-[#12201F] mb-1">
-                    {step.title}
-                  </strong>
-                  <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
-                    {step.description}
-                  </p>
-                </li>
-              ))}
-            </ol>
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-14">
+            <div className="flex flex-col gap-8">
+              <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+                How we work
+              </h2>
+              <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                {processSteps.map((step) => (
+                  <li
+                    key={step.title}
+                    className="border-t-[3px] border-[#0D9488] pt-4"
+                  >
+                    <strong className="block font-heading text-lg text-[#12201F] mb-1">
+                      {step.title}
+                    </strong>
+                    <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
+                      {step.description}
+                    </p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            <div className="border-t border-[#D5E5E3] pt-10 grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div className="flex flex-col gap-3">
+                <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                  What a project looks like
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  Many SuiteCommerce projects take around two weeks. The time depends on the scope, and we tell you what we expect before we start. We work in a sandbox first, so nothing changes on your live store until it has been tested. After release we check that checkout, search and key pages work as expected.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                  Technology we work with
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  SuiteCommerce and SuiteCommerce Advanced, SuiteCommerce extensions, SuiteScript 2.x including 2.1, Suitelets and RESTlets for integrations, and JavaScript. The full technology list is on our{" "}
+                  <Link
+                    href="/#professional-projects"
+                    className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                  >
+                    homepage
+                  </Link>
+                  .
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                  How we work with you
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  We work on an hourly basis. We agree the scope and the number of hours to start with, and we report progress as we go. You can hire us for one project, a few hours a week, or ongoing support.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                  What we need to get started
+                </h2>
+                <ul className="space-y-2.5 text-[17px] text-[#12201F]">
+                  {onboardingChecklist.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <Check
+                        className="w-5 h-5 shrink-0 mt-1 text-[#0F766E]"
+                        aria-hidden="true"
+                      />
+                      <span className="leading-relaxed">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 
