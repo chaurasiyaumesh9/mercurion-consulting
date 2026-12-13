@@ -17,6 +17,8 @@ const services = [
     title: "NetSuite System Integrations",
     description:
       "Celigo iPaaS, ShipHawk, Mailchimp, WooCommerce–NetSuite sync, and REST/SOAP API integrations designed around reliable business workflows.",
+    href: "/services/netsuite-integrations",
+    linkLabel: "Explore NetSuite integrations",
   },
   {
     title: "Angular Frontend Engineering",
