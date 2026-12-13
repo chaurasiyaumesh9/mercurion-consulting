@@ -213,6 +213,43 @@ export const getServicePageSchema = (
   },
 });
 
+// Helper function for individual service pages with Organization provider
+export const getOrganizationServiceSchema = (
+  serviceName: string,
+  description: string,
+  url: string,
+  serviceType: string,
+) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: serviceName,
+  serviceType,
+  description,
+  url,
+  provider: {
+    "@type": "Organization",
+    name: organizationStructuredData.name,
+    url: organizationStructuredData.url,
+  },
+  areaServed: "Worldwide",
+});
+
+// Helper function for FAQPage schema on pages with visible FAQs
+export const getFaqPageSchema = (
+  faqs: Array<{ question: string; answer: string }>,
+) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+});
+
 // Helper function for HowTo schema on implementation pages
 export const getHowToSchema = (
   name: string,

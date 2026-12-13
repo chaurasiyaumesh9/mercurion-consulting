@@ -11,6 +11,11 @@ type SitemapRoute = {
 // Explicit list of indexable routes. Add new public routes here as pages launch.
 const INDEXABLE_ROUTES: SitemapRoute[] = [
   { path: "", changeFrequency: "monthly", priority: 1 },
+  {
+    path: "/services/suitecommerce-development",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
   { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
 ];
 
