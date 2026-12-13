@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
@@ -128,7 +129,7 @@ export default function ShipHawkRatesPost() {
 
       <H2>How we approached it</H2>
       <p>
-        A high-volume specialty retail storefront needed accurate carrier rates during checkout. We integrated ShipHawk through a Scriptable Cart implementation and a SuiteCommerce extension for real-time shipping calculation.
+        A high-volume specialty retail storefront needed accurate carrier rates during checkout. We <Link href="/services/netsuite-integrations" className={linkClass}>integrated ShipHawk</Link> through a Scriptable Cart implementation and a SuiteCommerce extension for real-time shipping calculation.
       </p>
 
       <H2>What to test before launch</H2>
