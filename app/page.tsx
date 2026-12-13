@@ -6,6 +6,7 @@ import { ProfessionalProjects } from "./components/sections/ProfessionalProjects
 import { ConsultingApproach } from "./components/sections/ConsultingApproach";
 import { FounderSection } from "./components/sections/FounderSection";
 import { CommonQuestions } from "./components/sections/CommonQuestions";
+import { LatestPosts } from "./components/sections/LatestPosts";
 import { Contact } from "./components/sections/Contact";
 import {
   organizationStructuredData,
@@ -42,6 +43,7 @@ export default function Home() {
         <ConsultingApproach />
         <FounderSection />
         <CommonQuestions />
+        <LatestPosts />
         <Contact />
       </main>
       <Footer />
