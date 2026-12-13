@@ -90,17 +90,29 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
+        {/* GTM loads on the first interaction, or 5s after page load, so it does
+            not block rendering. Events pushed to dataLayer earlier are kept and
+            processed once GTM loads. */}
         {process.env.NODE_ENV === "production" && (
             <Script
                 id="gtm-script"
                 strategy="afterInteractive"
                 dangerouslySetInnerHTML={{
                     __html: `
-                    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-                    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+                    (function(w,d,s,l,i){
+                    var events=['pointerdown','pointermove','touchstart','keydown','scroll'],loaded=false;
+                    w[l]=w[l]||[];
+                    function load(){
+                        if(loaded)return;loaded=true;
+                        events.forEach(function(e){w.removeEventListener(e,load)});
+                        w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+                        var f=d.getElementsByTagName(s)[0],j=d.createElement(s);
+                        j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;
+                        f.parentNode.insertBefore(j,f);
+                    }
+                    function startTimer(){setTimeout(load,5000)}
+                    events.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+                    if(d.readyState==='complete')startTimer();else w.addEventListener('load',startTimer);
                     })(window,document,'script','dataLayer','GTM-NXD85WF5');
                     `,
                 }}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type TurnstileRenderOptions = {
   sitekey: string;
@@ -38,6 +38,7 @@ type TurnstileWidgetProps = {
 
 /**
  * Explicit Cloudflare Turnstile widget supporting Managed, Non-interactive, and Invisible modes.
+ * The script is only loaded once the widget is close to the viewport.
  */
 export function TurnstileWidget({
   siteKey,
@@ -50,11 +51,36 @@ export function TurnstileWidget({
   const onTokenChangeRef = useRef(onTokenChange);
   const onErrorRef = useRef(onError);
 
+  const [isNearViewport, setIsNearViewport] = useState(false);
+
   onTokenChangeRef.current = onTokenChange;
   onErrorRef.current = onError;
 
   useEffect(() => {
-    if (!siteKey) return;
+    const container = containerRef.current;
+    if (!container) return;
+
+    if (!("IntersectionObserver" in window)) {
+      setIsNearViewport(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setIsNearViewport(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "800px 0px" },
+    );
+    observer.observe(container);
+
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!siteKey || !isNearViewport) return;
 
     let cancelled = false;
 
@@ -116,7 +142,7 @@ export function TurnstileWidget({
         widgetIdRef.current = null;
       }
     };
-  }, [siteKey]);
+  }, [siteKey, isNearViewport]);
 
   useEffect(() => {
     if (resetKey === 0) return;
