@@ -311,6 +311,12 @@ export default function NetSuiteIntegrationsPage() {
               </a>{" "}
               in the 2028.2 release. From 2027.1, new SOAP integrations can no longer be built. NetSuite recommends REST web services with OAuth 2.0. We check which of your integrations use SOAP and plan the move to REST.
             </p>
+            <Link
+              href="/blogs/netsuite-soap-to-rest-migration"
+              className="self-start min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+            >
+              Read the SOAP to REST guide
+            </Link>
           </div>
         </section>
 

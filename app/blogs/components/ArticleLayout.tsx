@@ -106,6 +106,8 @@ type ArticleLayoutProps = {
   ctaTitle: string;
   ctaText: string;
   ctaButton: string;
+  /** Service page linked from the second CTA button. */
+  service?: { href: string; label: string };
   children: ReactNode;
 };
 
@@ -116,6 +118,10 @@ export function ArticleLayout({
   ctaTitle,
   ctaText,
   ctaButton,
+  service = {
+    href: "/services/suitecommerce-development",
+    label: "SuiteCommerce development services",
+  },
   children,
 }: ArticleLayoutProps) {
   const articleSchema = getBlogPostingSchema({
@@ -193,10 +199,10 @@ export function ArticleLayout({
                 {ctaButton}
               </Link>
               <Link
-                href="/services/suitecommerce-development"
+                href={service.href}
                 className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
               >
-                SuiteCommerce development services
+                {service.label}
               </Link>
             </div>
           </div>
