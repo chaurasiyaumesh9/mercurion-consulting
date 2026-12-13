@@ -73,12 +73,20 @@ export function ConsultingServices() {
               Scripts on 1.0, 2.0 or 2.x stop working in NetSuite 2028.2. We audit, convert and test them.
             </p>
           </div>
-          <Link
-            href="/#contact"
-            className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] underline-offset-4 hover:underline"
-          >
-            Ask for a script audit
-          </Link>
+          <div className="flex flex-wrap items-center gap-6">
+            <Link
+              href="/services/suitescript-2-1-migration"
+              className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] underline-offset-4 hover:underline"
+            >
+              SuiteScript 2.1 migration services
+            </Link>
+            <Link
+              href="/#contact"
+              className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] underline-offset-4 hover:underline"
+            >
+              Ask for a script audit
+            </Link>
+          </div>
         </div>
       </div>
     </section>
