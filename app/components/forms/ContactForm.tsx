@@ -3,6 +3,10 @@
 import { useState } from "react";
 import { CheckCircle, Mail, Paperclip, Phone, Send } from "lucide-react";
 import { pushDataLayerEvent } from "@/app/lib/analytics";
+import { TurnstileWidget } from "./TurnstileWidget";
+
+const IS_CAPTCHA_ENABLED = process.env.NEXT_PUBLIC_USE_CAPTCHA === "true";
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -32,6 +36,9 @@ export default function ContactForm() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const [captchaToken, setCaptchaToken] = useState("");
+  const [captchaError, setCaptchaError] = useState("");
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
 
   function validate(values: FormState): FormErrors {
     const newErrors: FormErrors = {};
@@ -67,7 +74,17 @@ export default function ContactForm() {
 
     const validationErrors = validate(form);
     setErrors(validationErrors);
-    if (Object.keys(validationErrors).length > 0) return;
+
+    if (IS_CAPTCHA_ENABLED && !captchaToken) {
+      setCaptchaError("Please complete the verification check.");
+    }
+
+    if (
+      Object.keys(validationErrors).length > 0 ||
+      (IS_CAPTCHA_ENABLED && !captchaToken)
+    ) {
+      return;
+    }
 
     setStatus("submitting");
     setErrorMessage("");
@@ -79,6 +96,9 @@ export default function ContactForm() {
       formData.append("phone", form.phone);
       formData.append("company", form.company);
       formData.append("message", form.message);
+      if (IS_CAPTCHA_ENABLED) {
+        formData.append("cf-turnstile-response", captchaToken);
+      }
 
       if (form.attachment) {
         formData.append("attachment", form.attachment);
@@ -89,7 +109,14 @@ export default function ContactForm() {
         body: formData,
       });
 
-      if (!res.ok) throw new Error("Failed");
+      if (!res.ok) {
+        const data = (await res.json().catch(() => null)) as {
+          error?: string;
+        } | null;
+        throw new Error(
+          data?.error || "Something went wrong. Please try again.",
+        );
+      }
 
       pushDataLayerEvent("contact_form_submit", {
         form_name: "contact_form",
@@ -99,9 +126,18 @@ export default function ContactForm() {
       setStatus("success");
       setForm(INITIAL_FORM);
       setErrors({});
-    } catch {
+      setCaptchaToken("");
+      setCaptchaError("");
+      setTurnstileResetKey((prev) => prev + 1);
+    } catch (err) {
       setStatus("error");
-      setErrorMessage("Something went wrong. Please try again.");
+      setErrorMessage(
+        err instanceof Error
+          ? err.message
+          : "Something went wrong. Please try again.",
+      );
+      setCaptchaToken("");
+      setTurnstileResetKey((prev) => prev + 1);
     }
   }
 
@@ -259,6 +295,25 @@ export default function ContactForm() {
               }
             />
           </div>
+
+          {IS_CAPTCHA_ENABLED && (
+            <div>
+              <TurnstileWidget
+                siteKey={TURNSTILE_SITE_KEY}
+                resetKey={turnstileResetKey}
+                onTokenChange={(token) => {
+                  setCaptchaToken(token);
+                  if (token) setCaptchaError("");
+                }}
+                onError={(msg) => setCaptchaError(msg)}
+              />
+              {captchaError && (
+                <p className="text-red-500 text-xs mt-1" role="alert">
+                  {captchaError}
+                </p>
+              )}
+            </div>
+          )}
 
           <div className="flex flex-center justify-center">
             <button
