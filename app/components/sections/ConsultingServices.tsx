@@ -5,6 +5,8 @@ const services = [
     title: "SuiteCommerce Advanced Development",
     description:
       "Storefront customization across checkout, cart, PLP, and PDP; SCA theme and extension development; and controlled version upgrades for production eCommerce sites.",
+    href: "/services/suitecommerce-development",
+    linkLabel: "Explore SuiteCommerce development",
   },
   {
     title: "SuiteScript Development",
@@ -38,14 +40,26 @@ export function ConsultingServices() {
           {services.map((service) => (
             <article
               key={service.title}
-              className="border border-[#D5E5E3] rounded-xl p-7 bg-white"
+              className="border border-[#D5E5E3] rounded-xl p-7 bg-white flex flex-col justify-between gap-4"
             >
-              <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
-                {service.title}
-              </h3>
-              <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
-                {service.description}
-              </p>
+              <div>
+                <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
+                  {service.title}
+                </h3>
+                <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
+                  {service.description}
+                </p>
+              </div>
+              {"href" in service && service.href && (
+                <div>
+                  <Link
+                    href={service.href}
+                    className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+                  >
+                    {service.linkLabel}
+                  </Link>
+                </div>
+              )}
             </article>
           ))}
         </div>
