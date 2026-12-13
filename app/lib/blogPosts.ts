@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-soap-to-rest-migration",
+    title: "NetSuite SOAP to REST Migration: Key Dates and Steps",
+    metaTitle: "NetSuite SOAP to REST Migration: Dates and Steps | Mercurion",
+    description:
+      "NetSuite plans to remove SOAP web services in 2028.2, and older versions stop sooner. See the dates, how to find SOAP integrations and how to move to REST.",
+    publishedAt: "2026-12-13",
+  },
+  {
     slug: "shiphawk-live-rates-suitecommerce-checkout",
     title: "How to Show Live ShipHawk Rates in SuiteCommerce Checkout",
     metaTitle: "ShipHawk in SuiteCommerce: Live Checkout Rates | Mercurion",
