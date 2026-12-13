@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const faqs = [
   {
     question: "Do you work with US clients?",
@@ -13,6 +15,8 @@ const faqs = [
     question: "Can NetSuite agencies work with you?",
     answer:
       "Yes. We can add SuiteCommerce and SuiteScript capacity to your delivery team.",
+    href: "/netsuite-agency-partner",
+    linkLabel: "White-label NetSuite development for agencies",
   },
   {
     question: "How soon will we hear back?",
@@ -36,6 +40,14 @@ export function CommonQuestions() {
               <p className="text-[17px] text-[#12201F] leading-relaxed">
                 {faq.answer}
               </p>
+              {faq.href && (
+                <Link
+                  href={faq.href}
+                  className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+                >
+                  {faq.linkLabel}
+                </Link>
+              )}
             </div>
           ))}
         </div>

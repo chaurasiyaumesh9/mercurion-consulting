@@ -52,6 +52,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/netsuite-agency-partner"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
+                  White-Label for NetSuite Agencies
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/#services"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >

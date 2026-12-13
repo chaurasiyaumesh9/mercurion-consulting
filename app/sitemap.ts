@@ -21,6 +21,11 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     changeFrequency: "monthly",
     priority: 0.8,
   },
+  {
+    path: "/netsuite-agency-partner",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
   { path: "/contact", changeFrequency: "monthly", priority: 0.9 },
 ];
 
