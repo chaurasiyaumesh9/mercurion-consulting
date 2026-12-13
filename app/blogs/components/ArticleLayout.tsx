@@ -1,0 +1,209 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { Footer } from "@/app/components/layout/Footer";
+import { Navigation } from "@/app/components/layout/Navigation";
+import { type BlogPost, formatPostDate } from "@/app/lib/blogPosts";
+import {
+  getBlogPostingSchema,
+  getFaqPageSchema,
+} from "@/app/lib/structuredData";
+
+const IMAGE = {
+  url: "https://mercurionconsulting.com/og-image.webp",
+  width: 1200,
+  height: 630,
+  alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
+};
+
+const getPostUrl = (post: BlogPost) =>
+  `https://mercurionconsulting.com/blogs/${post.slug}`;
+
+export function getPostMetadata(post: BlogPost): Metadata {
+  return {
+    title: post.metaTitle,
+    description: post.description,
+    alternates: { canonical: getPostUrl(post) },
+    openGraph: {
+      type: "article",
+      locale: "en_US",
+      url: getPostUrl(post),
+      title: post.metaTitle,
+      description: post.description,
+      siteName: "Mercurion Consulting",
+      publishedTime: post.publishedAt,
+      authors: ["Umesh Chaurasiya"],
+      images: [IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.metaTitle,
+      description: post.description,
+      images: [{ url: IMAGE.url, alt: IMAGE.alt }],
+    },
+  };
+}
+
+export const linkClass =
+  "font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors";
+
+export function H2({ children }: { children: ReactNode }) {
+  return (
+    <h2 className="font-heading text-2xl md:text-[30px] font-bold leading-[1.25] text-[#12201F] pt-6">
+      {children}
+    </h2>
+  );
+}
+
+export function DataTable({
+  label,
+  headers,
+  rows,
+}: {
+  label: string;
+  headers: string[];
+  rows: string[][];
+}) {
+  return (
+    <div
+      role="region"
+      aria-label={label}
+      tabIndex={0}
+      className="overflow-x-auto border border-[#D5E5E3] rounded-xl"
+    >
+      <table className="w-full min-w-[560px] text-left text-[16px]">
+        <thead className="bg-[#EEF7F6]">
+          <tr>
+            {headers.map((header) => (
+              <th key={header} scope="col" className="p-4 font-bold">
+                {header}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row[0]} className="border-t border-[#D5E5E3] align-top">
+              <th scope="row" className="p-4 font-medium">
+                {row[0]}
+              </th>
+              {row.slice(1).map((cell, index) => (
+                <td key={headers[index + 1]} className="p-4">
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+type ArticleLayoutProps = {
+  post: BlogPost;
+  faqs: Array<{ question: string; answer: string }>;
+  ctaTitle: string;
+  ctaText: string;
+  ctaButton: string;
+  children: ReactNode;
+};
+
+/** Shared page shell for blog posts: header, body, questions, CTA and JSON-LD. */
+export function ArticleLayout({
+  post,
+  faqs,
+  ctaTitle,
+  ctaText,
+  ctaButton,
+  children,
+}: ArticleLayoutProps) {
+  const articleSchema = getBlogPostingSchema({
+    title: post.title,
+    description: post.description,
+    url: getPostUrl(post),
+    publishedAt: post.publishedAt,
+  });
+
+  return (
+    <div className="min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(getFaqPageSchema(faqs)),
+        }}
+      />
+
+      <Navigation />
+
+      <main>
+        <article>
+          <header className="bg-[#0F3D3E] text-white">
+            <div className="max-w-[800px] mx-auto px-6 py-14 md:py-[72px] flex flex-col gap-5">
+              <Link
+                href="/blogs"
+                className="self-start min-h-11 inline-flex items-center font-bold text-[#99F6E4] hover:text-white transition-colors"
+              >
+                All articles
+              </Link>
+              <h1 className="font-heading text-3xl sm:text-4xl md:text-[44px] font-bold leading-[1.15] tracking-tight text-white">
+                {post.title}
+              </h1>
+              <p className="text-[#E2F3F1] text-[16px] md:text-[17px] leading-relaxed">
+                By Umesh Chaurasiya, founder and lead consultant, Mercurion Consulting ·{" "}
+                <time dateTime={post.publishedAt}>
+                  {formatPostDate(post.publishedAt)}
+                </time>
+              </p>
+            </div>
+          </header>
+
+          <div className="max-w-[800px] mx-auto px-6 py-12 md:py-16 flex flex-col gap-5 text-[17px] md:text-lg text-[#12201F] leading-relaxed [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2">
+            {children}
+
+            <H2>Questions</H2>
+            {faqs.map((faq) => (
+              <div key={faq.question}>
+                <h3 className="font-heading text-[19px] font-bold mb-1">
+                  {faq.question}
+                </h3>
+                <p>{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </article>
+
+        <section className="bg-[#0F3D3E] text-white py-14 md:py-16">
+          <div className="max-w-[800px] mx-auto px-6 flex flex-col gap-6 items-start">
+            <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-white">
+              {ctaTitle}
+            </h2>
+            <p className="text-[#E2F3F1] text-lg leading-relaxed">
+              {ctaText}
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <Link
+                href="/#contact"
+                className="bg-[#2DD4BF] text-[#06201F] hover:bg-[#5EEAD4] font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
+              >
+                {ctaButton}
+              </Link>
+              <Link
+                href="/services/suitecommerce-development"
+                className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
+              >
+                SuiteCommerce development services
+              </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
