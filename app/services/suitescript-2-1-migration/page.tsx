@@ -57,24 +57,18 @@ const migrationItems = [
   "Scripts used by integrations and connectors",
 ];
 
-const migrationSteps = [
-  {
-    title: "1. Audit",
-    description: "List every script, what it does and whether it is still used.",
-  },
-  {
-    title: "2. Plan",
-    description:
-      "Decide which scripts to migrate, rewrite or retire, and in what order.",
-  },
-  {
-    title: "3. Migrate and test",
-    description: "Convert the scripts and test them in a sandbox.",
-  },
-  {
-    title: "4. Release",
-    description: "Deploy in stages and watch the results.",
-  },
+const attentionItems = [
+  "The 1.0 API is different from 2.x. A call such as nlapiLoadRecord becomes record.load, and the structure of the script changes, not just the syntax.",
+  "The newer runtime is stricter. Code that worked before can behave differently or be rejected.",
+  "Dates, numbers and JSON can come out differently. A script can run without errors and still produce different values, so we compare outputs.",
+  "RESTlets and integrations: changes to response format, error handling or data types can affect the systems that receive the data.",
+  "Client scripts: modern syntax that older browsers cannot run, and shared modules used on both server and client.",
+];
+
+const onboardingItems = [
+  "Access to your NetSuite sandbox and the right roles",
+  "Access to the script files or repository if there is one",
+  "A list of the integrations that use scripts",
 ];
 
 const faqs = [
@@ -94,9 +88,24 @@ const faqs = [
       "No. Part of the audit is deciding which scripts to migrate, rewrite or retire.",
   },
   {
+    question: "How do you test migrated scripts?",
+    answer:
+      "In a sandbox that matches production. We compare the results with the original scripts and test the full business process.",
+  },
+  {
     question: "Can you migrate scripts used by integrations?",
     answer:
       "Yes. We check scripts used by integrations and connectors as part of the audit.",
+  },
+  {
+    question: "How are you priced?",
+    answer:
+      "We work on an hourly basis. The audit gives you an estimate of the hours before the migration starts.",
+  },
+  {
+    question: "Will my live account be affected during the migration?",
+    answer:
+      "No. The work is done and tested in a sandbox, and we release to production in stages.",
   },
   {
     question: "Do you work with US NetSuite agencies?",
@@ -172,7 +181,7 @@ export default function SuiteScriptMigrationPage() {
               SuiteScript 2.1 Migration Services
             </h1>
             <p className="max-w-[760px] text-lg md:text-[20px] leading-relaxed text-[#E2F3F1]">
-              NetSuite is phasing out older SuiteScript versions. We audit your existing scripts, migrate the ones you need to SuiteScript 2.1, test them and release them safely. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of experience and works on every project himself.
+              NetSuite is phasing out older SuiteScript versions. We audit your existing scripts, migrate the ones you need to SuiteScript 2.1, test them in a sandbox and release them in stages. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of experience and works on every project himself.
             </p>
             <div className="pt-1">
               <AuditCtaLinks location="service_suitescript_migration_hero" />
@@ -186,7 +195,7 @@ export default function SuiteScriptMigrationPage() {
               Why migrate now
             </h2>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              NetSuite has announced a phase-out of older SuiteScript versions, with SuiteScript 2.1 as the supported version going forward. The dates are published in NetSuite&apos;s release notes. Scripts that are not migrated are at risk of stopping, and a migration needs time for auditing and testing, so it is safer to start early.
+              NetSuite has announced a phase-out of older SuiteScript versions, with SuiteScript 2.1 as the supported version going forward. The dates are published in NetSuite&apos;s release notes. Scripts that are not migrated are at risk of stopping. A migration also needs time for auditing and testing, so it is safer to start early.
             </p>
           </div>
         </section>
@@ -216,25 +225,98 @@ export default function SuiteScriptMigrationPage() {
         </section>
 
         <section className="bg-[#F5F8F8] py-16 md:py-20">
-          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
-            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
-              How the migration works
-            </h2>
-            <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              {migrationSteps.map((step) => (
-                <li
-                  key={step.title}
-                  className="border-t-[3px] border-[#0D9488] pt-4"
-                >
-                  <strong className="block font-heading text-lg text-[#12201F] mb-1">
-                    {step.title}
-                  </strong>
-                  <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
-                    {step.description}
-                  </p>
-                </li>
-              ))}
-            </ol>
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="bg-white border border-[#D5E5E3] border-t-[3px] border-t-[#0D9488] rounded-xl p-7 flex flex-col gap-3">
+                <h2 className="font-heading text-2xl font-bold leading-[1.2] text-[#12201F]">
+                  Step 1: audit your scripts
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  We list every script and check its version, type, deployments, the records it works on and whether it is still in use. We map what each script depends on: workflows, saved searches, custom records and fields, shared modules and external systems. We also find out who owns each script, because some come from partners or bundles. Recently written scripts are checked too, because they are not always on 2.1. Each script is rated by how critical it is to your business, which decides the order and the depth of testing.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#D5E5E3] border-t-[3px] border-t-[#0D9488] rounded-xl p-7 flex flex-col gap-3">
+                <h2 className="font-heading text-2xl font-bold leading-[1.2] text-[#12201F]">
+                  Step 2: decide what to do with each script
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  For every script we choose one of four actions: retire it, replace it, refactor it or migrate it. Many accounts have scripts nobody uses any more, and removing them makes the migration smaller.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-6">
+              <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+                What usually needs attention
+              </h2>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {attentionItems.map((item) => (
+                  <li
+                    key={item}
+                    className="bg-white border border-[#D5E5E3] rounded-xl p-6 flex items-start gap-3"
+                  >
+                    <Check
+                      className="w-5 h-5 shrink-0 mt-1 text-[#0F766E]"
+                      aria-hidden="true"
+                    />
+                    <span className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">
+                      {item}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="bg-white border border-[#D5E5E3] border-t-[3px] border-t-[#0D9488] rounded-xl p-7 flex flex-col gap-3">
+                <h2 className="font-heading text-2xl font-bold leading-[1.2] text-[#12201F]">
+                  Step 3: migrate and test
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  We test in a sandbox that matches your production account, and we check that its integrations do not point at live order, payment or warehouse systems. We migrate one group of scripts at a time and compare the results with the original: field values, amounts, dates, search results and the data sent to other systems. We test the whole business process, not only whether the script runs.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#D5E5E3] border-t-[3px] border-t-[#0D9488] rounded-xl p-7 flex flex-col gap-3">
+                <h2 className="font-heading text-2xl font-bold leading-[1.2] text-[#12201F]">
+                  Step 4: release in stages
+                </h2>
+                <p className="text-[17px] text-[#12201F] leading-relaxed">
+                  We deploy in stages, starting with the less critical scripts, and watch the results after each release.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div className="flex flex-col gap-3">
+              <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                How we work with you
+              </h2>
+              <p className="text-[17px] text-[#12201F] leading-relaxed">
+                We work on an hourly basis. The audit gives you a clear list of scripts and an estimate of the hours before the migration starts. You can hire us for one migration or as an ongoing part of your team.
+              </p>
+            </div>
+
+            <div className="flex flex-col gap-3">
+              <h2 className="font-heading text-2xl md:text-[28px] font-bold leading-[1.2] text-[#12201F]">
+                What we need to get started
+              </h2>
+              <ul className="space-y-2.5 text-[17px] text-[#12201F]">
+                {onboardingItems.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check
+                      className="w-5 h-5 shrink-0 mt-1 text-[#0F766E]"
+                      aria-hidden="true"
+                    />
+                    <span className="leading-relaxed">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </section>
 
