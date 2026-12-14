@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { CheckCircle, Mail, Paperclip, Phone, Send } from "lucide-react";
 import { pushDataLayerEvent } from "@/app/lib/analytics";
+import { appendLeadSource } from "@/app/lib/leadSource";
 import { TurnstileWidget } from "./TurnstileWidget";
 
 const IS_CAPTCHA_ENABLED = process.env.NEXT_PUBLIC_USE_CAPTCHA === "true";
@@ -96,6 +97,7 @@ export default function ContactForm() {
       formData.append("phone", form.phone);
       formData.append("company", form.company);
       formData.append("message", form.message);
+      appendLeadSource(formData);
       if (IS_CAPTCHA_ENABLED) {
         formData.append("cf-turnstile-response", captchaToken);
       }
@@ -165,7 +167,7 @@ export default function ContactForm() {
           </div>
           <h3 className="font-heading text-2xl font-bold text-[#12201F] mb-2">Thank You!</h3>
           <p className="text-[#4B5F5D] text-center">
-            Your message has been sent successfully. I&apos;ll get back to you
+            Your message has been sent successfully. We&apos;ll get back to you
             soon!
           </p>
         </div>
