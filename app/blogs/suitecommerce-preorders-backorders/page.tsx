@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
@@ -141,7 +142,7 @@ export default function PreordersBackordersPost() {
         >
           Commit setting
         </a>{" "}
-        controls whether a line ships as stock becomes available or only when it is complete. The Ship Complete box holds the whole order until every item is ready. Splitting one web order into separate orders usually needs custom work.
+        controls whether a line ships as stock becomes available or only when it is complete. The Ship Complete box holds the whole order until every item is ready. <Link href="/blogs/netsuite-split-sales-order" className={linkClass}>Splitting one web order into separate orders</Link> usually needs custom work.
       </p>
 
       <H2>Plan the payment before launch</H2>
@@ -190,7 +191,7 @@ export default function PreordersBackordersPost() {
         <li>An item that sells out while it is in the cart</li>
         <li>Discounts, tax and shipping on a mixed cart</li>
         <li>The order confirmation email</li>
-        <li>A cancelled preorder</li>
+        <li><Link href="/blogs/suitecommerce-cancel-order" className={linkClass}>A cancelled preorder</Link></li>
         <li>The day stock arrives: which orders are filled first?</li>
       </ol>
     </ArticleLayout>

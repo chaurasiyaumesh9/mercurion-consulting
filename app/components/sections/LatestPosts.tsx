@@ -9,7 +9,7 @@ export function LatestPosts() {
           From the blog
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {blogPosts.slice(0, 4).map((post) => (
+          {blogPosts.slice(0, 6).map((post) => (
             <article
               key={post.slug}
               className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3"

@@ -140,7 +140,7 @@ export default function ShipHawkRatesPost() {
         <li>An address in Alaska, Hawaii or Canada, if you ship there</li>
         <li>Changing the address after rates are shown</li>
         <li>Changing the quantity after rates are shown</li>
-        <li>Free shipping and discount codes</li>
+        <li><Link href="/blogs/suitecommerce-free-shipping-rules" className={linkClass}>Free shipping</Link> and discount codes</li>
         <li>An item with no weight</li>
         <li>The rate service not answering</li>
         <li>The shipping method and cost saved on the sales order</li>
