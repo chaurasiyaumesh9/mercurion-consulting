@@ -1,5 +1,6 @@
 import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
+import { LEAD_SOURCE_FIELDS } from "@/app/lib/leadSource";
 
 const TURNSTILE_VERIFY_URL =
   "https://challenges.cloudflare.com/turnstile/v0/siteverify";
@@ -8,6 +9,16 @@ type TurnstileVerifyResponse = {
   success: boolean;
   "error-codes"?: string[];
 };
+
+/** Form values are untrusted, so show them as plain text in the HTML email. */
+function escapeHtml(value: FormDataEntryValue | null): string {
+  return (typeof value === "string" ? value : "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
 
 async function verifyTurnstileToken(
   token: string,
@@ -87,6 +98,12 @@ export async function POST(req: Request) {
     const message = formData.get("message");
     const file = formData.get("attachment") as File | null;
 
+    const leadSourceHtml = LEAD_SOURCE_FIELDS.map(([field, label]) => {
+      const value = formData.get(field);
+      const text = typeof value === "string" ? value.slice(0, 200) : "";
+      return `<p><b>${label}:</b> ${escapeHtml(text || "not available")}</p>`;
+    }).join("");
+
     let attachmentBuffer = null;
 
     if (file && file.size > 0) {
@@ -124,13 +141,17 @@ export async function POST(req: Request) {
       html: `
         <h3>New Website Enquiry</h3>
 
-        <p><b>Name:</b> ${name}</p>
-        <p><b>Email:</b> ${email}</p>
-        <p><b>Phone:</b> ${phone}</p>
-        <p><b>Company:</b> ${company}</p>
+        <p><b>Name:</b> ${escapeHtml(name)}</p>
+        <p><b>Email:</b> ${escapeHtml(email)}</p>
+        <p><b>Phone:</b> ${escapeHtml(phone)}</p>
+        <p><b>Company:</b> ${escapeHtml(company)}</p>
 
         <p><b>Message:</b></p>
-        <p>${message}</p>
+        <p style="white-space: pre-wrap">${escapeHtml(message)}</p>
+
+        <hr>
+        <h4>Lead source</h4>
+        ${leadSourceHtml}
       `,
 
       attachments:
