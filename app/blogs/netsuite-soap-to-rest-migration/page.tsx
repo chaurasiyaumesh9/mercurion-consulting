@@ -150,7 +150,7 @@ export default function SoapToRestPost() {
 
       <H2>Check your scripts at the same time</H2>
       <p>
-        NetSuite also plans to require SuiteScript 2.1 for all scripts in 2028.2. If an integration uses older scripts, review both together. See our <Link href="/services/suitescript-2-1-migration" className={linkClass}>SuiteScript 2.1 migration services</Link>.
+        NetSuite also plans to require SuiteScript 2.1 for all scripts in 2028.2. If an integration uses older scripts, review both together. Start with <Link href="/blogs/find-scripts-not-on-suitescript-2-1" className={linkClass}>how to find scripts that are not on 2.1</Link>, or see our <Link href="/services/suitescript-2-1-migration" className={linkClass}>SuiteScript 2.1 migration services</Link>.
       </p>
     </ArticleLayout>
   );

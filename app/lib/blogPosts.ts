@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "find-scripts-not-on-suitescript-2-1",
+    title: "How to Find NetSuite Scripts That Are Not on SuiteScript 2.1",
+    metaTitle: "How to Find Scripts Not on SuiteScript 2.1 | Mercurion",
+    description:
+      "From NetSuite 2028.2, all scripts must use SuiteScript 2.1. See three ways to find older scripts, what to record, and which ones to fix first.",
+    publishedAt: "2026-12-14",
+  },
+  {
     slug: "netsuite-soap-to-rest-migration",
     title: "NetSuite SOAP to REST Migration: Key Dates and Steps",
     metaTitle: "NetSuite SOAP to REST Migration: Dates and Steps | Mercurion",
