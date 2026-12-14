@@ -242,7 +242,14 @@ export default function SuiteScriptMigrationPage() {
                   Step 1: audit your scripts
                 </h2>
                 <p className="text-[17px] text-[#12201F] leading-relaxed">
-                  We list every script and check its version, type, deployments, the records it works on and whether it is still in use. We map what each script depends on: workflows, saved searches, custom records and fields, shared modules and external systems. We also find out who owns each script, because some come from partners or bundles. Recently written scripts are checked too, because they are not always on 2.1. Each script is rated by how critical it is to your business, which decides the order and the depth of testing.
+                  We list every script and check its version, type, deployments, the records it works on and whether it is still in use. We map what each script depends on: workflows, saved searches, custom records and fields, shared modules and external systems. We also find out who owns each script, because some come from partners or bundles. Recently written scripts are checked too, because they are not always on 2.1. Each script is rated by how critical it is to your business, which decides the order and the depth of testing. To make a first list yourself, see{" "}
+                  <Link
+                    href="/blogs/find-scripts-not-on-suitescript-2-1"
+                    className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                  >
+                    how to find scripts that are not on 2.1
+                  </Link>
+                  .
                 </p>
               </div>
 
