@@ -11,7 +11,7 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitescript-2-1-migration";
-const PAGE_TITLE = "SuiteScript 2.1 Migration Services | Mercurion";
+const PAGE_TITLE = "SuiteScript 1.0 to 2.1 Migration Services | Mercurion";
 const PAGE_DESCRIPTION =
   "SuiteScript 1.0 to 2.1 migration for NetSuite teams. We audit your scripts, migrate and test them, and release without breaking your business.";
 
@@ -80,7 +80,7 @@ const faqs = [
   {
     question: "When does SuiteScript 2.1 become mandatory?",
     answer:
-      "NetSuite has announced a timeline that phases out older SuiteScript versions. The dates are in NetSuite's release notes, and we check your scripts against the current timeline during the audit.",
+      "Oracle's timeline says all new and existing scripts must use SuiteScript 2.1 in the NetSuite 2028.2 release. We check your scripts against the current timeline during the audit.",
   },
   {
     question: "Does every script need to be migrated?",
@@ -195,7 +195,17 @@ export default function SuiteScriptMigrationPage() {
               Why migrate now
             </h2>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              NetSuite has announced a phase-out of older SuiteScript versions, with SuiteScript 2.1 as the supported version going forward. The dates are published in NetSuite&apos;s release notes. Scripts that are not migrated are at risk of stopping. A migration also needs time for auditing and testing, so it is safer to start early.
+              From the NetSuite 2028.2 release, all new and existing scripts must use SuiteScript 2.1, according to{" "}
+              <a
+                href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7161922360.html"
+                className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+              >
+                Oracle&apos;s transition timeline
+              </a>
+              . Support for SuiteScript 1.0, 2.0 and 2.x is expected to be removed in that release.
+            </p>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              SuiteScript 1.0 is affected sooner. From 2027.1, NetSuite plans to support it for critical issues only. Scripts that are not migrated are at risk of stopping. A migration also needs time for auditing and testing, so it is safer to start early.
             </p>
           </div>
         </section>
@@ -327,7 +337,14 @@ export default function SuiteScriptMigrationPage() {
                 Who it is for
               </h2>
               <p className="max-w-[780px] text-lg text-[#12201F] leading-relaxed">
-                NetSuite teams with older custom scripts, and US NetSuite agencies that need a SuiteScript developer for a client migration.
+                NetSuite teams with older custom scripts, and US NetSuite agencies that need a SuiteScript developer for a client migration. Agencies can read more about our{" "}
+                <Link
+                  href="/netsuite-agency-partner"
+                  className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                >
+                  white-label NetSuite developers
+                </Link>
+                .
               </p>
             </div>
 

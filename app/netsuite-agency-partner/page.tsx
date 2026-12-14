@@ -260,6 +260,27 @@ export default function NetSuiteAgencyPartnerPage() {
           </div>
         </section>
 
+        <section className="bg-[#EEF7F6] py-14 md:py-16">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-4">
+            <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
+              White-label SuiteCommerce developers
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              SuiteCommerce work needs two skills together: storefront development and NetSuite. If your team is strong in NetSuite but does not build storefronts every day, we can take the SuiteCommerce part of a client project and work under your brand.
+            </p>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              That can be a new extension, a checkout change, theme work, a slow store, or customizations that break on upgrade. We move changes into extensions where we can, so your team can maintain the store after we finish. See what we cover in{" "}
+              <Link
+                href="/services/suitecommerce-development"
+                className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+              >
+                SuiteCommerce development
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         <section className="bg-white py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">

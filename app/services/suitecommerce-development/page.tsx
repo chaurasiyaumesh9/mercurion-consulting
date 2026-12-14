@@ -11,7 +11,7 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitecommerce-development";
-const PAGE_TITLE = "SuiteCommerce Developer for eCommerce Brands | Mercurion";
+const PAGE_TITLE = "SuiteCommerce Developer & Consultant | Mercurion";
 const PAGE_DESCRIPTION =
   "SuiteCommerce developer for eCommerce brands: custom checkout, shipping rates, order logic and NetSuite integrations. Talk to a consultant.";
 
@@ -275,6 +275,17 @@ export default function SuiteCommerceDevelopmentPage() {
           </div>
         </section>
 
+        <section className="bg-[#EEF7F6] py-14 md:py-16">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-3">
+            <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
+              What does a SuiteCommerce consultant do?
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              A SuiteCommerce consultant works out what your store needs and how it should fit with NetSuite. A SuiteCommerce developer builds it. We do both, so the person who plans the work also understands the code.
+            </p>
+          </div>
+        </section>
+
         <section className="bg-white py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
@@ -332,7 +343,14 @@ export default function SuiteCommerceDevelopmentPage() {
                 Who it is for
               </h2>
               <p className="max-w-[780px] text-lg text-[#12201F] leading-relaxed">
-                eCommerce brands already on NetSuite, and US NetSuite agencies that need a SuiteCommerce developer for a client project.
+                eCommerce brands already on NetSuite, and US NetSuite agencies that need a SuiteCommerce developer for a client project. Agencies can read more about our{" "}
+                <Link
+                  href="/netsuite-agency-partner"
+                  className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                >
+                  white-label SuiteCommerce developers
+                </Link>
+                .
               </p>
             </div>
 

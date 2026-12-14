@@ -8,8 +8,8 @@ export function LatestPosts() {
         <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
           From the blog
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {blogPosts.slice(0, 2).map((post) => (
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          {blogPosts.slice(0, 3).map((post) => (
             <article
               key={post.slug}
               className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3"
