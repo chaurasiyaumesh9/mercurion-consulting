@@ -10,6 +10,30 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-split-sales-order",
+    title: "How to Split a NetSuite Sales Order into Multiple Orders",
+    metaTitle: "NetSuite Split Sales Order: A Practical Guide | Mercurion",
+    description:
+      "When to split a NetSuite sales order and when to split only the fulfillment, how a map/reduce script does it, and how to avoid duplicate orders.",
+    publishedAt: "2026-12-14",
+  },
+  {
+    slug: "suitecommerce-free-shipping-rules",
+    title: "SuiteCommerce Free Shipping Rules: How to Set Them Up",
+    metaTitle: "SuiteCommerce Free Shipping Rules: Setup Guide | Mercurion",
+    description:
+      "How to set up free shipping in SuiteCommerce by order value, item, state or customer group, which rules need no code, and when to use Scriptable Cart.",
+    publishedAt: "2026-12-14",
+  },
+  {
+    slug: "suitecommerce-cancel-order",
+    title: "How to Let Customers Cancel Orders in SuiteCommerce",
+    metaTitle: "SuiteCommerce Cancel Order: Self-Service Guide | Mercurion",
+    description:
+      "Why the Cancel Purchase button is missing in SuiteCommerce, which order statuses allow it, what happens to the payment, and how to add your own rules.",
+    publishedAt: "2026-12-14",
+  },
+  {
     slug: "find-scripts-not-on-suitescript-2-1",
     title: "How to Find NetSuite Scripts That Are Not on SuiteScript 2.1",
     metaTitle: "How to Find Scripts Not on SuiteScript 2.1 | Mercurion",
