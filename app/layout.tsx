@@ -100,7 +100,8 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         {/* GTM loads on the first interaction, or 5s after page load, so it does
             not block rendering. Events pushed to dataLayer earlier are kept and
-            processed once GTM loads. */}
+            processed once GTM loads. It runs only on the live domain, so local
+            builds and Vercel previews do not add visits to Analytics. */}
         {process.env.NODE_ENV === "production" && (
             <Script
                 id="gtm-script"
@@ -108,6 +109,7 @@ export default function RootLayout({
                 dangerouslySetInnerHTML={{
                     __html: `
                     (function(w,d,s,l,i){
+                    if(!/^(www\\.)?mercurionconsulting\\.com$/.test(w.location.hostname))return;
                     var events=['pointerdown','pointermove','touchstart','keydown','scroll'],loaded=false;
                     w[l]=w[l]||[];
                     function load(){
