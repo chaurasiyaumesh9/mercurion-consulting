@@ -64,6 +64,10 @@ export default function FreeShippingRulesPost() {
       ctaTitle="Is your free shipping rule not working?"
       ctaText="We set up shipping rules in SuiteCommerce and fix checkouts that show the wrong shipping cost."
       ctaButton="Tell us your shipping rule"
+      service={{
+        href: "/services/suitecommerce-support",
+        label: "SuiteCommerce support",
+      }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
         <strong>Short answer:</strong> NetSuite can handle most free shipping rules without code. Use the shipping item for order value, items and location. Use a shipping promotion for customer groups, coupon codes and dates. You usually need custom work only when several conditions must all be true at the same time.
