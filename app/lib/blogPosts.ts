@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-invalid-login-attempt",
+    title: 'Celigo "Invalid login attempt" Error in NetSuite: How to Fix It',
+    metaTitle: "Celigo Invalid Login Attempt in NetSuite: Fix | Mercurion",
+    description:
+      'How to fix the Celigo "Invalid login attempt" error in NetSuite: read the Login Audit Trail, then check the token, sandbox refresh, integration record and role.',
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-record-has-been-changed",
     title: 'Celigo "Record has been changed" Error in NetSuite: How to Fix It',
     metaTitle: "Celigo Record Has Been Changed Error: How to Fix | Mercurion",
