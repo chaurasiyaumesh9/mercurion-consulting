@@ -36,6 +36,14 @@ export function Footer() {
             <ul className="space-y-0 text-sm">
               <li>
                 <Link
+                  href="/netsuite-consultant"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
+                  NetSuite Consultant
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/services/suitecommerce-development"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >
@@ -92,7 +100,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/#services"
+                  href="/services/angular-consultant"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >
                   Angular Frontend Engineering

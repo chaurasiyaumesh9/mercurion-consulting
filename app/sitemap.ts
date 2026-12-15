@@ -38,6 +38,16 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   {
+    path: "/netsuite-consultant",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/services/angular-consultant",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     path: "/netsuite-agency-partner",
     changeFrequency: "monthly",
     priority: 0.8,
