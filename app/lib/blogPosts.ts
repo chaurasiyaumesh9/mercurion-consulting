@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-out-of-stock-overselling",
+    title: "SuiteCommerce Out-of-Stock Settings: How to Stop Overselling",
+    metaTitle: "SuiteCommerce Out of Stock: Stop Overselling | Mercurion",
+    description:
+      "How SuiteCommerce handles out-of-stock items, where its stock checks happen, and how to stop overselling on the product page, in the cart and at checkout.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-permission-violation",
     title: 'Celigo "Permission Violation" Error in NetSuite: How to Fix It',
     metaTitle: "Celigo Permission Violation Error in NetSuite | Mercurion",
