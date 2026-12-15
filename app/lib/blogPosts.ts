@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-permission-violation",
+    title: 'Celigo "Permission Violation" Error in NetSuite: How to Fix It',
+    metaTitle: "Celigo Permission Violation Error in NetSuite | Mercurion",
+    description:
+      "How to fix the Celigo \"Permission Violation: You need the permission\" error in NetSuite: find the token's role, add the permission, and check scripts.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-invalid-field-value",
     title: 'Celigo "Invalid Field Value" Error in NetSuite: How to Fix It',
     metaTitle: "Celigo Invalid Field Value Error in NetSuite | Mercurion",
