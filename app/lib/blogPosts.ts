@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-back-in-stock-notifications",
+    title: "SuiteCommerce Back-in-Stock Notifications: How to Set Them Up",
+    metaTitle: "SuiteCommerce Back-in-Stock Notifications | Mercurion",
+    description:
+      "How to set up back-in-stock emails in SuiteCommerce with the Stock Notifications extension, why the sign-up may not appear, and what the waitlist shows.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "suitecommerce-out-of-stock-overselling",
     title: "SuiteCommerce Out-of-Stock Settings: How to Stop Overselling",
     metaTitle: "SuiteCommerce Out of Stock: Stop Overselling | Mercurion",
