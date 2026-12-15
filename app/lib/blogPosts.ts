@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-record-has-been-changed",
+    title: 'Celigo "Record has been changed" Error in NetSuite: How to Fix It',
+    metaTitle: "Celigo Record Has Been Changed Error: How to Fix | Mercurion",
+    description:
+      'Why Celigo shows the NetSuite error "Record has been changed" (RCRD_HAS_BEEN_CHANGED), and how to fix it: concurrency, flow timing, retries and scripts.',
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-woocommerce-netsuite-integration",
     title: "How to Connect WooCommerce and NetSuite with Celigo",
     metaTitle: "WooCommerce NetSuite Integration with Celigo | Mercurion",
