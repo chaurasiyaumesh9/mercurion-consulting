@@ -68,6 +68,10 @@ export default function CancelOrderPost() {
       ctaTitle="Want customers to cancel without calling you?"
       ctaText="We build controlled order cancellation for SuiteCommerce stores, with rules that protect your warehouse."
       ctaButton="Tell us your cancellation rules"
+      service={{
+        href: "/services/suitecommerce-support",
+        label: "SuiteCommerce support",
+      }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
         <strong>Short answer:</strong> SuiteCommerce Advanced already has a Cancel Purchase button in My Account. It appears only while the sales order is in Pending Approval status. If your orders are approved right away, customers will not see it, and you need a custom option with your own rules.
