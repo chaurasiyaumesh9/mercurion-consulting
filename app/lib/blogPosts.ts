@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-woocommerce-netsuite-integration",
+    title: "How to Connect WooCommerce and NetSuite with Celigo",
+    metaTitle: "WooCommerce NetSuite Integration with Celigo | Mercurion",
+    description:
+      "How to connect WooCommerce and NetSuite with Celigo: what the template syncs, what to plan, how to connect and map, what to test, and what it leaves out.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-netsuite-errors",
     title: "Common Celigo NetSuite Errors and How to Fix Them",
     metaTitle: "Celigo NetSuite Errors: Causes and Fixes | Mercurion",
