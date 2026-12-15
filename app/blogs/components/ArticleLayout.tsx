@@ -49,7 +49,7 @@ export const linkClass =
 
 export function H2({ children }: { children: ReactNode }) {
   return (
-    <h2 className="font-heading text-2xl md:text-[30px] font-bold leading-[1.25] text-[#12201F] pt-6">
+    <h2 className="font-heading text-2xl md:text-[30px] font-bold leading-[1.25] text-[#12201F] pt-6 [overflow-wrap:anywhere]">
       {children}
     </h2>
   );

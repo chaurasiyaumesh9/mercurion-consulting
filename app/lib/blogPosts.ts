@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-netsuite-errors",
+    title: "Common Celigo NetSuite Errors and How to Fix Them",
+    metaTitle: "Celigo NetSuite Errors: Causes and Fixes | Mercurion",
+    description:
+      "How to read and fix common Celigo NetSuite errors: time limits, request limits, duplicate orders, customer ID and item errors, and NetSuite scripts.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "netsuite-split-sales-order",
     title: "How to Split a NetSuite Sales Order into Multiple Orders",
     metaTitle: "NetSuite Split Sales Order: A Practical Guide | Mercurion",
