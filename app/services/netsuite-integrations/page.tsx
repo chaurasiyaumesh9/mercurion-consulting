@@ -127,8 +127,8 @@ const relatedWork = [
     title: "WooCommerce and NetSuite data sync",
     summary:
       "WooCommerce and NetSuite data needed to stay dependable across connected commerce operations. We implemented WooCommerce–NetSuite data synchronization through Celigo iPaaS.",
-    href: "/#professional-projects",
-    linkLabel: "View case studies",
+    href: "/services/celigo-netsuite-integration",
+    linkLabel: "See Celigo integration services",
   },
   {
     industry: "Customer Retention eCommerce",

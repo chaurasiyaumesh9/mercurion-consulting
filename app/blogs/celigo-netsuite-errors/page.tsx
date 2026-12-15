@@ -63,8 +63,8 @@ export default function CeligoNetSuiteErrorsPost() {
       ctaText="We find why NetSuite integrations fail, fix the flow or the scripts behind it, and help stop the same error coming back."
       ctaButton="Send us the error"
       service={{
-        href: "/services/netsuite-integrations",
-        label: "NetSuite integration services",
+        href: "/services/celigo-netsuite-integration",
+        label: "Celigo integration services",
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
