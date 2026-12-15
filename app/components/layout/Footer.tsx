@@ -84,6 +84,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/services/celigo-netsuite-integration"
+                  className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
+                >
+                  Celigo NetSuite Integration
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/#services"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >
