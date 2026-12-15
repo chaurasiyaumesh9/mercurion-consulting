@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-invalid-field-value",
+    title: 'Celigo "Invalid Field Value" Error in NetSuite: How to Fix It',
+    metaTitle: "Celigo Invalid Field Value Error in NetSuite | Mercurion",
+    description:
+      'How to fix the Celigo "You have entered an Invalid Field Value" error in NetSuite: internal ID fields, date formats, bad values and the "because null" message.',
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "celigo-invalid-login-attempt",
     title: 'Celigo "Invalid login attempt" Error in NetSuite: How to Fix It',
     metaTitle: "Celigo Invalid Login Attempt in NetSuite: Fix | Mercurion",
