@@ -4,6 +4,7 @@ import "./globals.css";
 import Script from "next/script";
 import { LeadSourceTracker } from "./components/analytics/LeadSourceTracker";
 import { BackToTop } from "./components/ui/BackToTop";
+import { WhatsAppButton } from "@/app/components/ui/WhatsAppButton";
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
@@ -144,6 +145,7 @@ export default function RootLayout({
         )}
         {children}
         <BackToTop />
+        <WhatsAppButton />
         <LeadSourceTracker />
         <Analytics />
         <SpeedInsights />
