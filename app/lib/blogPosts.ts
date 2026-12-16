@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-gift-with-purchase",
+    title: "SuiteCommerce Gift With Purchase: How to Set Up Free Gift Promotions",
+    metaTitle: "SuiteCommerce Gift With Purchase Promotions | Mercurion",
+    description:
+      "How to set up gift with purchase in SuiteCommerce with NetSuite free gift promotions, the rules that stop the gift being added, and when you need custom work.",
+    publishedAt: "2026-12-16",
+  },
+  {
     slug: "suitecommerce-back-in-stock-notifications",
     title: "SuiteCommerce Back-in-Stock Notifications: How to Set Them Up",
     metaTitle: "SuiteCommerce Back-in-Stock Notifications | Mercurion",
