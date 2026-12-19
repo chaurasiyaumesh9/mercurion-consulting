@@ -76,7 +76,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/#services"
+                  href="/services/suitescript-development"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >
                   SuiteScript Development

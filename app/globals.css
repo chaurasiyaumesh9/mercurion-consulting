@@ -76,6 +76,13 @@
     color: hsl(var(--foreground));
   }
 
+  /* Long error codes in headings must wrap on phones. */
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: anywhere;
+  }
+
   h1 {
     font-size: var(--text-2xl);
     font-weight: var(--font-weight-medium);

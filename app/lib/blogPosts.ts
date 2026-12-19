@@ -10,6 +10,46 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-usage-limit-exceeded",
+    title: "SSS_USAGE_LIMIT_EXCEEDED in NetSuite: What It Means and How to Fix It",
+    metaTitle: "SSS_USAGE_LIMIT_EXCEEDED in NetSuite: Fixes | Mercurion",
+    description:
+      "Why a NetSuite script stops with SSS_USAGE_LIMIT_EXCEEDED, the unit limit for each script type, and how to use fewer units or move the work to map/reduce.",
+    publishedAt: "2026-12-20",
+  },
+  {
+    slug: "netsuite-sss-request-limit-exceeded",
+    title: "SSS_REQUEST_LIMIT_EXCEEDED in NetSuite: How to Fix Concurrency Errors",
+    metaTitle: "SSS_REQUEST_LIMIT_EXCEEDED in NetSuite: Fixes | Mercurion",
+    description:
+      "SSS_REQUEST_LIMIT_EXCEEDED means too many requests hit NetSuite at once. See the limit for your account, how to retry safely and how to spread the load.",
+    publishedAt: "2026-12-20",
+  },
+  {
+    slug: "netsuite-sss-missing-reqd-argument",
+    title: "SSS_MISSING_REQD_ARGUMENT in SuiteScript: Causes and Fixes",
+    metaTitle: "SSS_MISSING_REQD_ARGUMENT in SuiteScript | Mercurion",
+    description:
+      "How to read the SSS_MISSING_REQD_ARGUMENT error in SuiteScript, five common causes such as empty fields and blank script parameters, and how to fix each.",
+    publishedAt: "2026-12-20",
+  },
+  {
+    slug: "stripe-netsuite-integration",
+    title: "Stripe NetSuite Integration: Which Option Should You Choose?",
+    metaTitle: "Stripe NetSuite Integration: Which Option? | Mercurion",
+    description:
+      "Compare Stripe's NetSuite connector, an integration platform, custom work and CSV import, and see how payments, refunds, fees and payouts reach NetSuite.",
+    publishedAt: "2026-12-20",
+  },
+  {
+    slug: "netsuite-ai-connector-permissions",
+    title: "NetSuite AI Connector Permissions: How to Set Up a Safe Role",
+    metaTitle: "NetSuite AI Connector Permissions and Role | Mercurion",
+    description:
+      "Which permissions a role needs for the NetSuite AI Connector, why Administrator does not work, how to limit what an AI assistant can see, and common errors.",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "suitecommerce-gift-with-purchase",
     title: "SuiteCommerce Gift With Purchase: How to Set Up Free Gift Promotions",
     metaTitle: "SuiteCommerce Gift With Purchase Promotions | Mercurion",

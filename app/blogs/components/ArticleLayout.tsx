@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -157,7 +158,7 @@ export function ArticleLayout({
                 All articles
               </Link>
               <h1 className="font-heading text-3xl sm:text-4xl md:text-[44px] font-bold leading-[1.15] tracking-tight text-white">
-                {post.title}
+                {post.title.split(/(?<=_)/).map((part, i) => (<Fragment key={i}>{i > 0 && <wbr />}{part}</Fragment>))}
               </h1>
               <p className="text-[#E2F3F1] text-[16px] md:text-[17px] leading-relaxed">
                 By Umesh Chaurasiya, founder and lead consultant, Mercurion Consulting ·{" "}
