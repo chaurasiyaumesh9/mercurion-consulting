@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-suitescript-2-1",
+    title: "Does SuiteCommerce Need to Move to SuiteScript 2.1?",
+    metaTitle: "SuiteCommerce and SuiteScript 2.1: Migrate or Wait?",
+    description:
+      "Oracle has exempted SuiteCommerce scripts from the SuiteScript 2.1 deadline for now. See which scripts can wait, which still need to move, and how to sort them.",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "netsuite-tba-to-oauth-2",
     title: "NetSuite TBA to OAuth 2.0: Key Dates and Migration Steps",
     metaTitle: "NetSuite TBA to OAuth 2.0: Dates and Steps | Mercurion",

@@ -207,6 +207,16 @@ export default function SuiteScriptMigrationPage() {
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
               SuiteScript 1.0 is affected sooner. From 2027.1, NetSuite plans to support it for critical issues only. Scripts that are not migrated are at risk of stopping. A migration also needs time for auditing and testing, so it is safer to start early.
             </p>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              <strong>Using SuiteCommerce?</strong> Oracle has exempted Commerce-related scripts from the 2028.2 deadline for now and asks customers not to start migrating them yet. Your other NetSuite scripts still need a plan. See {" "}
+              <Link
+                href="/blogs/suitecommerce-suitescript-2-1"
+                className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+              >
+                which SuiteCommerce scripts can wait
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

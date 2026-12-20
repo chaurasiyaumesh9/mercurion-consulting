@@ -93,6 +93,9 @@ export default function FindOldScriptsPost() {
         headers={["NetSuite release", "What changes"]}
         rows={releaseDates}
       />
+      <p>
+        <strong>Using SuiteCommerce?</strong> Oracle has exempted Commerce-related scripts from the 2028.2 deadline for now and asks customers not to start migrating them yet. Your other NetSuite scripts still need a plan. See <Link href="/blogs/suitecommerce-suitescript-2-1" className={linkClass}>which SuiteCommerce scripts can wait</Link>.
+      </p>
 
       <H2>Three ways to find older scripts in NetSuite</H2>
       <p>
