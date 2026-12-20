@@ -56,6 +56,16 @@ export function H2({ children }: { children: ReactNode }) {
   );
 }
 
+/** Lets long codes such as SSS_USAGE_LIMIT_EXCEEDED wrap after an underscore. */
+function breakAtUnderscores(text: string): ReactNode {
+  return text.split(/(?<=_)/).map((part, index) => (
+    <Fragment key={index}>
+      {index > 0 && <wbr />}
+      {part}
+    </Fragment>
+  ));
+}
+
 export function DataTable({
   label,
   headers,
@@ -65,6 +75,12 @@ export function DataTable({
   headers: string[];
   rows: string[][];
 }) {
+  // Two columns fit on a phone. Wider tables scroll sideways instead.
+  const isTwoColumn = headers.length === 2;
+  const cellClass = isTwoColumn
+    ? "p-3 sm:p-4 [overflow-wrap:anywhere]"
+    : "p-4";
+
   return (
     <div
       role="region"
@@ -72,11 +88,15 @@ export function DataTable({
       tabIndex={0}
       className="overflow-x-auto border border-[#D5E5E3] rounded-xl"
     >
-      <table className="w-full min-w-[560px] text-left text-[16px]">
+      <table
+        className={`w-full text-left text-[16px] ${
+          isTwoColumn ? "table-fixed sm:table-auto" : "min-w-[560px]"
+        }`}
+      >
         <thead className="bg-[#EEF7F6]">
           <tr>
             {headers.map((header) => (
-              <th key={header} scope="col" className="p-4 font-bold">
+              <th key={header} scope="col" className={`${cellClass} font-bold`}>
                 {header}
               </th>
             ))}
@@ -85,12 +105,12 @@ export function DataTable({
         <tbody>
           {rows.map((row) => (
             <tr key={row[0]} className="border-t border-[#D5E5E3] align-top">
-              <th scope="row" className="p-4 font-medium">
-                {row[0]}
+              <th scope="row" className={`${cellClass} font-medium`}>
+                {breakAtUnderscores(row[0])}
               </th>
               {row.slice(1).map((cell, index) => (
-                <td key={headers[index + 1]} className="p-4">
-                  {cell}
+                <td key={headers[index + 1]} className={cellClass}>
+                  {breakAtUnderscores(cell)}
                 </td>
               ))}
             </tr>
@@ -158,7 +178,7 @@ export function ArticleLayout({
                 All articles
               </Link>
               <h1 className="font-heading text-3xl sm:text-4xl md:text-[44px] font-bold leading-[1.15] tracking-tight text-white">
-                {post.title.split(/(?<=_)/).map((part, i) => (<Fragment key={i}>{i > 0 && <wbr />}{part}</Fragment>))}
+                {breakAtUnderscores(post.title)}
               </h1>
               <p className="text-[#E2F3F1] text-[16px] md:text-[17px] leading-relaxed">
                 By Umesh Chaurasiya, founder and lead consultant, Mercurion Consulting ·{" "}
