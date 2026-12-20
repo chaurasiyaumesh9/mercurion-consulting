@@ -10,6 +10,22 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-tba-to-oauth-2",
+    title: "NetSuite TBA to OAuth 2.0: Key Dates and Migration Steps",
+    metaTitle: "NetSuite TBA to OAuth 2.0: Dates and Steps | Mercurion",
+    description:
+      "NetSuite stops new token-based authentication integrations in 2027.1. See how to find what uses TBA, choose an OAuth 2.0 flow, set it up and test safely.",
+    publishedAt: "2026-12-20",
+  },
+  {
+    slug: "angular-20-to-22-upgrade",
+    title: "How to Upgrade from Angular 20 to Angular 22",
+    metaTitle: "Angular 20 to 22 Upgrade Guide: Steps | Mercurion",
+    description:
+      "Angular 20 is no longer supported. Upgrade to 21, then 22: Node.js and TypeScript versions, the breaking changes that matter, and what to test before release.",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "netsuite-sss-usage-limit-exceeded",
     title: "SSS_USAGE_LIMIT_EXCEEDED in NetSuite: What It Means and How to Fix It",
     metaTitle: "SSS_USAGE_LIMIT_EXCEEDED in NetSuite: Fixes | Mercurion",
