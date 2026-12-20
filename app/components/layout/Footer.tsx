@@ -116,7 +116,7 @@ export function Footer() {
             <ul className="space-y-0 text-sm">
               <li>
                 <Link
-                  href="/#professional-projects"
+                  href="/case-studies"
                   className="text-[#4B5F5D] hover:text-[#0F3D3E] transition-colors inline-flex items-center min-h-11 py-1"
                 >
                   NetSuite Case Studies

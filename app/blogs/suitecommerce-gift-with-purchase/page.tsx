@@ -162,7 +162,7 @@ export default function SuiteCommerceGiftWithPurchasePost() {
 
       <H2>How we approached it</H2>
       <p>
-        One store wanted to automate promotional free-item eligibility for customers who meet order thresholds. We built gift-with-purchase logic that adds a promotional item when qualifying cart conditions are met, using SuiteScript and SuiteCommerce Advanced.
+        One store wanted to automate promotional free-item eligibility for customers who meet order thresholds. We built gift-with-purchase logic that adds a promotional item when qualifying cart conditions are met, using SuiteScript and SuiteCommerce Advanced. See <Link href="/case-studies#gift-with-purchase" className={linkClass}>the gift-with-purchase case study</Link>.
       </p>
     </ArticleLayout>
   );

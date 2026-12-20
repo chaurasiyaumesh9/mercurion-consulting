@@ -199,7 +199,7 @@ export default function SplitSalesOrderPost() {
 
       <H2>How we approached it for a logistics business</H2>
       <p>
-        A global logistics and freight business had oversized sales orders from a marketplace channel. They had to be broken into child orders that could be fulfilled, at scale. We automated a multi-order workflow with SuiteScript and map/reduce that splits large sales orders into child orders for downstream fulfillment.
+        A global logistics and freight business had oversized sales orders from a marketplace channel. They had to be broken into child orders that could be fulfilled, at scale. We automated a multi-order workflow with SuiteScript and map/reduce that splits large sales orders into child orders for downstream fulfillment. See <Link href="/case-studies#order-splitting" className={linkClass}>the order-splitting case study</Link>.
       </p>
 
       <H2>What to test before launch</H2>

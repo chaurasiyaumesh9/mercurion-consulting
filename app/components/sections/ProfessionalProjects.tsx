@@ -43,7 +43,7 @@ const featuredProjects: Project[] = [
   },
 ];
 
-const additionalProjects: Project[] = [
+export const additionalProjects: Project[] = [
   {
     title: "Inventory Validation for Product, Cart & Checkout",
     industry: "Specialty Retail & B2B Wholesale",
