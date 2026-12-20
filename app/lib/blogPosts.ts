@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "hire-suitecommerce-developer",
+    title: "How to Hire a SuiteCommerce Developer: What to Check and Ask",
+    metaTitle: "How to Hire a SuiteCommerce Developer: 10 Questions",
+    description:
+      "How to hire a SuiteCommerce developer: the skills each job needs, freelancer or agency, 10 questions to ask with good answers, and warning signs to avoid.",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "suitecommerce-suitescript-2-1",
     title: "Does SuiteCommerce Need to Move to SuiteScript 2.1?",
     metaTitle: "SuiteCommerce and SuiteScript 2.1: Migrate or Wait?",
