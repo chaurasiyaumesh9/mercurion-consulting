@@ -10,6 +10,14 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-item-group-wrong-prices",
+    title: "NetSuite Item Group Prices Wrong on Shopify Orders: How to Fix It",
+    metaTitle: "NetSuite Item Group Prices Wrong on Shopify Orders",
+    description:
+      "Shopify orders with item groups showing base prices or wrong totals in NetSuite? See why it happens, how to check your account, and how to fix your flows.",
+    publishedAt: "2026-12-21",
+  },
+  {
     slug: "hire-suitecommerce-developer",
     title: "How to Hire a SuiteCommerce Developer: What to Check and Ask",
     metaTitle: "How to Hire a SuiteCommerce Developer: 10 Questions",
