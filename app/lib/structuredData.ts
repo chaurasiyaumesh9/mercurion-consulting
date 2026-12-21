@@ -240,6 +240,7 @@ export const getBlogPostingSchema = (post: {
   description: string;
   url: string;
   publishedAt: string;
+  image: string;
 }) => ({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
@@ -247,7 +248,7 @@ export const getBlogPostingSchema = (post: {
   description: post.description,
   url: post.url,
   mainEntityOfPage: post.url,
-  image: "https://mercurionconsulting.com/og-image.webp",
+  image: post.image,
   datePublished: post.publishedAt,
   author: {
     "@type": "Person",

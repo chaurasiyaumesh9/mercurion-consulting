@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -85,6 +86,13 @@ export default function NetsuiteItemGroupWrongPricesPost() {
       <p>
         In Celigo&apos;s Shopify app, that happens after the order is created. The app reads a custom field on the group line and uses it to spread the price. If the field is empty, that step does not run, and the members keep their NetSuite prices.
       </p>
+      <Diagram
+        name="netsuite-item-group-wrong-price-diagram"
+        alt="Diagram of a $90 Shopify bundle in NetSuite. Expected: the group line keeps the value and the members come to $90. With the problem: the group line value is cleared, the members keep their NetSuite prices and the total is $110."
+        caption="Example with made-up prices: the same bundle before and after the change, with the price split in proportion to the NetSuite prices."
+        desktop={{ width: 800, height: 543 }}
+        mobile={{ width: 360, height: 967 }}
+      />
       <p>
         Oracle&apos;s help page on <a href={`${ORACLE}/section_N2828307.html`} className={linkClass}>custom transaction line fields</a> now describes two rules:
       </p>

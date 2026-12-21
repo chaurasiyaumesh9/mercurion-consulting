@@ -114,7 +114,7 @@ export default function SuiteCommerceOverSellingPost() {
 
       <H2>Step 4: show stock on the product page</H2>
       <p>
-        Oracle&apos;s <a href={`${ORACLE}/chapter_1550863167.html`} className={linkClass}>Inventory Display extension</a> shows stock status and available quantity on the product page. You can set different messages for regular, special order and drop ship items, and a message for low stock. For matrix items it shows stock for each option.
+        Oracle&apos;s <a href={`${ORACLE}/chapter_1550863167.html`} className={linkClass}>Inventory Display extension</a> shows stock status and available quantity on the product page. You can set different messages for regular, special order and drop ship items, and a message for low stock. For matrix items it shows stock for each option. If you activate it and see no change, check <Link href="/blogs/suitecommerce-extension-not-showing" className={linkClass}>why a SuiteCommerce extension is not showing</Link>.
       </p>
       <p>
         Showing &quot;Only 3 left&quot; before the shopper adds 10 to the cart prevents most of the surprise at checkout.

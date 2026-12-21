@@ -5,10 +5,21 @@ export type BlogPost = {
   description: string;
   /** ISO date, YYYY-MM-DD */
   publishedAt: string;
+  /** Share image path in /public, 1200x630. Falls back to the site image. */
+  shareImage?: string;
 };
 
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "suitecommerce-extension-not-showing",
+    title: "SuiteCommerce Extension Not Showing After Activation: How to Fix It",
+    metaTitle: "SuiteCommerce Extension Not Showing: How to Fix It",
+    description:
+      "SuiteCommerce extension activated but not on your site? Check the status, domain, version, cache, manifest and browser console in the right order.",
+    publishedAt: "2026-12-21",
+    shareImage: "/blog/suitecommerce-extension-not-showing-share.webp",
+  },
   {
     slug: "netsuite-item-group-wrong-prices",
     title: "NetSuite Item Group Prices Wrong on Shopify Orders: How to Fix It",
@@ -16,6 +27,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Shopify orders with item groups showing base prices or wrong totals in NetSuite? See why it happens, how to check your account, and how to fix your flows.",
     publishedAt: "2026-12-21",
+    shareImage: "/blog/netsuite-item-group-wrong-prices-share.webp",
   },
   {
     slug: "hire-suitecommerce-developer",

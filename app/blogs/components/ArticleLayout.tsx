@@ -10,17 +10,23 @@ import {
   getFaqPageSchema,
 } from "@/app/lib/structuredData";
 
-const IMAGE = {
-  url: "https://mercurionconsulting.com/og-image.webp",
+const SITE_URL = "https://mercurionconsulting.com";
+
+const getShareImage = (post: BlogPost) => ({
+  url: `${SITE_URL}${post.shareImage ?? "/og-image.webp"}`,
   width: 1200,
   height: 630,
-  alt: "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
-};
+  alt: post.shareImage
+    ? post.title
+    : "Mercurion Consulting - NetSuite SuiteCommerce and SuiteScript",
+});
 
 const getPostUrl = (post: BlogPost) =>
   `https://mercurionconsulting.com/blogs/${post.slug}`;
 
 export function getPostMetadata(post: BlogPost): Metadata {
+  const image = getShareImage(post);
+
   return {
     title: post.metaTitle,
     description: post.description,
@@ -34,13 +40,13 @@ export function getPostMetadata(post: BlogPost): Metadata {
       siteName: "Mercurion Consulting",
       publishedTime: post.publishedAt,
       authors: ["Umesh Chaurasiya"],
-      images: [IMAGE],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title: post.metaTitle,
       description: post.description,
-      images: [{ url: IMAGE.url, alt: IMAGE.alt }],
+      images: [{ url: image.url, alt: image.alt }],
     },
   };
 }
@@ -121,6 +127,46 @@ export function DataTable({
   );
 }
 
+type DiagramSize = { width: number; height: number };
+
+/** Diagram from /public/blog. Phones get the "-mobile" file so the text stays readable. */
+export function Diagram({
+  name,
+  alt,
+  caption,
+  desktop,
+  mobile,
+}: {
+  name: string;
+  alt: string;
+  caption: string;
+  desktop: DiagramSize;
+  mobile: DiagramSize;
+}) {
+  return (
+    <figure className="flex flex-col gap-3">
+      <picture>
+        <source
+          media="(max-width: 639px)"
+          srcSet={`/blog/${name}-mobile.webp`}
+          width={mobile.width}
+          height={mobile.height}
+        />
+        <img
+          src={`/blog/${name}.webp`}
+          alt={alt}
+          width={desktop.width}
+          height={desktop.height}
+          loading="lazy"
+          decoding="async"
+          className="w-full h-auto rounded-xl border border-[#D5E5E3]"
+        />
+      </picture>
+      <figcaption className="text-[16px] text-[#33504E]">{caption}</figcaption>
+    </figure>
+  );
+}
+
 type ArticleLayoutProps = {
   post: BlogPost;
   faqs: Array<{ question: string; answer: string }>;
@@ -150,6 +196,7 @@ export function ArticleLayout({
     description: post.description,
     url: getPostUrl(post),
     publishedAt: post.publishedAt,
+    image: getShareImage(post).url,
   });
 
   return (
