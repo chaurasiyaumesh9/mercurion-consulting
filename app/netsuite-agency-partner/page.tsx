@@ -64,6 +64,32 @@ const capabilities = [
   "Order splitting, preorders and backorders",
 ];
 
+const suiteScriptWork = [
+  "New scripts: user event, client, scheduled and map/reduce",
+  "Suitelets for custom pages, and RESTlets for connections to other systems",
+  "Scripts that stop with usage or time limit errors",
+  "Code from a developer who is no longer available",
+  "SuiteScript 1.0 and 2.0 scripts that need to move to 2.1",
+];
+
+const hireOptions = [
+  {
+    title: "For one project",
+    description:
+      "A new extension, a checkout change, a set of scripts or a migration. We agree the scope and starting hours first.",
+  },
+  {
+    title: "For a few hours a week",
+    description:
+      "Regular help for your team when SuiteCommerce or SuiteScript work comes in, without a full project each time.",
+  },
+  {
+    title: "For ongoing support",
+    description:
+      "Fixes and small changes for a client's store or scripts after go-live.",
+  },
+];
+
 const engagementSteps = [
   {
     title: "1. Send the brief",
@@ -125,6 +151,16 @@ const faqs = [
     answer: "Yes. You can hire us for a single project.",
   },
   {
+    question: "Do you take SuiteScript work without SuiteCommerce?",
+    answer:
+      "Yes. We write, fix and migrate SuiteScript for NetSuite accounts that do not use SuiteCommerce at all.",
+  },
+  {
+    question: "Can a brand hire your SuiteCommerce developers directly?",
+    answer:
+      "Yes. We also work directly with brands that run SuiteCommerce. The hourly model is the same.",
+  },
+  {
     question: "What do you need to start?",
     answer:
       "A short brief, sandbox access with the right roles, the code repository if there is one, and a list of integrations.",
@@ -142,7 +178,7 @@ function ContactCtaLinks({ location }: { location: string }) {
           Discuss a client project
         </Link>
         <Link
-          href="/#professional-projects"
+          href="/case-studies"
           className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
         >
           See case studies
@@ -282,6 +318,65 @@ export default function NetSuiteAgencyPartnerPage() {
         </section>
 
         <section className="bg-white py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-5">
+            <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
+              A SuiteScript agency behind your team
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              Your consultants know the client and the process. We write the code. Send us the SuiteScript part of a project and we build it, test it in the sandbox and hand it over under your brand. We can take on:
+            </p>
+            <ul className="max-w-[820px] list-disc pl-6 space-y-2 text-lg text-[#12201F] leading-relaxed">
+              {suiteScriptWork.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              See which script type fits which job on our{" "}
+              <Link
+                href="/services/suitescript-development"
+                className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+              >
+                SuiteScript development
+              </Link>{" "}
+              page.
+            </p>
+          </div>
+        </section>
+
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              Ways to hire a SuiteCommerce or SuiteScript developer
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {hireOptions.map((option) => (
+                <div
+                  key={option.title}
+                  className="border border-[#D5E5E3] rounded-xl p-6 bg-white"
+                >
+                  <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
+                    {option.title}
+                  </h3>
+                  <p className="text-[#12201F] text-[16px] md:text-[17px] leading-relaxed">
+                    {option.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              Still comparing? Our guide on{" "}
+              <Link
+                href="/blogs/hire-suitecommerce-developer"
+                className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+              >
+                how to hire a SuiteCommerce developer
+              </Link>{" "}
+              has questions you can ask anyone, including us.
+            </p>
+          </div>
+        </section>
+
+        <section className="bg-white py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
               How an engagement starts
@@ -339,7 +434,7 @@ export default function NetSuiteAgencyPartnerPage() {
                   </div>
                   <div>
                     <Link
-                      href="/#professional-projects"
+                      href="/case-studies"
                       className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
                     >
                       View case studies

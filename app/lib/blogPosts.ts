@@ -12,6 +12,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "shopify-refund-not-syncing-netsuite",
+    title: "Shopify Refunds Not Syncing to NetSuite: Causes and Fixes",
+    metaTitle: "Shopify Refund Not Syncing to NetSuite: How to Fix It",
+    description:
+      "Shopify refund missing in NetSuite, or synced with the wrong amount? See what each Celigo error means, how to fix it, and how to clear refunds that are stuck.",
+    publishedAt: "2026-12-21",
+    shareImage: "/blog/shopify-refund-not-syncing-netsuite-share.webp",
+  },
+  {
+    slug: "suitecommerce-advanced-upgrade",
+    title: "SuiteCommerce Advanced Upgrade: What Breaks and How to Check It",
+    metaTitle: "SuiteCommerce Advanced Upgrade: What Breaks, What to Test",
+    description:
+      "Upgrading SuiteCommerce Advanced? See which customizations carry over, which must be rebuilt, what to check in extensions, and what to test before you go live.",
+    publishedAt: "2026-12-21",
+    shareImage: "/blog/suitecommerce-advanced-upgrade-share.webp",
+  },
+  {
     slug: "suitecommerce-extension-not-showing",
     title: "SuiteCommerce Extension Not Showing After Activation: How to Fix It",
     metaTitle: "SuiteCommerce Extension Not Showing: How to Fix It",

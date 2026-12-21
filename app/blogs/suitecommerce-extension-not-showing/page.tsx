@@ -175,7 +175,7 @@ export default function SuiteCommerceExtensionNotShowingPost() {
       <ul>
         <li>The activation log shows a code error you cannot place.</li>
         <li>Two extensions work alone but not together.</li>
-        <li>The extension stopped working after a SuiteCommerce update.</li>
+        <li>The extension stopped working after a <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>SuiteCommerce Advanced upgrade</Link>.</li>
         <li>The person who built the extension has left, and nobody has the source code.</li>
       </ul>
 

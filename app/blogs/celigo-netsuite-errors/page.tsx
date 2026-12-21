@@ -151,7 +151,7 @@ export default function CeligoNetSuiteErrorsPost() {
         One business needed WooCommerce and NetSuite data to stay dependable across connected commerce operations. We implemented WooCommerce and NetSuite data synchronization through Celigo.
       </p>
       <p>
-        Seeing &quot;Record has been changed&quot;? See <Link href="/blogs/celigo-record-has-been-changed" className={linkClass}>how to fix the Celigo Record has been changed error</Link>. If Shopify bundles arrive with the wrong total, see <Link href="/blogs/netsuite-item-group-wrong-prices" className={linkClass}>why NetSuite item group prices go wrong</Link>.
+        Seeing &quot;Record has been changed&quot;? See <Link href="/blogs/celigo-record-has-been-changed" className={linkClass}>how to fix the Celigo Record has been changed error</Link>. If Shopify bundles arrive with the wrong total, see <Link href="/blogs/netsuite-item-group-wrong-prices" className={linkClass}>why NetSuite item group prices go wrong</Link>. If refunds are missing, see <Link href="/blogs/shopify-refund-not-syncing-netsuite" className={linkClass}>why Shopify refunds do not sync to NetSuite</Link>.
       </p>
       <p>
         If your integration still uses NetSuite SOAP web services, plan for that too. See our <Link href="/blogs/netsuite-soap-to-rest-migration" className={linkClass}>SOAP to REST migration guide</Link>.
