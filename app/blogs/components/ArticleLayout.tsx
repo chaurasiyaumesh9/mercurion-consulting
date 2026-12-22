@@ -39,6 +39,7 @@ export function getPostMetadata(post: BlogPost): Metadata {
       description: post.description,
       siteName: "Mercurion Consulting",
       publishedTime: post.publishedAt,
+      ...(post.updatedAt ? { modifiedTime: post.updatedAt } : {}),
       authors: ["Umesh Chaurasiya"],
       images: [image],
     },
@@ -76,13 +77,16 @@ export function DataTable({
   label,
   headers,
   rows,
+  fitOnPhone = false,
 }: {
   label: string;
   headers: string[];
   rows: string[][];
+  /** Set for a short three-column table that should fit a phone screen. */
+  fitOnPhone?: boolean;
 }) {
-  // Two columns fit on a phone. Wider tables scroll sideways instead.
-  const isTwoColumn = headers.length === 2;
+  // Two columns fit on a phone. Wider tables scroll sideways unless fitOnPhone is set.
+  const isTwoColumn = headers.length === 2 || fitOnPhone;
   const cellClass = isTwoColumn
     ? "p-3 sm:p-4 [overflow-wrap:anywhere]"
     : "p-4";
@@ -196,6 +200,7 @@ export function ArticleLayout({
     description: post.description,
     url: getPostUrl(post),
     publishedAt: post.publishedAt,
+    updatedAt: post.updatedAt,
     image: getShareImage(post).url,
   });
 
@@ -232,6 +237,14 @@ export function ArticleLayout({
                 <time dateTime={post.publishedAt}>
                   {formatPostDate(post.publishedAt)}
                 </time>
+                {post.updatedAt ? (
+                  <>
+                    {" "}· Updated{" "}
+                    <time dateTime={post.updatedAt}>
+                      {formatPostDate(post.updatedAt)}
+                    </time>
+                  </>
+                ) : null}
               </p>
             </div>
           </header>

@@ -240,6 +240,7 @@ export const getBlogPostingSchema = (post: {
   description: string;
   url: string;
   publishedAt: string;
+  updatedAt?: string;
   image: string;
 }) => ({
   "@context": "https://schema.org",
@@ -250,6 +251,7 @@ export const getBlogPostingSchema = (post: {
   mainEntityOfPage: post.url,
   image: post.image,
   datePublished: post.publishedAt,
+  dateModified: post.updatedAt ?? post.publishedAt,
   author: {
     "@type": "Person",
     name: personStructuredData.name,

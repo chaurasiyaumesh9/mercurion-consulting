@@ -5,6 +5,8 @@ export type BlogPost = {
   description: string;
   /** ISO date, YYYY-MM-DD */
   publishedAt: string;
+  /** ISO date of the last real content update, if any */
+  updatedAt?: string;
   /** Share image path in /public, 1200x630. Falls back to the site image. */
   shareImage?: string;
 };
@@ -228,8 +230,10 @@ export const blogPosts: BlogPost[] = [
     title: "NetSuite SOAP to REST Migration: Key Dates and Steps",
     metaTitle: "NetSuite SOAP to REST Migration: Dates and Steps | Mercurion",
     description:
-      "NetSuite plans to remove SOAP web services in 2028.2, and older versions stop sooner. See the dates, how to find SOAP integrations and how to move to REST.",
+      "NetSuite removes SOAP web services in 2028.2 and older versions stop sooner. See each version's dates, the SOAP to REST operation map and a migration plan.",
     publishedAt: "2026-12-13",
+    updatedAt: "2026-12-22",
+    shareImage: "/blog/netsuite-soap-to-rest-migration-share.webp",
   },
   {
     slug: "shiphawk-live-rates-suitecommerce-checkout",
