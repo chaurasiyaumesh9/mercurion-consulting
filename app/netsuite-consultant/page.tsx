@@ -89,6 +89,33 @@ const services = [
   },
 ];
 
+const ecommerceProblems = [
+  {
+    problem: "Shopify refunds missing in NetSuite, or synced with the wrong amount",
+    href: "/blogs/shopify-refund-not-syncing-netsuite",
+  },
+  {
+    problem: "Connecting WooCommerce to NetSuite, and choosing how",
+    href: "/blogs/celigo-woocommerce-netsuite-integration",
+  },
+  {
+    problem: "Stripe payouts that do not match the bank deposit in NetSuite",
+    href: "/blogs/stripe-netsuite-integration",
+  },
+  {
+    problem: "Bundles and item groups importing with the wrong prices",
+    href: "/blogs/netsuite-item-group-wrong-prices",
+  },
+  {
+    problem: "A web store selling stock it does not have",
+    href: "/blogs/suitecommerce-out-of-stock-overselling",
+  },
+  {
+    problem: "Large orders that need to be split across warehouses or dates",
+    href: "/blogs/netsuite-split-sales-order",
+  },
+];
+
 const fit = [
   [
     "A live NetSuite account that needs scripts, fixes or new features",
@@ -139,6 +166,18 @@ const needs = [
 
 const guides = [
   {
+    title: "NetSuite 2027.1: what will break and how to check",
+    href: "/blogs/netsuite-2027-1-changes",
+  },
+  {
+    title: "NetSuite OAuth 2.0 invalid_grant: causes and fixes",
+    href: "/blogs/netsuite-oauth-2-invalid-grant",
+  },
+  {
+    title: "NetSuite SOAP to REST migration: key dates and steps",
+    href: "/blogs/netsuite-soap-to-rest-migration",
+  },
+  {
     title: "Common Celigo NetSuite errors and how to fix them",
     href: "/blogs/celigo-netsuite-errors",
   },
@@ -168,6 +207,11 @@ const faqs = [
       "SuiteCommerce and SuiteCommerce Advanced development and support, SuiteScript 2.x including 2.1, Suitelets, RESTlets, NetSuite integrations and Celigo flows.",
   },
   {
+    question: "Do you work with eCommerce brands on NetSuite?",
+    answer:
+      "Yes. We build and support SuiteCommerce stores, and we fix the NetSuite side of store integrations: orders, refunds, payments and stock, including Celigo flows.",
+  },
+  {
     question: "Do you work with US companies?",
     answer:
       "Yes. We are an India-based consultancy, and we work with US brands and US NetSuite agencies.",
@@ -194,7 +238,7 @@ function ContactCtaLinks({ location }: { location: string }) {
           Discuss your NetSuite project
         </Link>
         <Link
-          href="/#professional-projects"
+          href="/case-studies"
           className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
         >
           See our case studies
@@ -294,6 +338,49 @@ export default function NetSuiteConsultantPage() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-16 md:py-20 border-b border-[#EEF7F6]">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              NetSuite consultant for eCommerce brands
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              For an online business, most NetSuite problems show up between the store and the back office: orders that do not arrive, refunds with the wrong amount, stock that is out of date, or payouts that do not match the bank. We work on the NetSuite side of that, in scripts, records, settings and integration flows.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3">
+                <h3 className="font-heading text-[21px] font-bold text-[#12201F]">Your store runs on SuiteCommerce</h3>
+                <p className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">
+                  The store and NetSuite are one system, so checkout, pricing and stock rules are built in NetSuite. See our{" "}
+                  <Link href="/services/suitecommerce-development" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce consultant and developer</Link>
+                  {" "}page, or{" "}
+                  <Link href="/services/suitecommerce-support" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce support</Link>
+                  {" "}for a live store with problems.
+                </p>
+              </div>
+              <div className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3">
+                <h3 className="font-heading text-[21px] font-bold text-[#12201F]">Your store runs on another platform</h3>
+                <p className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">
+                  Orders, customers, refunds and payments move through an integration, often a Celigo flow. See our{" "}
+                  <Link href="/services/netsuite-integrations" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">NetSuite integration services</Link>
+                  {" "}and{" "}
+                  <Link href="/services/celigo-netsuite-integration" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">Celigo integration services</Link>
+                  .
+                </p>
+              </div>
+            </div>
+            <h3 className="font-heading text-[22px] font-bold text-[#12201F] pt-2">eCommerce problems we have written about</h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-1">
+              {ecommerceProblems.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors">
+                    {item.problem}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
