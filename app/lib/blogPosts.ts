@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-2027-1-changes",
+    title: "NetSuite 2027.1: What Will Break and How to Check",
+    metaTitle: "NetSuite 2027.1 Changes: What Will Break | Mercurion",
+    description:
+      "What breaks in NetSuite 2027.1: NLAuth stops, new TBA and SOAP integrations end, PKCE and 2FA become required. How to check your account and what to fix first.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-2027-1-changes-share.webp",
+  },
+  {
     slug: "netsuite-oauth-2-invalid-grant",
     title: "NetSuite OAuth 2.0 invalid_grant: Causes and Fixes",
     metaTitle: "NetSuite OAuth 2.0 invalid_grant Error: How to Fix It",

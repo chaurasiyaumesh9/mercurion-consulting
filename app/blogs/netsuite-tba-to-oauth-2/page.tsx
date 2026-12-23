@@ -138,7 +138,7 @@ export default function TbaToOauthPost() {
         <li><strong>Certificate expiry.</strong> When the certificate expires, the integration stops until you create a new mapping. Put the date in a shared calendar.</li>
       </ul>
       <p>
-        Getting an invalid_grant error after the switch? See <Link href="/blogs/netsuite-oauth-2-invalid-grant" className={linkClass}>what NetSuite invalid_grant means and how to fix it</Link>.
+        Getting an invalid_grant error after the switch? See <Link href="/blogs/netsuite-oauth-2-invalid-grant" className={linkClass}>what NetSuite invalid_grant means and how to fix it</Link>. For everything else that changes in the same release, see <Link href="/blogs/netsuite-2027-1-changes" className={linkClass}>what will break in NetSuite 2027.1</Link>.
       </p>
 
       <H2>If you use Celigo</H2>

@@ -78,12 +78,15 @@ export function DataTable({
   headers,
   rows,
   fitOnPhone = false,
+  cardsOnPhone = false,
 }: {
   label: string;
   headers: string[];
   rows: string[][];
   /** Set for a short three-column table that should fit a phone screen. */
   fitOnPhone?: boolean;
+  /** Set for a wide table with long text: phones get one card per row instead. */
+  cardsOnPhone?: boolean;
 }) {
   // Two columns fit on a phone. Wider tables scroll sideways unless fitOnPhone is set.
   const isTwoColumn = headers.length === 2 || fitOnPhone;
@@ -91,12 +94,14 @@ export function DataTable({
     ? "p-3 sm:p-4 [overflow-wrap:anywhere]"
     : "p-4";
 
-  return (
+  const table = (
     <div
       role="region"
       aria-label={label}
       tabIndex={0}
-      className="overflow-x-auto border border-[#D5E5E3] rounded-xl"
+      className={`overflow-x-auto border border-[#D5E5E3] rounded-xl ${
+        cardsOnPhone ? "hidden sm:block" : ""
+      }`}
     >
       <table
         className={`w-full text-left text-[16px] ${
@@ -128,6 +133,29 @@ export function DataTable({
         </tbody>
       </table>
     </div>
+  );
+
+  if (!cardsOnPhone) return table;
+
+  return (
+    <>
+      <div className="sm:hidden flex flex-col gap-4">
+        {rows.map((row) => (
+          <div
+            key={row[0]}
+            className="border border-[#D5E5E3] rounded-xl p-5 flex flex-col gap-2 text-[16px]"
+          >
+            <p className="font-bold">{breakAtUnderscores(row[0])}</p>
+            {row.slice(1).map((cell, index) => (
+              <p key={headers[index + 1]}>
+                <strong>{headers[index + 1]}:</strong> {breakAtUnderscores(cell)}
+              </p>
+            ))}
+          </div>
+        ))}
+      </div>
+      {table}
+    </>
   );
 }
 
