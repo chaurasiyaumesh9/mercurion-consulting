@@ -125,11 +125,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "stripe-netsuite-integration",
-    title: "Stripe NetSuite Integration: Which Option Should You Choose?",
-    metaTitle: "Stripe NetSuite Integration: Which Option? | Mercurion",
+    title: "Stripe NetSuite Integration and Payout Reconciliation",
+    metaTitle: "Stripe NetSuite Integration and Reconciliation | Mercurion",
     description:
-      "Compare Stripe's NetSuite connector, an integration platform, custom work and CSV import, and see how payments, refunds, fees and payouts reach NetSuite.",
+      "Connect Stripe to NetSuite and reconcile payouts: compare the connector, iPaaS and custom options, see where fees and disputes post, and fix payout mismatches.",
     publishedAt: "2026-12-20",
+    updatedAt: "2026-12-24",
+    shareImage: "/blog/stripe-netsuite-integration-share.webp",
   },
   {
     slug: "netsuite-ai-connector-permissions",

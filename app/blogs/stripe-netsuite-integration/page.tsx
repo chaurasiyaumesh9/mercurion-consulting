@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -30,7 +31,34 @@ const eventsTable = [
   ["A payout is sent", "One bank deposit with its payments, refunds and fees"],
 ];
 
+const depositLines = [
+  ["Payments and refunds in the payout", "Moved from Undeposited Funds to the bank account on the deposit"],
+  ["Stripe processing fees and other Stripe fees", "Cash Back lines"],
+  ["Dispute fees", "Cash Back lines"],
+  ["Refunded Stripe fees", "Other Deposit lines"],
+  ["A dispute you won", "The fee refund and the returned amount as Other Deposit lines"],
+];
+
+const mismatchTable = [
+  ["The payout did not sync at all", "A payment, refund or dispute failed validation: it was already deposited, is not in Undeposited Funds, or the amounts differ. Admins get an email listing the records. Fix them, then retry"],
+  ["The deposit has a mismatch note in the memo", "Often transactions from before the record sync start date, or a setup the connector does not handle"],
+  ["A refund is missing from the deposit", "Refunds on transactions before the sync start date are skipped. Create them in NetSuite by hand and reconcile them yourself"],
+  ["A refund never reached NetSuite", "The original charge was a cash sale, which the connector does not support for refunds"],
+  ["A dispute amount differs from the payment", "Another system created the payment, for example with shipping or tax from Shopify, or the payment was currency-converted"],
+  ["A payment was reversed days later", "A delayed method such as ACH failed. The connector unapplies the payment and refunds it in NetSuite"],
+];
+
 const faqs = [
+  {
+    question: "How do I reconcile Stripe payouts in NetSuite?",
+    answer:
+      "With Stripe's connector, each payout becomes one bank deposit. Payments and refunds move from Undeposited Funds to the bank account, and fees, dispute fees and reversals are added as lines, so the deposit total should equal the amount on your bank statement.",
+  },
+  {
+    question: "How are Stripe disputes recorded in NetSuite?",
+    answer:
+      "Stripe's connector creates a customer refund for the disputed amount and records the dispute fee on the bank deposit. If the payment was applied to an invoice, it also creates a credit memo. If you win, the returned amount and fee appear as Other Deposit lines on a later payout.",
+  },
   {
     question: "Does Stripe integrate with NetSuite?",
     answer:
@@ -67,7 +95,7 @@ export default function StripeNetSuitePost() {
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
-        <strong>Short answer:</strong> If Stripe is your main payment tool, look at Stripe&apos;s own connector first. It creates payments and refunds in NetSuite and matches each payout to a bank deposit. Choose an integration platform if you already run one, and a custom integration only when your rules do not fit either.
+        <strong>Short answer:</strong> If Stripe is your main payment tool, look at Stripe&apos;s own connector first. It creates payments and refunds in NetSuite and turns each payout into one bank deposit, with fees and disputes as lines, so the deposit matches your bank statement. Choose an integration platform if you already run one, and a custom integration only when your rules do not fit either.
       </p>
 
       <H2>The hard part is the payout, not the payment</H2>
@@ -83,6 +111,7 @@ export default function StripeNetSuitePost() {
         label="Ways to connect Stripe and NetSuite"
         headers={["Option", "Good fit when", "Keep in mind"]}
         rows={optionsTable}
+        cardsOnPhone
       />
 
       <H2>What Stripe&apos;s connector creates in NetSuite</H2>
@@ -96,6 +125,36 @@ export default function StripeNetSuitePost() {
       />
       <p>
         Payments first go to the Undeposited Funds account. The connector then moves them to your bank account on <a href={`${STRIPE}/stripe-payouts-netsuite`} className={linkClass}>one deposit per payout, with the fees as lines</a>.
+      </p>
+
+      <H2>How to reconcile Stripe payouts in NetSuite</H2>
+      <p>
+        Each Stripe payout is one amount in your bank: payments, minus refunds, disputes and fees. According to <a href={`${STRIPE}/stripe-payouts-netsuite`} className={linkClass}>Stripe&apos;s payout documentation</a>, the connector rebuilds that amount as one NetSuite deposit:
+      </p>
+      <Diagram
+        name="stripe-payout-netsuite-deposit"
+        alt="How a Stripe payout becomes one NetSuite bank deposit. Payments and refunds move from Undeposited Funds onto the deposit. Stripe fees and dispute fees are Cash Back lines. Refunded fees and won disputes are Other Deposit lines. The deposit total should match the bank statement."
+        caption="One Stripe payout, one NetSuite deposit. Based on Stripe's connector documentation."
+        desktop={{ width: 800, height: 426 }}
+        mobile={{ width: 360, height: 774 }}
+      />
+      <DataTable
+        label="Where each part of a Stripe payout goes on the NetSuite deposit"
+        headers={["Part of the payout", "On the NetSuite deposit"]}
+        rows={depositLines}
+      />
+      <p>
+        Before it creates the deposit, the connector checks every payment, refund and dispute in the payout. Each must be in Undeposited Funds, not already deposited, and the same amount in both systems. Then it checks that the deposit total and date match the bank. Fee accounts can be changed in the Stripe app under Settings &gt; Accounts mapping.
+      </p>
+
+      <H2>Why a Stripe payout does not match NetSuite</H2>
+      <DataTable
+        label="Why a Stripe payout does not match the NetSuite deposit"
+        headers={["What you see", "Usual reason"]}
+        rows={mismatchTable}
+      />
+      <p>
+        The connector retries a failed payout on its own, and when the payout is updated in Stripe. You can also retry it from the synced records drawer. Read the <a href={`${STRIPE}/stripe-refunds-netsuite`} className={linkClass}>refunds</a> and <a href={`${STRIPE}/stripe-disputes-netsuite`} className={linkClass}>disputes</a> pages before you go live, because both decide which accounts take the cost.
       </p>
 
       <H2>What to check before you choose the connector</H2>
