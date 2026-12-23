@@ -147,11 +147,74 @@ const relatedWork = [
   },
 ];
 
+const ORACLE_SCA_BUNDLE =
+  "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/subsect_1559073362.html";
+
+const platformTable = [
+  {
+    product: "SuiteCommerce",
+    how: "Managed by Oracle and updated automatically.",
+    changes: "Themes and extensions only. There is no access to the core source code.",
+  },
+  {
+    product: "SuiteCommerce Advanced",
+    how: "An unmanaged bundle in your account. You install new releases yourself.",
+    changes: "Themes, extensions and the source code. Core edits must be carried over by hand at each upgrade.",
+  },
+  {
+    product: "SuiteCommerce MyAccount",
+    how: "Managed by Oracle and updated automatically.",
+    changes: "Themes and extensions for the customer account area.",
+  },
+];
+
+const developerQuestions = [
+  {
+    question: "Will this be a theme, an extension or a change to core files?",
+    why: "Themes and extensions can be activated again after an upgrade. Core file edits have to be redone by hand.",
+  },
+  {
+    question: "What happens to this change when we upgrade?",
+    why: "A clear answer now saves a surprise at the next SuiteCommerce Advanced release.",
+  },
+  {
+    question: "Will it be tested in a sandbox or on a development domain first?",
+    why: "Checkout and order changes should never be tried out on the live store.",
+  },
+  {
+    question: "Can you handle the NetSuite side too?",
+    why: "Many store problems start in SuiteScript, workflows or the integration, not in the storefront.",
+  },
+  {
+    question: "What do we get at handover?",
+    why: "Code in your account, a short note on what changed and how to switch it off, and where each setting lives.",
+  },
+];
+
+const guides = [
+  { href: "/blogs/hire-suitecommerce-developer", label: "How to hire a SuiteCommerce developer", text: "What to check and what to ask before you hire." },
+  { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade", text: "What breaks in an upgrade and how to test it." },
+  { href: "/blogs/suitecommerce-extension-not-showing", label: "Extension not showing on the site", text: "Five checks, in order, when an activated extension does not appear." },
+  { href: "/blogs/suitecommerce-suitescript-2-1", label: "SuiteCommerce and SuiteScript 2.1", text: "Why Commerce scripts are exempt from the 2.1 deadline, and what still has to move." },
+  { href: "/blogs/suitecommerce-preorders-backorders", label: "Preorders and backorders", text: "Selling items before they are in stock without manual order fixes." },
+  { href: "/blogs/suitecommerce-out-of-stock-overselling", label: "Out-of-stock and overselling", text: "Why a store sells stock it does not have, and how to stop it." },
+  { href: "/blogs/shiphawk-live-rates-suitecommerce-checkout", label: "Live ShipHawk rates in checkout", text: "When the ready-made integration is enough, and when you need a developer." },
+  { href: "/blogs/suitecommerce-free-shipping-rules", label: "Free shipping rules", text: "Free shipping by order value, item, location, customer group or coupon." },
+  { href: "/blogs/suitecommerce-gift-with-purchase", label: "Gift with purchase", text: "Free gift promotions in SuiteCommerce." },
+  { href: "/blogs/suitecommerce-back-in-stock-notifications", label: "Back-in-stock notifications", text: "Setting up the Stock Notifications extension and its email." },
+  { href: "/blogs/suitecommerce-cancel-order", label: "Letting customers cancel orders", text: "Why the Cancel Purchase button is missing, and when you need a custom option." },
+];
+
 const faqs = [
   {
     question: "What is SuiteCommerce Advanced?",
     answer:
       "NetSuite's eCommerce platform. The storefront reads products, prices, inventory and orders directly from NetSuite.",
+  },
+  {
+    question: "Can you build SuiteCommerce extensions?",
+    answer:
+      "Yes. We build SuiteCommerce extensions and themes, and we work on SuiteCommerce Advanced source code where an extension cannot reach.",
   },
   {
     question: "Can you customize checkout?",
@@ -205,7 +268,7 @@ function ContactCtaLinks({ location }: { location: string }) {
           Book a consultation
         </Link>
         <Link
-          href="/#professional-projects"
+          href="/case-studies"
           className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
         >
           See case studies
@@ -443,6 +506,85 @@ export default function SuiteCommerceDevelopmentPage() {
           </div>
         </section>
 
+        <section className="bg-white py-16 md:py-20 border-b border-[#EEF7F6]">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              SuiteCommerce or SuiteCommerce Advanced: which developer do you need?
+            </h2>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              NetSuite sells three storefront products. What a developer can change, and what happens at upgrade time, depends on which one you run. Oracle explains that SuiteCommerce Advanced ships as an{" "}
+              <a href={ORACLE_SCA_BUNDLE} className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                unmanaged bundle
+              </a>
+              {" "}so your customizations are not changed by surprise.
+            </p>
+            <div role="region" aria-label="SuiteCommerce products compared" tabIndex={0} className="hidden sm:block overflow-x-auto border border-[#D5E5E3] rounded-xl">
+              <table className="w-full text-left text-[16px]">
+                <thead className="bg-[#EEF7F6]">
+                  <tr>
+                    <th scope="col" className="p-4 font-bold">Product</th>
+                    <th scope="col" className="p-4 font-bold">How it is updated</th>
+                    <th scope="col" className="p-4 font-bold">What a developer can change</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {platformTable.map((row) => (
+                    <tr key={row.product} className="border-t border-[#D5E5E3] align-top">
+                      <th scope="row" className="p-4 font-bold">{row.product}</th>
+                      <td className="p-4">{row.how}</td>
+                      <td className="p-4">{row.changes}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="sm:hidden flex flex-col gap-4">
+              {platformTable.map((row) => (
+                <div key={row.product} className="border border-[#D5E5E3] rounded-xl p-5 flex flex-col gap-2 text-[16px] text-[#12201F] leading-relaxed">
+                  <h3 className="font-heading text-[19px] font-bold">{row.product}</h3>
+                  <p><strong>How it is updated:</strong> {row.how}</p>
+                  <p><strong>What a developer can change:</strong> {row.changes}</p>
+                </div>
+              ))}
+            </div>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              We work on SuiteCommerce and SuiteCommerce Advanced. If you run SuiteCommerce Advanced and plan to move to a newer release, see our guide to{" "}
+              <Link href="/blogs/suitecommerce-advanced-upgrade" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                what breaks in a SuiteCommerce Advanced upgrade
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
+        <section className="bg-[#EEF7F6] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              What to ask any SuiteCommerce developer
+            </h2>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              Whoever you hire, these five questions show quickly how they will treat your store:
+            </p>
+            <ol className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {developerQuestions.map((item, index) => (
+                <li key={item.question} className="bg-white rounded-xl border border-[#D5E5E3] p-6">
+                  <h3 className="font-heading text-[19px] font-bold text-[#12201F] mb-2">
+                    {index + 1}. {item.question}
+                  </h3>
+                  <p className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">{item.why}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              More on this in{" "}
+              <Link href="/blogs/hire-suitecommerce-developer" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                how to hire a SuiteCommerce developer
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         <section className="bg-[#F5F8F8] py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
@@ -476,6 +618,27 @@ export default function SuiteCommerceDevelopmentPage() {
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-16 md:py-20 border-b border-[#EEF7F6]">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              SuiteCommerce guides from our team
+            </h2>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              Practical guides written by Umesh Chaurasiya, our founder, on problems we see on SuiteCommerce stores.
+            </p>
+            <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-5">
+              {guides.map((guide) => (
+                <li key={guide.href}>
+                  <Link href={guide.href} className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                    {guide.label}
+                  </Link>
+                  <p className="text-[16px] text-[#12201F] leading-relaxed">{guide.text}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
