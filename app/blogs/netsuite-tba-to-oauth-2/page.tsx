@@ -137,6 +137,9 @@ export default function TbaToOauthPost() {
         <li><strong>Sandbox refresh.</strong> The client credentials setup is not copied between accounts, and <a href={`${ORACLE}/section_162686838198.html`} className={linkClass}>a sandbox refresh clears it</a>. Keep the steps written down.</li>
         <li><strong>Certificate expiry.</strong> When the certificate expires, the integration stops until you create a new mapping. Put the date in a shared calendar.</li>
       </ul>
+      <p>
+        Getting an invalid_grant error after the switch? See <Link href="/blogs/netsuite-oauth-2-invalid-grant" className={linkClass}>what NetSuite invalid_grant means and how to fix it</Link>.
+      </p>
 
       <H2>If you use Celigo</H2>
       <p>

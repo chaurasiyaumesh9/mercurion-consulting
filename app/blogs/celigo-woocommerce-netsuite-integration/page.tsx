@@ -15,6 +15,29 @@ export const metadata = getPostMetadata(post);
 const TEMPLATE_DOC =
   "https://docs.celigo.com/hc/en-us/articles/4411200383515-Understand-the-WooCommerce-NetSuite-quickstart-integration-template";
 
+const ORACLE = "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help";
+const PLUGIN_LISTING =
+  "https://woocommerce.com/products/netsuite-integration-for-woocommerce/";
+
+const options = [
+  [
+    "NetSuite Connector (Oracle)",
+    "Oracle's own connector has a WooCommerce connector with default product and order sync mappings. Good when the standard flows fit your store",
+  ],
+  [
+    "Celigo template",
+    "Ready-made flows for customers, products, orders, order status and cash refunds, with room to add your own flows and logic. Inventory is not in the template",
+  ],
+  [
+    "WooCommerce plugin",
+    "Installed in WordPress and connects straight to NetSuite. Check which NetSuite API and login method it uses",
+  ],
+  [
+    "Custom build",
+    "WooCommerce REST API on one side, NetSuite REST web services or RESTlets on the other. For rules no ready-made option handles",
+  ],
+];
+
 const flows = [
   ["Customers", "WooCommerce to NetSuite"],
   ["Products", "WooCommerce to NetSuite items"],
@@ -46,6 +69,16 @@ const tests = [
 ];
 
 const faqs = [
+  {
+    question: "What are the options for a WooCommerce NetSuite integration?",
+    answer:
+      "Four main ones: Oracle's NetSuite Connector, an iPaaS template such as Celigo's, a WooCommerce plugin that connects straight to NetSuite, or a custom build on the WooCommerce REST API and NetSuite REST web services or RESTlets.",
+  },
+  {
+    question: "Does NetSuite have its own WooCommerce connector?",
+    answer:
+      "Yes. NetSuite Connector, Oracle's connector product, includes a WooCommerce connector with default mappings for product sync and order sync.",
+  },
   {
     question: "Does Celigo have a WooCommerce NetSuite integration?",
     answer:
@@ -82,10 +115,33 @@ export default function CeligoWooCommercePost() {
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
-        <strong>Short answer:</strong> Celigo has a ready-made WooCommerce – NetSuite template. Install it, connect both systems, decide which system owns each type of data, map the fields, and test in a NetSuite sandbox. Check early how stock levels will reach WooCommerce, because inventory is not in the template&apos;s list of flows.
+        <strong>Short answer:</strong> You can connect WooCommerce and NetSuite with Oracle&apos;s NetSuite Connector, a Celigo template, a WooCommerce plugin or a custom build. Pick by how standard your order, stock and product rules are. If you choose Celigo, there is a ready-made WooCommerce – NetSuite template. Install it, connect both systems, decide which system owns each type of data, map the fields, and test in a NetSuite sandbox. Check early how stock levels will reach WooCommerce, because inventory is not in the template&apos;s list of flows.
       </p>
 
-      <H2>What the Celigo template syncs</H2>
+      <H2>Ways to connect WooCommerce and NetSuite</H2>
+      <DataTable
+        label="WooCommerce NetSuite integration options"
+        headers={["Option", "What to know"]}
+        rows={options}
+      />
+      <p>
+        Whichever you choose, the planning and testing below are the same. Most of the work is deciding which system owns each type of data, not installing the tool.
+      </p>
+
+      <H2>Check how it connects to NetSuite</H2>
+      <p>
+        NetSuite is changing how integrations log in and talk to it. Ask any vendor, or check any plugin, before you commit:
+      </p>
+      <ul>
+        <li><strong>Does it use SOAP?</strong> NetSuite plans to remove SOAP web services in 2028.2, and some plugin listings, such as <a href={PLUGIN_LISTING} className={linkClass}>this one on the WooCommerce Marketplace</a>, still mention SOAP next to REST. See our <Link href="/blogs/netsuite-soap-to-rest-migration" className={linkClass}>SOAP to REST guide</Link> for the dates.</li>
+        <li><strong>Does it support OAuth 2.0?</strong> From NetSuite 2027.1, <a href={`${ORACLE}/section_158921905537.html`} className={linkClass}>new integrations can no longer use token-based authentication</a>. Our guide on <Link href="/blogs/netsuite-tba-to-oauth-2" className={linkClass}>moving from TBA to OAuth 2.0</Link> explains the change.</li>
+        <li><strong>Can it sync stock from the locations you sell from?</strong> This is the most common gap.</li>
+      </ul>
+      <p>
+        Using Oracle&apos;s connector? If saving the WooCommerce credentials fails with an Invalid signature error, <a href={`${ORACLE}/section_163889217363.html`} className={linkClass}>Oracle says</a> to check that the WooCommerce endpoint starts with https://.
+      </p>
+
+      <H2>Setting it up with Celigo: what the template syncs</H2>
       <p>
         According to Celigo&apos;s <a href={TEMPLATE_DOC} className={linkClass}>template documentation</a>, it includes these flows:
       </p>

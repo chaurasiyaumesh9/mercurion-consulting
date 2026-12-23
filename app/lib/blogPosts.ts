@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-oauth-2-invalid-grant",
+    title: "NetSuite OAuth 2.0 invalid_grant: Causes and Fixes",
+    metaTitle: "NetSuite OAuth 2.0 invalid_grant Error: How to Fix It",
+    description:
+      "Fix NetSuite OAuth 2.0 invalid_grant errors: why refresh tokens expire after 7 days, what the Login Audit Trail shows, and the checks for client credentials.",
+    publishedAt: "2026-12-23",
+    shareImage: "/blog/netsuite-oauth-2-invalid-grant-share.webp",
+  },
+  {
     slug: "shopify-refund-not-syncing-netsuite",
     title: "Shopify Refunds Not Syncing to NetSuite: Causes and Fixes",
     metaTitle: "Shopify Refund Not Syncing to NetSuite: How to Fix It",
@@ -179,11 +188,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "celigo-woocommerce-netsuite-integration",
-    title: "How to Connect WooCommerce and NetSuite with Celigo",
-    metaTitle: "WooCommerce NetSuite Integration with Celigo | Mercurion",
+    title: "WooCommerce NetSuite Integration: Options and Celigo Setup",
+    metaTitle: "WooCommerce NetSuite Integration: Options | Mercurion",
     description:
-      "How to connect WooCommerce and NetSuite with Celigo: what the template syncs, what to plan, how to connect and map, what to test, and what it leaves out.",
+      "Compare the ways to connect WooCommerce and NetSuite: NetSuite Connector, Celigo, a plugin or a custom build. Then follow the Celigo setup, mapping and tests.",
     publishedAt: "2026-12-15",
+    updatedAt: "2026-12-23",
+    shareImage: "/blog/celigo-woocommerce-netsuite-integration-share.webp",
   },
   {
     slug: "celigo-netsuite-errors",
