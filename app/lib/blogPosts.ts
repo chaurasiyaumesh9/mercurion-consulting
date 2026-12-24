@@ -142,6 +142,8 @@ export const blogPosts: BlogPost[] = [
     description:
       "Why a NetSuite script stops with SSS_USAGE_LIMIT_EXCEEDED, the unit limit for each script type, and how to use fewer units or move the work to map/reduce.",
     publishedAt: "2026-12-20",
+    updatedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-usage-limit-exceeded-share.webp",
   },
   {
     slug: "netsuite-sss-request-limit-exceeded",

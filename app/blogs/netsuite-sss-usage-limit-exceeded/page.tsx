@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -17,12 +18,25 @@ const codeClass =
   "overflow-x-auto rounded-xl bg-[#0F3D3E] text-[#E2F3F1] p-5 text-[15px] leading-relaxed";
 
 const limitsTable = [
-  ["User event, client, Suitelet, workflow action, mass update, portlet", "1,000"],
-  ["RESTlet", "5,000"],
-  ["Scheduled script", "10,000"],
-  ["Map/reduce: getInputData and summarize", "10,000 per call"],
-  ["Map/reduce: map", "1,000 per call"],
-  ["Map/reduce: reduce", "5,000 per call"],
+  ["User event", "1,000", "Per execution"],
+  ["Client", "1,000", "Per script. A form-level and a record-level client script each get their own 1,000"],
+  ["Suitelet", "1,000", "Per execution"],
+  ["Workflow action", "1,000", "Shared by all actions in the same workflow state"],
+  ["Mass update", "1,000", "Per record"],
+  ["Portlet, event subscriber, custom tool", "1,000", "Per execution"],
+  ["SSP application", "1,000", "Per execution"],
+  ["RESTlet", "5,000", "Per call"],
+  ["Scheduled", "10,000", "For the whole run. Cannot yield in SuiteScript 2.x"],
+  ["Bundle and SDF installation", "10,000", "Per execution"],
+  ["Custom plug-in", "10,000", "Per plug-in"],
+  ["Map/reduce", "Per stage", "See the map/reduce section below"],
+];
+
+const mapReduceTable = [
+  ["getInputData", "10,000 units, 60 minutes", "The stage ends and the script goes straight to summarize"],
+  ["map", "1,000 units, 5 minutes", "That call ends, even mid-record. You can configure a retry for the same key"],
+  ["reduce", "5,000 units, 15 minutes", "That call ends, even mid-record. You can configure a retry for the same key"],
+  ["summarize", "10,000 units, 60 minutes", "The script stops"],
 ];
 
 const costTable = [
@@ -72,6 +86,21 @@ const faqs = [
     answer:
       "The units used usually depend on the data. An order with 5 lines may pass and one with 200 lines may fail, because the script does some work for every line.",
   },
+  {
+    question: "What is the usage limit for a map/reduce script?",
+    answer:
+      "There is no limit on the whole run. Each call is limited instead: 10,000 units for getInputData and summarize, 1,000 for each map call and 5,000 for each reduce call. Going over one of these throws SSS_USAGE_LIMIT_EXCEEDED for that call.",
+  },
+  {
+    question: "Do all client scripts on a form share 1,000 units?",
+    answer:
+      "No. Oracle meters client scripts per script. A form-level client script and a record-level client script on the same record each get 1,000 units.",
+  },
+  {
+    question: "Is SSS_USAGE_LIMIT_EXCEEDED the same as yielding in map/reduce?",
+    answer:
+      "No. Yielding is normal: after a map or reduce job uses 10,000 units in total, or runs longer than the Yield After Minutes setting, NetSuite ends the job cleanly and starts a new one. The error happens when a single map or reduce call goes over its own limit.",
+  },
 ];
 
 export default function UsageLimitPost() {
@@ -97,8 +126,19 @@ export default function UsageLimitPost() {
       </p>
       <DataTable
         label="SuiteScript usage unit limits by script type"
-        headers={["Script type", "Units allowed"]}
+        headers={["Script type", "Units allowed", "Note"]}
         rows={limitsTable}
+        cardsOnPhone
+      />
+      <p>
+        The SuiteScript debugger also stops at 1,000 units, so a long script can fail in the debugger and still run fine when deployed.
+      </p>
+      <Diagram
+        name="sss-usage-limit-fixes"
+        alt="SSS_USAGE_LIMIT_EXCEEDED: which fix? Look at where the units run out. If the same call repeats inside a loop, use submitFields instead of load and save, and read many records with one search or SuiteQL query. If a user waits while heavy work runs, let the user event or Suitelet submit a map/reduce task and finish. If a scheduled script has too much data, move it to map/reduce, because SuiteScript 2.x scheduled scripts cannot yield. If a map/reduce stage stops, do less work per key: each map call gets 1,000 units and each reduce call 5,000. Log getRemainingUsage() before and after each block to find the spot."
+        caption="Where the units run out decides the fix. Limits from Oracle's SuiteScript governance guide."
+        desktop={{ width: 800, height: 666 }}
+        mobile={{ width: 360, height: 1075 }}
       />
 
       <H2>Which calls use the most units</H2>
@@ -109,6 +149,7 @@ export default function UsageLimitPost() {
         label="Usage units for common SuiteScript calls"
         headers={["Call", "Transactions", "Custom records", "Other records"]}
         rows={costTable}
+        cardsOnPhone
       />
       <p>
         So a user event script that loads and saves other sales orders spends 30 units on each one. It has used up its 1,000 units by the 34th order.
@@ -151,6 +192,23 @@ export default function UsageLimitPost() {
       </p>
       <p>
         If the slow work starts when a user saves a record, let the user event script submit a map/reduce task and finish. Submitting costs 20 units, and the user does not have to wait. We used map/reduce for <Link href="/blogs/netsuite-split-sales-order" className={linkClass}>splitting very large sales orders</Link>.
+      </p>
+
+      <H2>SSS_USAGE_LIMIT_EXCEEDED in a map/reduce script</H2>
+      <p>
+        Map/reduce has no limit on the whole run, but each function call has one. Oracle&apos;s <a href={`${ORACLE}/section_4480364878.html`} className={linkClass}>map/reduce governance</a> lists what happens when a call goes over:
+      </p>
+      <DataTable
+        label="Map/reduce limits per function call and what happens when one is exceeded"
+        headers={["Stage", "Limit per call", "What happens"]}
+        rows={mapReduceTable}
+        cardsOnPhone
+      />
+      <p>
+        So the fix is not a bigger script, but smaller calls. Each map call should handle one record or one small group, and heavy lookups should not repeat inside every call. If getInputData fails, check whether it loads records or runs searches one by one. Returning a search or query is often cheaper than building the list yourself.
+      </p>
+      <p>
+        Do not confuse this with yielding. After a map or reduce job has used 10,000 units in total, or has run longer than the deployment&apos;s Yield After Minutes (60 by default), NetSuite ends it cleanly and starts a new job. That is normal and is not an error.
       </p>
 
       <H2>Before you run it again</H2>
