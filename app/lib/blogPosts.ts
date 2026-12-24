@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-invalid-sublist-operation",
+    title: "SSS_INVALID_SUBLIST_OPERATION in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SUBLIST_OPERATION: NetSuite Fix | Mercurion",
+    description:
+      "SSS_INVALID_SUBLIST_OPERATION means a script used a sublist line that does not exist or a static sublist. See the five causes and how to fix them.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-invalid-sublist-operation-share.webp",
+  },
+  {
+    slug: "netsuite-insufficient-permission",
+    title: "INSUFFICIENT_PERMISSION in NetSuite Scripts: How to Fix It",
+    metaTitle: "INSUFFICIENT_PERMISSION in NetSuite Scripts | Mercurion",
+    description:
+      "INSUFFICIENT_PERMISSION in a NetSuite script means its role is not allowed to act. Find which role the script runs as, and fix it without using Admin.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-insufficient-permission-share.webp",
+  },
+  {
     slug: "netsuite-sss-instruction-count-exceeded",
     title: "SSS_INSTRUCTION_COUNT_EXCEEDED in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INSTRUCTION_COUNT_EXCEEDED: NetSuite Fix | Mercurion",

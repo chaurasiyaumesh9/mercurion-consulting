@@ -71,6 +71,8 @@ const topics = [
       "netsuite-sss-invalid-srch-col",
       "netsuite-sss-search-timeout",
       "netsuite-sss-instruction-count-exceeded",
+      "netsuite-sss-invalid-sublist-operation",
+      "netsuite-insufficient-permission",
       "netsuite-sss-usage-limit-exceeded",
       "netsuite-sss-request-limit-exceeded",
       "netsuite-sss-missing-reqd-argument",

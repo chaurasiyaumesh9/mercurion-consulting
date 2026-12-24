@@ -300,6 +300,14 @@ export default function SuiteScriptDevelopmentPage() {
               ,{" "}
               <Link href="/blogs/netsuite-sss-instruction-count-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_INSTRUCTION_COUNT_EXCEEDED
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-invalid-sublist-operation" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_SUBLIST_OPERATION
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-insufficient-permission" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                INSUFFICIENT_PERMISSION
               </Link>{" "}
               and{" "}
               <Link href="/blogs/netsuite-sss-missing-reqd-argument" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
