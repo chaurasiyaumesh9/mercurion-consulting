@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-time-limit-exceeded",
+    title: "SSS_TIME_LIMIT_EXCEEDED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_TIME_LIMIT_EXCEEDED in NetSuite: Fixes | Mercurion",
+    description:
+      "SSS_TIME_LIMIT_EXCEEDED means a NetSuite script ran too long. See the time limit for each script type, how to find the slow step, and how to fix it.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-time-limit-exceeded-share.webp",
+  },
+  {
     slug: "suitecommerce-site-slow",
     title: "Why Is My SuiteCommerce Site Slow? 9 Checks to Run",
     metaTitle: "SuiteCommerce Site Slow? 9 Performance Checks | Mercurion",

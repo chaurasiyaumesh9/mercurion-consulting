@@ -218,7 +218,7 @@ export default function UsageLimitPost() {
         <li>Test with your largest order or customer, not an average one.</li>
       </ul>
       <p>
-        A similar error, <code className="[overflow-wrap:anywhere]">SSS_TIME_LIMIT_EXCEEDED</code>, is about minutes, not units. A script can hit one without the other.
+        A similar error, <Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>, is about seconds, not units. A script can hit one without the other.
       </p>
     </ArticleLayout>
   );

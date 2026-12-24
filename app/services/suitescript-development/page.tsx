@@ -277,9 +277,17 @@ export default function SuiteScriptDevelopmentPage() {
               ))}
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              Two errors we explain in detail:{" "}
+              Errors we explain in detail:{" "}
               <Link href="/blogs/netsuite-sss-usage-limit-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_USAGE_LIMIT_EXCEEDED
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-time-limit-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_TIME_LIMIT_EXCEEDED
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-request-limit-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_REQUEST_LIMIT_EXCEEDED
               </Link>{" "}
               and{" "}
               <Link href="/blogs/netsuite-sss-missing-reqd-argument" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
