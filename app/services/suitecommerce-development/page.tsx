@@ -193,6 +193,7 @@ const developerQuestions = [
 
 const guides = [
   { href: "/blogs/hire-suitecommerce-developer", label: "How to hire a SuiteCommerce developer", text: "What to check and what to ask before you hire." },
+  { href: "/blogs/suitecommerce-customization", label: "SuiteCommerce customization", text: "What you can change without code, and when to use a theme or an extension." },
   { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade", text: "What breaks in an upgrade and how to test it." },
   { href: "/blogs/suitecommerce-extension-not-showing", label: "Extension not showing on the site", text: "Five checks, in order, when an activated extension does not appear." },
   { href: "/blogs/suitecommerce-suitescript-2-1", label: "SuiteCommerce and SuiteScript 2.1", text: "Why Commerce scripts are exempt from the 2.1 deadline, and what still has to move." },
