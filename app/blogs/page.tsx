@@ -36,6 +36,98 @@ export const metadata: Metadata = {
   },
 };
 
+const topics = [
+  {
+    id: "suitecommerce",
+    name: "SuiteCommerce",
+    intro: "Store setup, customization, upgrades, checkout and performance.",
+    service: { href: "/services/suitecommerce-development", label: "SuiteCommerce development services" },
+    slugs: [
+      "suitecommerce-site-slow",
+      "suitecommerce-advanced-to-suitecommerce",
+      "suitecommerce-customization",
+      "suitecommerce-advanced-upgrade",
+      "suitecommerce-extension-not-showing",
+      "hire-suitecommerce-developer",
+      "suitecommerce-suitescript-2-1",
+      "suitecommerce-gift-with-purchase",
+      "suitecommerce-back-in-stock-notifications",
+      "suitecommerce-out-of-stock-overselling",
+      "suitecommerce-free-shipping-rules",
+      "suitecommerce-cancel-order",
+      "shiphawk-live-rates-suitecommerce-checkout",
+      "suitecommerce-preorders-backorders",
+    ],
+  },
+  {
+    id: "suitescript",
+    name: "SuiteScript and NetSuite development",
+    intro: "SuiteScript 2.1, script errors and governance limits, and NetSuite customization.",
+    service: { href: "/services/suitescript-development", label: "SuiteScript development services" },
+    slugs: [
+      "suitescript-2-0-vs-2-1",
+      "find-scripts-not-on-suitescript-2-1",
+      "netsuite-sss-usage-limit-exceeded",
+      "netsuite-sss-request-limit-exceeded",
+      "netsuite-sss-missing-reqd-argument",
+      "netsuite-split-sales-order",
+      "netsuite-ai-connector-permissions",
+    ],
+  },
+  {
+    id: "integrations",
+    name: "Celigo and NetSuite integrations",
+    intro: "Celigo errors, and connecting Shopify, WooCommerce and Stripe to NetSuite.",
+    service: { href: "/services/netsuite-integrations", label: "NetSuite integration services" },
+    slugs: [
+      "shopify-refund-not-syncing-netsuite",
+      "netsuite-item-group-wrong-prices",
+      "stripe-netsuite-integration",
+      "celigo-woocommerce-netsuite-integration",
+      "celigo-netsuite-errors",
+      "celigo-permission-violation",
+      "celigo-invalid-field-value",
+      "celigo-invalid-login-attempt",
+      "celigo-record-has-been-changed",
+    ],
+  },
+  {
+    id: "release-changes",
+    name: "NetSuite login and release changes",
+    intro: "SOAP removal, TBA to OAuth 2.0, and what changes in upcoming NetSuite releases.",
+    service: { href: "/netsuite-consultant", label: "NetSuite consultant services" },
+    slugs: [
+      "netsuite-2027-1-changes",
+      "netsuite-oauth-2-invalid-grant",
+      "netsuite-tba-to-oauth-2",
+      "netsuite-soap-to-rest-migration",
+    ],
+  },
+  {
+    id: "angular",
+    name: "Angular",
+    intro: "Upgrading and maintaining Angular applications.",
+    service: { href: "/services/angular-consultant", label: "Angular consulting services" },
+    slugs: ["angular-20-to-22-upgrade"],
+  },
+];
+
+// Posts keep the newest-first order of blogPosts. Any post not listed above still shows, under "More articles".
+const assigned = new Set(topics.flatMap((topic) => topic.slugs));
+const groups = [
+  ...topics.map((topic) => ({
+    ...topic,
+    posts: blogPosts.filter((post) => topic.slugs.includes(post.slug)),
+  })),
+  {
+    id: "more",
+    name: "More articles",
+    intro: "",
+    service: null,
+    posts: blogPosts.filter((post) => !assigned.has(post.slug)),
+  },
+].filter((group) => group.posts.length > 0);
+
 export default function BlogsPage() {
   return (
     <div className="min-h-screen bg-white">
@@ -53,30 +145,74 @@ export default function BlogsPage() {
         </section>
 
         <section className="bg-[#F5F8F8] py-16 md:py-20">
-          <div className="max-w-[1120px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-5">
-            {blogPosts.map((post) => (
-              <article
-                key={post.slug}
-                className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3"
-              >
-                <p className="text-sm font-medium text-[#4B5F5D]">
-                  <time dateTime={post.publishedAt}>
-                    {formatPostDate(post.publishedAt)}
-                  </time>{" "}
-                  · Umesh Chaurasiya
-                </p>
-                <h2 className="font-heading text-[22px] font-bold leading-[1.3] text-[#12201F]">
-                  <Link
-                    href={`/blogs/${post.slug}`}
-                    className="hover:text-[#0F766E] transition-colors"
-                  >
-                    {post.title}
-                  </Link>
-                </h2>
-                <p className="text-[#12201F] text-[16px] leading-relaxed">
-                  {post.description}
-                </p>
-              </article>
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-16">
+            <nav aria-label="Blog topics" className="flex flex-col gap-3">
+              <p className="font-heading text-lg font-bold text-[#12201F]">Browse by topic</p>
+              <ul className="flex flex-wrap gap-3">
+                {groups.map((group) => (
+                  <li key={group.id}>
+                    <a
+                      href={`#${group.id}`}
+                      className="inline-flex min-h-[44px] items-center rounded-xl border border-[#0D9488] bg-white px-5 py-2 text-[16px] font-semibold text-[#0F3D3E] hover:bg-[#EEF7F6] transition-colors"
+                    >
+                      {group.name} ({group.posts.length})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            {groups.map((group) => (
+              <section key={group.id} id={group.id} aria-labelledby={`${group.id}-heading`} className="flex flex-col gap-6 scroll-mt-24">
+                <div className="flex flex-col gap-2">
+                  <h2 id={`${group.id}-heading`} className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
+                    {group.name}
+                  </h2>
+                  {group.intro ? (
+                    <p className="text-[17px] text-[#12201F] leading-relaxed">
+                      {group.intro}
+                      {group.service ? (
+                        <>
+                          {" "}Need help with it? See our{" "}
+                          <Link
+                            href={group.service.href}
+                            className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                          >
+                            {group.service.label}
+                          </Link>
+                          .
+                        </>
+                      ) : null}
+                    </p>
+                  ) : null}
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  {group.posts.map((post) => (
+                    <article
+                      key={post.slug}
+                      className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col gap-3"
+                    >
+                      <p className="text-sm font-medium text-[#4B5F5D]">
+                        <time dateTime={post.publishedAt}>
+                          {formatPostDate(post.publishedAt)}
+                        </time>{" "}
+                        · Umesh Chaurasiya
+                      </p>
+                      <h3 className="font-heading text-[22px] font-bold leading-[1.3] text-[#12201F]">
+                        <Link
+                          href={`/blogs/${post.slug}`}
+                          className="hover:text-[#0F766E] transition-colors"
+                        >
+                          {post.title}
+                        </Link>
+                      </h3>
+                      <p className="text-[#12201F] text-[16px] leading-relaxed">
+                        {post.description}
+                      </p>
+                    </article>
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         </section>
