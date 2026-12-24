@@ -165,6 +165,7 @@ export default function SuiteCommerceAdvancedUpgradePost() {
 
       <H2>Related reading</H2>
       <p>
+        Thinking of leaving SCA instead of upgrading it? See <Link href="/blogs/suitecommerce-advanced-to-suitecommerce" className={linkClass}>SuiteCommerce Advanced to SuiteCommerce: should you migrate?</Link>{" "}
         Your storefront scripts are a separate question. See <Link href="/blogs/suitecommerce-suitescript-2-1" className={linkClass}>whether SuiteCommerce needs to move to SuiteScript 2.1</Link>. To choose someone for the work, see <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>how to hire a SuiteCommerce developer</Link>.
       </p>
     </ArticleLayout>

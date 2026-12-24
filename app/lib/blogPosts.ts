@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-advanced-to-suitecommerce",
+    title: "SuiteCommerce Advanced to SuiteCommerce: Should You Migrate?",
+    metaTitle: "SuiteCommerce Advanced to SuiteCommerce Migration Guide",
+    description:
+      "Should you migrate from SuiteCommerce Advanced to SuiteCommerce? How the two differ, what happens to SCA customizations, and how to audit your site first.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/suitecommerce-advanced-to-suitecommerce-share.webp",
+  },
+  {
     slug: "suitecommerce-customization",
     title: "SuiteCommerce Customization: What You Can Change and How",
     metaTitle: "SuiteCommerce Customization: What You Can Change and How",
