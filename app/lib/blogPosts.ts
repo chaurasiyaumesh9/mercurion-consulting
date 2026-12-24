@@ -150,6 +150,8 @@ export const blogPosts: BlogPost[] = [
     description:
       "SSS_REQUEST_LIMIT_EXCEEDED means too many requests hit NetSuite at once. See the limit for your account, how to retry safely and how to spread the load.",
     publishedAt: "2026-12-20",
+    updatedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-request-limit-exceeded-share.webp",
   },
   {
     slug: "netsuite-sss-missing-reqd-argument",
