@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-2-0-vs-2-1",
+    title: "SuiteScript 2.0 vs 2.1: What Changes and What Breaks",
+    metaTitle: "SuiteScript 2.0 vs 2.1: What Changes and What Breaks",
+    description:
+      "SuiteScript 2.0 vs 2.1: what the engine change adds, and the behaviours Oracle lists that fail with an error or change results silently. How to test the move.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/suitescript-2-0-vs-2-1-share.webp",
+  },
+  {
     slug: "netsuite-2027-1-changes",
     title: "NetSuite 2027.1: What Will Break and How to Check",
     metaTitle: "NetSuite 2027.1 Changes: What Will Break | Mercurion",

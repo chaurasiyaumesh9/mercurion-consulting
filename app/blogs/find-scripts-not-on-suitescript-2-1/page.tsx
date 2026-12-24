@@ -162,7 +162,7 @@ export default function FindOldScriptsPost() {
         <li>When a script works, change its tag to 2.1.</li>
       </ol>
       <p>
-        The preferences do not cover client scripts, so test those separately. Oracle keeps a list of <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0827015351.html" className={linkClass}>common problems after the switch</a>, including date formats, invalid JSON and RESTlet responses.
+        The preferences do not cover client scripts, so test those separately. Oracle keeps a list of <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0827015351.html" className={linkClass}>common problems after the switch</a>, including date formats, invalid JSON and RESTlet responses. We list them all, grouped by how they show up, in <Link href="/blogs/suitescript-2-0-vs-2-1" className={linkClass}>SuiteScript 2.0 vs 2.1: what changes and what breaks</Link>.
       </p>
 
       <H2>Common mistakes</H2>

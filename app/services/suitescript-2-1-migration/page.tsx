@@ -301,7 +301,14 @@ export default function SuiteScriptMigrationPage() {
                   Step 3: migrate and test
                 </h2>
                 <p className="text-[17px] text-[#12201F] leading-relaxed">
-                  We test in a sandbox that matches your production account, and we check that its integrations do not point at live order, payment or warehouse systems. We migrate one group of scripts at a time and compare the results with the original: field values, amounts, dates, search results and the data sent to other systems. We test the whole business process, not only whether the script runs.
+                  We test in a sandbox that matches your production account, and we check that its integrations do not point at live order, payment or warehouse systems. We migrate one group of scripts at a time and compare the results with the original: field values, amounts, dates, search results and the data sent to other systems. We test the whole business process, not only whether the script runs. For the changes that give no error, see{" "}
+                  <Link
+                    href="/blogs/suitescript-2-0-vs-2-1"
+                    className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                  >
+                    SuiteScript 2.0 vs 2.1: what changes and what breaks
+                  </Link>
+                  .
                 </p>
               </div>
 
