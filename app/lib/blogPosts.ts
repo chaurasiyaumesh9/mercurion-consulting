@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-invalid-srch-column-join",
+    title: "SSS_INVALID_SRCH_COLUMN_JOIN in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SRCH_COLUMN_JOIN: NetSuite Fix | Mercurion",
+    description:
+      "SSS_INVALID_SRCH_COLUMN_JOIN means a NetSuite search column has a join that is not valid. See how joins work, where to find join IDs, and the fixes.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-invalid-srch-column-join-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-srch-filter",
+    title: "SSS_INVALID_SRCH_FILTER in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SRCH_FILTER in NetSuite: Fixes | Mercurion",
+    description:
+      "SSS_INVALID_SRCH_FILTER means a NetSuite search filter is not valid. See which operator fits each field type, the five causes, and how to fix them.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-invalid-srch-filter-share.webp",
+  },
+  {
     slug: "netsuite-sss-invalid-sublist-operation",
     title: "SSS_INVALID_SUBLIST_OPERATION in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INVALID_SUBLIST_OPERATION: NetSuite Fix | Mercurion",

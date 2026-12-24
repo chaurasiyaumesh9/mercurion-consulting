@@ -294,6 +294,14 @@ export default function SuiteScriptDevelopmentPage() {
                 SSS_INVALID_SRCH_COL
               </Link>
               ,{" "}
+              <Link href="/blogs/netsuite-sss-invalid-srch-filter" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_SRCH_FILTER
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-invalid-srch-column-join" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_SRCH_COLUMN_JOIN
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-sss-search-timeout" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_SEARCH_TIMEOUT
               </Link>

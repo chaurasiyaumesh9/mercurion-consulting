@@ -69,6 +69,8 @@ const topics = [
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-sss-time-limit-exceeded",
       "netsuite-sss-invalid-srch-col",
+      "netsuite-sss-invalid-srch-filter",
+      "netsuite-sss-invalid-srch-column-join",
       "netsuite-sss-search-timeout",
       "netsuite-sss-instruction-count-exceeded",
       "netsuite-sss-invalid-sublist-operation",
