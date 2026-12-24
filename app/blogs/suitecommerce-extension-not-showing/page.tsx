@@ -183,6 +183,9 @@ export default function SuiteCommerceExtensionNotShowingPost() {
       <p>
         Looking for someone to take over your extensions? See <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>how to hire a SuiteCommerce developer</Link>. For custom extension work, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce development service</Link>.
       </p>
+      <p>
+        If the deploy itself fails, see <Link href="/blogs/suitecommerce-gulp-deploy-errors" className={linkClass}>SuiteCommerce gulp deploy errors</Link>.
+      </p>
     </ArticleLayout>
   );
 }

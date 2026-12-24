@@ -113,6 +113,10 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce SEO Page Generator: Fix What Google Sees",
+    href: "/blogs/suitecommerce-seo-page-generator",
+  },
+  {
     title: "Why Is My SuiteCommerce Site Slow? 9 Checks to Run",
     href: "/blogs/suitecommerce-site-slow",
   },

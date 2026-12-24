@@ -195,6 +195,8 @@ const guides = [
   { href: "/blogs/hire-suitecommerce-developer", label: "How to hire a SuiteCommerce developer", text: "What to check and what to ask before you hire." },
   { href: "/blogs/suitecommerce-customization", label: "SuiteCommerce customization", text: "What you can change without code, and when to use a theme or an extension." },
   { href: "/blogs/suitecommerce-advanced-to-suitecommerce", label: "SCA to SuiteCommerce", text: "Whether to move from SuiteCommerce Advanced, and what happens to your customizations." },
+  { href: "/blogs/suitecommerce-gulp-deploy-errors", label: "Gulp deploy errors", text: "The right Node.js version for each release and fixes for common deploy errors." },
+  { href: "/blogs/suitecommerce-seo-page-generator", label: "SEO page generator", text: "How Google sees your store, and how to fix partial pages." },
   { href: "/blogs/suitecommerce-site-slow", label: "SuiteCommerce site slow", text: "Nine checks to find where a slow store loses time." },
   { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade", text: "What breaks in an upgrade and how to test it." },
   { href: "/blogs/suitecommerce-extension-not-showing", label: "Extension not showing on the site", text: "Five checks, in order, when an activated extension does not appear." },

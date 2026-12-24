@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-seo-page-generator",
+    title: "SuiteCommerce SEO Page Generator: Fix What Google Sees",
+    metaTitle: "SuiteCommerce SEO Page Generator: Fixes | Mercurion",
+    description:
+      "How the SuiteCommerce SEO page generator renders your store for Google, how to read the seodebug log, and how to fix partial pages and Version 2 errors.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/suitecommerce-seo-page-generator-share.webp",
+  },
+  {
+    slug: "suitecommerce-gulp-deploy-errors",
+    title: "SuiteCommerce Gulp Deploy Errors: Causes and Fixes",
+    metaTitle: "SuiteCommerce Gulp Deploy Errors: Fixes | Mercurion",
+    description:
+      "Fix SuiteCommerce gulp deploy errors: the right Node.js version for each release, login and permission errors, chunk_size, Sass errors and more.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/suitecommerce-gulp-deploy-errors-share.webp",
+  },
+  {
     slug: "netsuite-sss-invalid-srch-column-join",
     title: "SSS_INVALID_SRCH_COLUMN_JOIN in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INVALID_SRCH_COLUMN_JOIN: NetSuite Fix | Mercurion",
