@@ -194,7 +194,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-[#D5E5E3] pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#4B5F5D]">
-          <p>© 2026 Mercurion Consulting. All rights reserved.</p>
+          <p>© 2026 Mercurion Consulting Private Limited. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link
               href="/contact"

@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-search-timeout",
+    title: "SSS_SEARCH_TIMEOUT in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_SEARCH_TIMEOUT in NetSuite: Fixes | Mercurion",
+    description:
+      "SSS_SEARCH_TIMEOUT means a NetSuite search in your script took too long. See what causes it, how to make the search faster, and how to page large results.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-search-timeout-share.webp",
+  },
+  {
     slug: "netsuite-sss-invalid-srch-col",
     title: "SSS_INVALID_SRCH_COL in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INVALID_SRCH_COL in NetSuite: Fixes | Mercurion",

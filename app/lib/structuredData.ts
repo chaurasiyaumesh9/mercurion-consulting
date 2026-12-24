@@ -108,6 +108,8 @@ export const organizationStructuredData = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Mercurion Consulting",
+  legalName: "Mercurion Consulting Private Limited",
+  alternateName: "Mercurion",
   url: "https://mercurionconsulting.com",
   logo: "https://mercurionconsulting.com/mercurion-logo.png",
   description:

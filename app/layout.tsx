@@ -32,7 +32,7 @@ const spaceGrotesk = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
+  title: "NetSuite SuiteCommerce Consultant | Mercurion Consulting",
 
   description:
     "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://mercurionconsulting.com",
-    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
+    title: "NetSuite SuiteCommerce Consultant | Mercurion Consulting",
     description:
       "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
     siteName: "Mercurion Consulting",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NetSuite SuiteCommerce & SuiteScript Consultant | Mercurion",
+    title: "NetSuite SuiteCommerce Consultant | Mercurion Consulting",
     description:
       "NetSuite SuiteCommerce Advanced and SuiteScript consultant for growing eCommerce brands: storefronts, integrations, checkout customization and automation.",
     images: [

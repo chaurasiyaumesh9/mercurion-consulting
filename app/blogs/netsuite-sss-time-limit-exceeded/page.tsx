@@ -161,7 +161,7 @@ export default function TimeLimitPost() {
       <H2>Step 2: look for these common causes</H2>
       <ul>
         <li><strong>Saves that trigger other scripts.</strong> Each record your script saves can run its own user event scripts and workflows, so the whole job takes much longer than your own code suggests. Oracle notes this does not always end in this error, but it is a common reason a job is slow. Check what is deployed on the records you save, and whether those scripts need to run in this context.</li>
-        <li><strong>Slow searches.</strong> A saved search with many joins, formulas or summary columns can take a long time, and running it once per line multiplies that. Run one search for all lines, and return only the columns you use.</li>
+        <li><strong>Slow searches.</strong> A saved search with many joins, formulas or summary columns can take a long time, and running it once per line multiplies that. Run one search for all lines, and return only the columns you use. If the search itself times out, see <Link href="/blogs/netsuite-sss-search-timeout" className={linkClass}>SSS_SEARCH_TIMEOUT</Link>.</li>
         <li><strong>Outside calls.</strong> A slow external API makes your script wait. Calls through N/http and N/https have their own <a href={HTTPS_REQUEST} className={linkClass}>timeouts</a>: 5 seconds to connect and 45 seconds to send the payload, which can raise SSS_REQUEST_TIME_EXCEEDED instead.</li>
         <li><strong>Too much work in one execution.</strong> A user event script that updates hundreds of related records will run out of time sooner or later, however fast each step is.</li>
       </ul>

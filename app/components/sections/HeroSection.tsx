@@ -27,7 +27,7 @@ export default function HeroSection() {
             NetSuite SuiteCommerce &amp; SuiteScript Consultant for Growing eCommerce Brands
           </h1>
           <p className="max-w-[680px] text-lg md:text-[20px] leading-relaxed text-[#E2F3F1]">
-            We are a NetSuite SuiteCommerce consultancy. We build, fix and connect NetSuite storefronts for US merchants and agencies, from requirements to release support.
+            Mercurion Consulting is a NetSuite SuiteCommerce consultancy. We build, fix and connect NetSuite storefronts for US merchants and agencies, from requirements to release support.
           </p>
           <div className="flex flex-wrap gap-4 pt-1">
             <Link
