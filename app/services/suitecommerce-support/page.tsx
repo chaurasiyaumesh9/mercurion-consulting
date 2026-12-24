@@ -113,6 +113,10 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "Why Is My SuiteCommerce Site Slow? 9 Checks to Run",
+    href: "/blogs/suitecommerce-site-slow",
+  },
+  {
     title: "How to Let Customers Cancel Orders in SuiteCommerce",
     href: "/blogs/suitecommerce-cancel-order",
   },

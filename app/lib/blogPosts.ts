@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-site-slow",
+    title: "Why Is My SuiteCommerce Site Slow? 9 Checks to Run",
+    metaTitle: "SuiteCommerce Site Slow? 9 Performance Checks | Mercurion",
+    description:
+      "Why is your SuiteCommerce site slow? Find the slow moment, then run 9 checks: CDN caching, images, tags, item search fields, categories and checkout scripts.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/suitecommerce-site-slow-share.webp",
+  },
+  {
     slug: "suitecommerce-advanced-to-suitecommerce",
     title: "SuiteCommerce Advanced to SuiteCommerce: Should You Migrate?",
     metaTitle: "SuiteCommerce Advanced to SuiteCommerce Migration Guide",
