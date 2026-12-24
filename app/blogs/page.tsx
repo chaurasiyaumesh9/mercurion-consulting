@@ -70,6 +70,7 @@ const topics = [
       "netsuite-sss-time-limit-exceeded",
       "netsuite-sss-invalid-srch-col",
       "netsuite-sss-search-timeout",
+      "netsuite-sss-instruction-count-exceeded",
       "netsuite-sss-usage-limit-exceeded",
       "netsuite-sss-request-limit-exceeded",
       "netsuite-sss-missing-reqd-argument",

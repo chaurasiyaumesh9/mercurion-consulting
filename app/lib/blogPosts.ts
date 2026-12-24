@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-instruction-count-exceeded",
+    title: "SSS_INSTRUCTION_COUNT_EXCEEDED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INSTRUCTION_COUNT_EXCEEDED: NetSuite Fix | Mercurion",
+    description:
+      "SSS_INSTRUCTION_COUNT_EXCEEDED means a NetSuite script did too much work. See the 2.1 version of the error, common causes in loops, and how to fix them.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-instruction-count-exceeded-share.webp",
+  },
+  {
     slug: "netsuite-sss-search-timeout",
     title: "SSS_SEARCH_TIMEOUT in NetSuite: Causes and Fixes",
     metaTitle: "SSS_SEARCH_TIMEOUT in NetSuite: Fixes | Mercurion",

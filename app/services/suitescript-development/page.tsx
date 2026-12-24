@@ -296,6 +296,10 @@ export default function SuiteScriptDevelopmentPage() {
               ,{" "}
               <Link href="/blogs/netsuite-sss-search-timeout" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_SEARCH_TIMEOUT
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-instruction-count-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INSTRUCTION_COUNT_EXCEEDED
               </Link>{" "}
               and{" "}
               <Link href="/blogs/netsuite-sss-missing-reqd-argument" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
