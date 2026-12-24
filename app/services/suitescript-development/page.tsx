@@ -288,6 +288,10 @@ export default function SuiteScriptDevelopmentPage() {
               ,{" "}
               <Link href="/blogs/netsuite-sss-request-limit-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_REQUEST_LIMIT_EXCEEDED
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-invalid-srch-col" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_SRCH_COL
               </Link>{" "}
               and{" "}
               <Link href="/blogs/netsuite-sss-missing-reqd-argument" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">

@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-invalid-srch-col",
+    title: "SSS_INVALID_SRCH_COL in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SRCH_COL in NetSuite: Fixes | Mercurion",
+    description:
+      "SSS_INVALID_SRCH_COL means a NetSuite search column is not valid. See the five common causes, how to find the right column ID, and how to fix it.",
+    publishedAt: "2026-12-24",
+    shareImage: "/blog/netsuite-sss-invalid-srch-col-share.webp",
+  },
+  {
     slug: "netsuite-sss-time-limit-exceeded",
     title: "SSS_TIME_LIMIT_EXCEEDED in NetSuite: Causes and Fixes",
     metaTitle: "SSS_TIME_LIMIT_EXCEEDED in NetSuite: Fixes | Mercurion",

@@ -68,6 +68,7 @@ const topics = [
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-sss-time-limit-exceeded",
+      "netsuite-sss-invalid-srch-col",
       "netsuite-sss-usage-limit-exceeded",
       "netsuite-sss-request-limit-exceeded",
       "netsuite-sss-missing-reqd-argument",
