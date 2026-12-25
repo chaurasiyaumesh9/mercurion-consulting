@@ -43,6 +43,8 @@ const topics = [
     intro: "Store setup, customization, upgrades, checkout and performance.",
     service: { href: "/services/suitecommerce-development", label: "SuiteCommerce development services" },
     slugs: [
+      "suitecommerce-checkout-errors",
+      "suitecommerce-guest-checkout-not-allowed",
       "suitecommerce-structured-data",
       "suitecommerce-item-urls",
       "suitecommerce-sitemap-generator",

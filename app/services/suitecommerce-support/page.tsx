@@ -113,6 +113,14 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce Checkout Errors: Known Issues and Fixes",
+    href: "/blogs/suitecommerce-checkout-errors",
+  },
+  {
+    title: "SuiteCommerce Guest Checkout and the NOT ALLOWED Error",
+    href: "/blogs/suitecommerce-guest-checkout-not-allowed",
+  },
+  {
     title: "SuiteCommerce Item URLs: URL Components and Aliases",
     href: "/blogs/suitecommerce-item-urls",
   },

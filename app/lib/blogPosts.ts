@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-guest-checkout-not-allowed",
+    title: "SuiteCommerce Guest Checkout and the NOT ALLOWED Error",
+    metaTitle: "SuiteCommerce Guest Checkout: NOT ALLOWED Error | Mercurion",
+    description:
+      "Why guests see NOT ALLOWED at SuiteCommerce checkout: the Customer Registration setting, password-protected sites, and the bug fixed in 2021.1.4.1.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-guest-checkout-not-allowed-share.webp",
+  },
+  {
+    slug: "suitecommerce-checkout-errors",
+    title: "SuiteCommerce Checkout Errors: Known Issues and Fixes",
+    metaTitle: "SuiteCommerce Checkout Errors and Fixes | Mercurion",
+    description:
+      "Known SuiteCommerce Advanced checkout errors by release: PayPal and external payment issues, missing delivery methods, wrong totals, and Oracle's patches.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-checkout-errors-share.webp",
+  },
+  {
     slug: "suitecommerce-structured-data",
     title: "SuiteCommerce Structured Data: JSON-LD for Products",
     metaTitle: "SuiteCommerce Structured Data (JSON-LD) | Mercurion",
