@@ -172,7 +172,7 @@ export default function SeoPageGeneratorPost() {
 
       <H2>Other SEO tools in SuiteCommerce</H2>
       <p>
-        The page generator is one of several <a href={SEO_TOOLS} className={linkClass}>SEO tools</a> Oracle lists for Commerce sites: image alt text, page titles and meta descriptions through Content Delivery, descriptive item URLs, a sitemap generator, JSON-LD structured data (2020.1 and later), robots.txt and Google Analytics 4. If the store is also slow for shoppers, see <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>why a SuiteCommerce site is slow</Link>.
+        The page generator is one of several <a href={SEO_TOOLS} className={linkClass}>SEO tools</a> Oracle lists for Commerce sites: image alt text, page titles and meta descriptions through Content Delivery, descriptive item URLs, a <Link href="/blogs/suitecommerce-sitemap-generator" className={linkClass}>sitemap generator</Link>, JSON-LD structured data (2020.1 and later), <Link href="/blogs/suitecommerce-robots-txt" className={linkClass}>robots.txt</Link> and Google Analytics 4. If the store is also slow for shoppers, see <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>why a SuiteCommerce site is slow</Link>.
       </p>
     </ArticleLayout>
   );

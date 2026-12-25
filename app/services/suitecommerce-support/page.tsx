@@ -113,6 +113,14 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce Sitemap Generator: Fix Missing Pages",
+    href: "/blogs/suitecommerce-sitemap-generator",
+  },
+  {
+    title: "SuiteCommerce robots.txt, Facets and Redirects",
+    href: "/blogs/suitecommerce-robots-txt",
+  },
+  {
     title: "SuiteCommerce SEO Page Generator: Fix What Google Sees",
     href: "/blogs/suitecommerce-seo-page-generator",
   },

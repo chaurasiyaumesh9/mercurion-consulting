@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-robots-txt",
+    title: "SuiteCommerce robots.txt, Facets and Redirects",
+    metaTitle: "SuiteCommerce robots.txt, Facets and Redirects | Mercurion",
+    description:
+      "Where robots.txt lives in SuiteCommerce, how to stop facet pages creating duplicate URLs, Oracle's examples, and how to set up 301 redirects in NetSuite.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-robots-txt-share.webp",
+  },
+  {
+    slug: "suitecommerce-sitemap-generator",
+    title: "SuiteCommerce Sitemap Generator: Fix Missing Pages",
+    metaTitle: "SuiteCommerce Sitemap Generator: Missing Pages | Mercurion",
+    description:
+      "How the SuiteCommerce Sitemap Generator works, why items, categories or blog posts are missing from it, and how to schedule it and add it to robots.txt.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-sitemap-generator-share.webp",
+  },
+  {
     slug: "suitecommerce-seo-page-generator",
     title: "SuiteCommerce SEO Page Generator: Fix What Google Sees",
     metaTitle: "SuiteCommerce SEO Page Generator: Fixes | Mercurion",
