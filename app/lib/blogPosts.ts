@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-invalid-fld-value",
+    title: "INVALID_FLD_VALUE in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_FLD_VALUE in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix INVALID_FLD_VALUE (You have entered an Invalid Field Value) in SuiteScript and CSV imports: date objects, number formats, setText and date preferences.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-invalid-fld-value-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-rcrd-type",
+    title: "INVALID_RCRD_TYPE in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_RCRD_TYPE in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix INVALID_RCRD_TYPE in SuiteScript: wrong type strings, custom records missing from production, disabled features and records that are not scriptable.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-invalid-rcrd-type-share.webp",
+  },
+  {
     slug: "netsuite-invalid-key-or-ref",
     title: "INVALID_KEY_OR_REF in NetSuite: Causes and Fixes",
     metaTitle: "INVALID_KEY_OR_REF in NetSuite: Fixes | Mercurion",

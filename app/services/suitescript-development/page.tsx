@@ -278,6 +278,14 @@ export default function SuiteScriptDevelopmentPage() {
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
               Errors we explain in detail:{" "}
+              <Link href="/blogs/netsuite-invalid-fld-value" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                INVALID_FLD_VALUE
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-invalid-rcrd-type" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                INVALID_RCRD_TYPE
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-invalid-key-or-ref" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 INVALID_KEY_OR_REF
               </Link>

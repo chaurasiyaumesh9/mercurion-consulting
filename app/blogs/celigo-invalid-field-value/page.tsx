@@ -83,6 +83,7 @@ field: trandate`}</code>
         label="Common causes of the Invalid Field Value error in Celigo"
         headers={["Cause", "Example", "Fix"]}
         rows={causeTable}
+        cardsOnPhone
       />
 
       <H2>Text sent to an internal ID field</H2>
@@ -118,7 +119,7 @@ field: trandate`}</code>
 
       <H2>A related error: Invalid reference key</H2>
       <p>
-        NetSuite has a close cousin, <code>INVALID_KEY_OR_REF</code>, with messages like &quot;Invalid {"{1}"} reference key {"{2}"}&quot;. It usually means the ID you sent does not exist, or the connection&apos;s role cannot see it. Check that the record exists in the account the flow points to. Sandbox and production IDs are often different, so mappings copied from one to the other are a common cause.
+        NetSuite has a close cousin, <code>INVALID_KEY_OR_REF</code>, with messages like &quot;Invalid {"{1}"} reference key {"{2}"}&quot;. It usually means the ID you sent does not exist, or the connection&apos;s role cannot see it. Check that the record exists in the account the flow points to. Sandbox and production IDs are often different, so mappings copied from one to the other are a common cause. We explain it in detail in <Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF in NetSuite</Link>.
       </p>
 
       <H2>How to stop it coming back</H2>
@@ -139,7 +140,7 @@ field: trandate`}</code>
 
       <H2>Related reading</H2>
       <p>
-        For other errors, see <Link href="/blogs/celigo-netsuite-errors" className={linkClass}>Common Celigo NetSuite Errors and How to Fix Them</Link>. If the connection itself fails, see <Link href="/blogs/celigo-invalid-login-attempt" className={linkClass}>how to fix Celigo Invalid login attempt</Link>.
+        For other errors, see <Link href="/blogs/celigo-netsuite-errors" className={linkClass}>Common Celigo NetSuite Errors and How to Fix Them</Link>. If the connection itself fails, see <Link href="/blogs/celigo-invalid-login-attempt" className={linkClass}>how to fix Celigo Invalid login attempt</Link>. For the same error in SuiteScript and CSV imports, see <Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE in NetSuite</Link>.
       </p>
     </ArticleLayout>
   );

@@ -162,6 +162,7 @@ export default function RecordTypeMismatchPost() {
       <ul className="list-disc pl-6 space-y-2">
         <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: no record was found for that ID and type.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field got a value NetSuite will not accept.</li>
+        <li><Link href="/blogs/netsuite-invalid-rcrd-type" className={linkClass}>INVALID_RCRD_TYPE</Link>: the type name itself is not valid in this account.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: the type or ID was empty.</li>
       </ul>
     </ArticleLayout>

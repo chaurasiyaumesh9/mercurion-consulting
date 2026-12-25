@@ -189,6 +189,7 @@ export default function InvalidKeyOrRefPost() {
       <ul className="list-disc pl-6 space-y-2">
         <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: the record you load is not found for that type.</li>
         <li><Link href="/blogs/netsuite-sss-record-type-mismatch" className={linkClass}>SSS_RECORD_TYPE_MISMATCH</Link>: the record exists, but it is a different type.</li>
+        <li><Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE</Link>: a value has the wrong type or format for its field.</li>
         <li><Link href="/blogs/netsuite-insufficient-permission" className={linkClass}>INSUFFICIENT_PERMISSION</Link>: the role cannot use that record.</li>
       </ul>
     </ArticleLayout>
