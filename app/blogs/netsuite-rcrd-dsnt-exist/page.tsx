@@ -133,7 +133,7 @@ export default function RcrdDsntExistPost() {
 
       <H2>Cause 1: the type does not match the ID</H2>
       <p>
-        An internal ID only makes sense together with its record type. Open the record in the browser: the URL and the page title tell you the type and ID. Compare them with the <code>type</code> and <code>id</code> in the script. Transactions trip people up most, because a sales order, an invoice and a cash sale all look like &quot;orders&quot; to the business.
+        An internal ID only makes sense together with its record type. Open the record in the browser: the URL and the page title tell you the type and ID. Compare them with the <code>type</code> and <code>id</code> in the script. Transactions trip people up most, because a sales order, an invoice and a cash sale all look like &quot;orders&quot; to the business. If the record exists as another type, you may see <Link href="/blogs/netsuite-sss-record-type-mismatch" className={linkClass}>SSS_RECORD_TYPE_MISMATCH</Link> instead, which names both types.
       </p>
       <p>
         If the script gets the ID from a search result, use the type from the result too, rather than assuming one.
@@ -173,6 +173,8 @@ export default function RcrdDsntExistPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-sss-record-type-mismatch" className={linkClass}>SSS_RECORD_TYPE_MISMATCH</Link>: the record exists, but it is a different type.</li>
+        <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field got a value NetSuite will not accept.</li>
         <li><Link href="/blogs/netsuite-insufficient-permission" className={linkClass}>INSUFFICIENT_PERMISSION</Link>: the record exists, but the role cannot use it.</li>
         <li><Link href="/blogs/netsuite-rcrd-locked-by-wf" className={linkClass}>RCRD_LOCKED_BY_WF</Link>: the record exists, but a workflow has locked it.</li>
         <li><Link href="/blogs/celigo-invalid-field-value" className={linkClass}>Invalid Field Value</Link>: a reference field points to a value NetSuite will not accept.</li>

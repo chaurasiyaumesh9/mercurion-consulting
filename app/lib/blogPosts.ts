@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-invalid-key-or-ref",
+    title: "INVALID_KEY_OR_REF in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_KEY_OR_REF in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix INVALID_KEY_OR_REF (Invalid reference key) in SuiteScript, CSV imports and integrations: wrong IDs, names sent as IDs, and values a field will not accept.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-invalid-key-or-ref-share.webp",
+  },
+  {
+    slug: "netsuite-sss-record-type-mismatch",
+    title: "SSS_RECORD_TYPE_MISMATCH in NetSuite: Fixes",
+    metaTitle: "SSS_RECORD_TYPE_MISMATCH in NetSuite | Mercurion",
+    description:
+      "Fix SSS_RECORD_TYPE_MISMATCH in SuiteScript: read the two types in the message, load with the search result's recordType, or skip types you do not handle.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-sss-record-type-mismatch-share.webp",
+  },
+  {
     slug: "netsuite-rcrd-dsnt-exist",
     title: "RCRD_DSNT_EXIST in NetSuite: Causes and Fixes",
     metaTitle: "RCRD_DSNT_EXIST in NetSuite: Fixes | Mercurion",
