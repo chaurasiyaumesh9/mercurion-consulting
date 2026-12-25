@@ -278,6 +278,14 @@ export default function SuiteScriptDevelopmentPage() {
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
               Errors we explain in detail:{" "}
+              <Link href="/blogs/netsuite-rcrd-dsnt-exist" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                RCRD_DSNT_EXIST
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-rcrd-locked-by-wf" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                RCRD_LOCKED_BY_WF
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-sss-usage-limit-exceeded" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_USAGE_LIMIT_EXCEEDED
               </Link>

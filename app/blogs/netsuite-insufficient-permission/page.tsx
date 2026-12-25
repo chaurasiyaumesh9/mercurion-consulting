@@ -159,6 +159,8 @@ export default function InsufficientPermissionPost() {
       <H2>Related SuiteScript errors</H2>
       <ul>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: a required value is missing.</li>
+        <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: no record with that ID for that type.</li>
+        <li><Link href="/blogs/netsuite-rcrd-locked-by-wf" className={linkClass}>RCRD_LOCKED_BY_WF</Link>: a workflow has locked the record.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-srch-col" className={linkClass}>SSS_INVALID_SRCH_COL</Link>: a search column is not valid.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-sublist-operation" className={linkClass}>SSS_INVALID_SUBLIST_OPERATION</Link>: a sublist line operation is not allowed.</li>
       </ul>

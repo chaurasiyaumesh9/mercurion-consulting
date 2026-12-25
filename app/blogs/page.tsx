@@ -79,6 +79,8 @@ const topics = [
     slugs: [
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
+      "netsuite-rcrd-dsnt-exist",
+      "netsuite-rcrd-locked-by-wf",
       "netsuite-sss-time-limit-exceeded",
       "netsuite-sss-invalid-srch-col",
       "netsuite-sss-invalid-srch-filter",

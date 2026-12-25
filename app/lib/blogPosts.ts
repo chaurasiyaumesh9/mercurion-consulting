@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-rcrd-dsnt-exist",
+    title: "RCRD_DSNT_EXIST in NetSuite: Causes and Fixes",
+    metaTitle: "RCRD_DSNT_EXIST in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix RCRD_DSNT_EXIST (That record does not exist) in SuiteScript and integrations: wrong record type, IDs from another account, deleted records and file paths.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-rcrd-dsnt-exist-share.webp",
+  },
+  {
+    slug: "netsuite-rcrd-locked-by-wf",
+    title: "RCRD_LOCKED_BY_WF in NetSuite: Causes and Fixes",
+    metaTitle: "RCRD_LOCKED_BY_WF in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix RCRD_LOCKED_BY_WF when a workflow Lock Record action blocks SuiteScript or SOAP: find the workflow, limit the lock by context, or skip locked records.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-rcrd-locked-by-wf-share.webp",
+  },
+  {
     slug: "suitecommerce-secure-domain-https",
     title: "SuiteCommerce Secure Domain (HTTPS): Setup and Known Issues",
     metaTitle: "SuiteCommerce HTTPS and Secure Domains | Mercurion",
