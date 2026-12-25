@@ -113,6 +113,10 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce Require Login for Pricing: Setup and Fixes",
+    href: "/blogs/suitecommerce-login-to-see-prices",
+  },
+  {
     title: "SuiteCommerce Checkout Errors: Known Issues and Fixes",
     href: "/blogs/suitecommerce-checkout-errors",
   },

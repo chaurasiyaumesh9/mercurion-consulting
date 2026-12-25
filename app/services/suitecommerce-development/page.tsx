@@ -199,6 +199,7 @@ const guides = [
   { href: "/blogs/suitecommerce-seo-page-generator", label: "SEO page generator", text: "How Google sees your store, and how to fix partial pages." },
   { href: "/blogs/suitecommerce-checkout-errors", label: "Checkout errors", text: "Known checkout bugs by release and Oracle's patches." },
   { href: "/blogs/suitecommerce-structured-data", label: "Structured data (JSON-LD)", text: "Turn on product schema and check what Google reads." },
+  { href: "/blogs/suitecommerce-google-analytics-4", label: "GA4 and Google Tag Manager", text: "Set up GA4 by release and fix wrong ecommerce events." },
   { href: "/blogs/suitecommerce-site-slow", label: "SuiteCommerce site slow", text: "Nine checks to find where a slow store loses time." },
   { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade", text: "What breaks in an upgrade and how to test it." },
   { href: "/blogs/suitecommerce-extension-not-showing", label: "Extension not showing on the site", text: "Five checks, in order, when an activated extension does not appear." },

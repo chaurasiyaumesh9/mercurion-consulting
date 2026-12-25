@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-google-analytics-4",
+    title: "SuiteCommerce Google Analytics 4 and GTM: Tracking Fixes",
+    metaTitle: "SuiteCommerce GA4 and Google Tag Manager Fixes | Mercurion",
+    description:
+      "Set up Google Analytics 4 on SuiteCommerce by release, avoid double counting with GTM, and fix wrong ecommerce events on SCA 2018.2 to 2022.2.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-google-analytics-4-share.webp",
+  },
+  {
+    slug: "suitecommerce-login-to-see-prices",
+    title: "SuiteCommerce Require Login for Pricing: Setup and Fixes",
+    metaTitle: "SuiteCommerce Login to See Prices: Fixes | Mercurion",
+    description:
+      "Hide prices until customers log in on SuiteCommerce, compare it with Personalized Catalog Views, and fix three known login-to-see-prices bugs.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-login-to-see-prices-share.webp",
+  },
+  {
     slug: "suitecommerce-guest-checkout-not-allowed",
     title: "SuiteCommerce Guest Checkout and the NOT ALLOWED Error",
     metaTitle: "SuiteCommerce Guest Checkout: NOT ALLOWED Error | Mercurion",
