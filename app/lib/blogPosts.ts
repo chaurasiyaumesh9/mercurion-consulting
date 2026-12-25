@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-secure-domain-https",
+    title: "SuiteCommerce Secure Domain (HTTPS): Setup and Known Issues",
+    metaTitle: "SuiteCommerce HTTPS and Secure Domains | Mercurion",
+    description:
+      "Secure a NetSuite web store domain with a free automatic certificate, choose a single or separate checkout domain, and fix known issues after the switch.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-secure-domain-https-share.webp",
+  },
+  {
+    slug: "suitecommerce-pages-not-indexed",
+    title: "SuiteCommerce Pages Not Indexed by Google: Causes and Fixes",
+    metaTitle: "SuiteCommerce Pages Not Indexed by Google | Mercurion",
+    description:
+      "Why SuiteCommerce pages are missing from Google: read Search Console's reason, check what Google renders, and fix seven known SCA indexing bugs.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-pages-not-indexed-share.webp",
+  },
+  {
     slug: "suitecommerce-google-analytics-4",
     title: "SuiteCommerce Google Analytics 4 and GTM: Tracking Fixes",
     metaTitle: "SuiteCommerce GA4 and Google Tag Manager Fixes | Mercurion",

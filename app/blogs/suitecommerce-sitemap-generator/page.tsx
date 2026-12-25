@@ -167,7 +167,7 @@ export default function SitemapGeneratorPost() {
 
       <H2>A sitemap does not make Google index a page</H2>
       <p>
-        A sitemap only tells search engines that a URL exists. If a page is in the sitemap but still not indexed, check what Google sees when it renders it. On SuiteCommerce that is the job of the <Link href="/blogs/suitecommerce-seo-page-generator" className={linkClass}>SEO page generator</Link>. Slow pages can also cut rendering short; see <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>why a SuiteCommerce site is slow</Link>.
+        A sitemap only tells search engines that a URL exists. If a page is in the sitemap but still not indexed, check what Google sees when it renders it. On SuiteCommerce that is the job of the <Link href="/blogs/suitecommerce-seo-page-generator" className={linkClass}>SEO page generator</Link>. For the full checklist, see <Link href="/blogs/suitecommerce-pages-not-indexed" className={linkClass}>why SuiteCommerce pages are not indexed</Link>. Slow pages can also cut rendering short; see <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>why a SuiteCommerce site is slow</Link>.
       </p>
     </ArticleLayout>
   );

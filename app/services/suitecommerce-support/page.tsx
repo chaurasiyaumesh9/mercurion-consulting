@@ -113,6 +113,14 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce Pages Not Indexed by Google: Causes and Fixes",
+    href: "/blogs/suitecommerce-pages-not-indexed",
+  },
+  {
+    title: "SuiteCommerce Secure Domain (HTTPS): Setup and Known Issues",
+    href: "/blogs/suitecommerce-secure-domain-https",
+  },
+  {
     title: "SuiteCommerce Require Login for Pricing: Setup and Fixes",
     href: "/blogs/suitecommerce-login-to-see-prices",
   },
