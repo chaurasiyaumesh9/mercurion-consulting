@@ -250,8 +250,10 @@ export const blogPosts: BlogPost[] = [
     title: "SSS_MISSING_REQD_ARGUMENT in SuiteScript: Causes and Fixes",
     metaTitle: "SSS_MISSING_REQD_ARGUMENT in SuiteScript | Mercurion",
     description:
-      "How to read the SSS_MISSING_REQD_ARGUMENT error in SuiteScript, five common causes such as empty fields and blank script parameters, and how to fix each.",
+      "Fix SSS_MISSING_REQD_ARGUMENT in SuiteScript: required options for common calls, how to find the empty value in one run, and five causes with fixes.",
     publishedAt: "2026-12-20",
+    updatedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-sss-missing-reqd-argument-share.webp",
   },
   {
     slug: "stripe-netsuite-integration",
@@ -352,6 +354,8 @@ export const blogPosts: BlogPost[] = [
     description:
       "When to split a NetSuite sales order and when to split only the fulfillment, how a map/reduce script does it, and how to avoid duplicate orders.",
     publishedAt: "2026-12-14",
+    updatedAt: "2026-12-25",
+    shareImage: "/blog/netsuite-split-sales-order-share.webp",
   },
   {
     slug: "suitecommerce-free-shipping-rules",

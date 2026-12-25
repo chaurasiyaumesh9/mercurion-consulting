@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -21,6 +22,38 @@ const readTable = [
   ["search.lookupFields: Missing a required argument: id", "The lookup got no record ID, often from a blank field"],
   ["email.send: Missing a required argument: recipients", "The script found nobody to send the email to"],
 ];
+
+const requiredTable = [
+  ["record.load", "type, id", "section_4267258486"],
+  ["record.submitFields", "type, id, values", "section_4267283788"],
+  ["record.transform", "fromType, fromId, toType", "section_4267258715"],
+  ["search.lookupFields", "type, id, columns", "section_4345776651"],
+  ["search.load", "id (type only for standalone search types)", "section_4345775360"],
+  ["file.load", "id", "section_4226574300"],
+  ["email.send", "author, recipients, subject, body", "section_4358681681"],
+  ["https.get", "url", "section_4567631366"],
+];
+
+const logCode = `const options = {
+  type: record.Type.SALES_ORDER,
+  id: orderId,
+};
+
+// Shows exactly what the call receives
+log.debug('record.load options', JSON.stringify(options));
+
+const order = record.load(options);`;
+
+const paramCode = `const searchId = runtime.getCurrentScript().getParameter({
+  name: 'custscript_order_search',
+});
+
+if (!searchId) {
+  throw error.create({
+    name: 'MISSING_SETUP',
+    message: 'Set the Order Search parameter on the deployment.',
+  });
+}`;
 
 const guardCode = `const customerId = order.getValue({ fieldId: 'entity' });
 
@@ -61,6 +94,16 @@ const faqs = [
     answer:
       "Sometimes. If a script parameter on the deployment is empty, or one record has a blank field, filling it in can clear the error. If the code does not handle blank values, it needs a small code change.",
   },
+  {
+    question: "Which options does email.send need?",
+    answer:
+      "Oracle lists four required options: author, recipients, subject and body. A blank recipient list, for example a customer with no email address, is a common cause of this error.",
+  },
+  {
+    question: "Does search.load need a type?",
+    answer:
+      "Only for saved searches that use a standalone search type, which has no matching record type. For most saved searches the id is the only required option.",
+  },
 ];
 
 export default function MissingArgumentPost() {
@@ -80,6 +123,14 @@ export default function MissingArgumentPost() {
         <strong>Short answer:</strong> <code className="[overflow-wrap:anywhere]">SSS_MISSING_REQD_ARGUMENT</code> means a SuiteScript call was made without a value it needs. The end of the message tells you which one. Often the code does pass it, but the variable is empty for that record.
       </p>
 
+      <Diagram
+        name="sss-missing-reqd-argument-causes"
+        alt="SSS_MISSING_REQD_ARGUMENT: where to look. Works for most records, fails for a few: a field is blank on those records; check the value before the call. Fails on create, works on edit: beforeSubmit has no record ID yet; move the load to afterSubmit. The value is in your code: the option name is wrong, such as recordId instead of id. Works in sandbox, fails in production: a script parameter on the deployment is blank. You fixed it and nothing changed: an old file is still running; add a new log line to prove it."
+        caption="Match what you see to the likely cause. Based on Oracle's SuiteScript error list and module reference pages."
+        desktop={{ width: 800, height: 667 }}
+        mobile={{ width: 360, height: 1143 }}
+      />
+
       <H2>How to read the message</H2>
       <p>
         Oracle&apos;s <a href={`${ORACLE}/section_N3539978.html`} className={linkClass}>error list</a> shows the pattern: the name of the call, then &quot;Missing a required argument&quot;, then the argument. Both names matter.
@@ -91,6 +142,39 @@ export default function MissingArgumentPost() {
       />
       <p>
         Open the script record and check the <strong>Execution Log</strong> tab for the full error. The stack trace often gives you the file and line number.
+      </p>
+
+      <H2>Which arguments are required?</H2>
+      <p>
+        Oracle&apos;s reference page for each SuiteScript call marks every option as required or optional, and the pages below list SSS_MISSING_REQD_ARGUMENT as the error when a required one is missing or undefined. These are the calls where we see it most:
+      </p>
+      <DataTable
+        label="Required options for common SuiteScript 2.x calls, from Oracle's module reference"
+        headers={["Call", "Required options"]}
+        rows={requiredTable.map(([call, req]) => [call, req])}
+      />
+      <p>
+        Sources: Oracle&apos;s reference pages for{" "}
+        {requiredTable.map(([call, , id], i) => (
+          <span key={call}>
+            <a href={`${ORACLE}/${id}.html`} className={linkClass}>{call}</a>
+            {i < requiredTable.length - 1 ? ", " : "."}
+          </span>
+        ))}
+      </p>
+      <p>
+        Note <code>search.load</code>: the <code>type</code> option is required only when the saved search uses a standalone search type, one that has no matching record type. For most saved searches, the ID alone is enough.
+      </p>
+
+      <H2>Find the empty value in one run</H2>
+      <p>
+        Do not guess. Build the options object first, log it, and then make the call. The log shows which value arrived empty:
+      </p>
+      <pre className={codeClass} tabIndex={0} aria-label="Code that logs the options before calling record.load">
+        <code>{logCode}</code>
+      </pre>
+      <p>
+        In the log, a missing value is easy to spot: <code>JSON.stringify</code> leaves out options that are <code>undefined</code>, so the key will not be there at all. Remove the log line once the fix is in.
       </p>
 
       <H2>Cause 1: the value is empty for this record</H2>
@@ -124,6 +208,15 @@ export default function MissingArgumentPost() {
       <p>
         Many scripts read a saved search, a folder or an email address from a parameter on the script deployment. Parameters are easy to miss when a script is copied from sandbox to production, or when a second deployment is added. Open the deployment, look at the <strong>Parameters</strong> tab, and compare it with the account where the script works.
       </p>
+      <p>
+        You can also make the script say so clearly, instead of failing later with a generic error:
+      </p>
+      <pre className={codeClass} tabIndex={0} aria-label="Code that stops with a clear message when a script parameter is blank">
+        <code>{paramCode}</code>
+      </pre>
+      <p>
+        The next person who sees the error then knows to fix the deployment, not the code.
+      </p>
 
       <H2>Cause 5: the old file is still running</H2>
       <p>
@@ -134,6 +227,14 @@ export default function MissingArgumentPost() {
       <p>
         Connectors often send data through a RESTlet. If a required field is not mapped, the RESTlet receives nothing for it and can fail with this error. Compare the request with a record that worked, and look for the field that is not there. If NetSuite rejects a value that <em>is</em> there, you have a different problem, which we cover in <Link href="/blogs/celigo-invalid-field-value" className={linkClass}>Invalid Field Value</Link>.
       </p>
+
+      <H2>Similar SuiteScript errors</H2>
+      <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-insufficient-permission" className={linkClass}>INSUFFICIENT_PERMISSION</Link>: the value is there, but the script&apos;s role cannot use it.</li>
+        <li><Link href="/blogs/netsuite-sss-invalid-srch-col" className={linkClass}>SSS_INVALID_SRCH_COL</Link>: a search column name is wrong.</li>
+        <li><Link href="/blogs/netsuite-sss-invalid-sublist-operation" className={linkClass}>SSS_INVALID_SUBLIST_OPERATION</Link>: a sublist line or field does not exist.</li>
+        <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: the script ran out of governance units.</li>
+      </ul>
     </ArticleLayout>
   );
 }

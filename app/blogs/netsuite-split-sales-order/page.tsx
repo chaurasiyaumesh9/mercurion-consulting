@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -104,6 +105,14 @@ export default function SplitSalesOrderPost() {
       <p className="bg-[#EEF7F6] rounded-xl p-6">
         <strong>Short answer:</strong> If you only need to ship items at different times, do not split the sales order. Create several fulfillments from it. If you need separate orders, use a SuiteScript map/reduce script that groups the lines, creates one child order per group, checks the totals, and only then closes the original.
       </p>
+
+      <Diagram
+        name="netsuite-split-order-or-fulfillment"
+        alt="Split the order or the fulfillment? Some items ship now and others later: keep one order and create several fulfillments. The order syncs through NetSuite Connector: split the fulfillments with Pick, Pack, and Ship, not the order. Each part needs its own approval, terms or billing: split it into child orders. The order is too large to save reliably: split it with a map/reduce script, in groups your forms can save. Children are ready and totals match: only then close the original order."
+        caption="Start with the simplest option that works. Based on Oracle's sales order and NetSuite Connector pages."
+        desktop={{ width: 800, height: 644 }}
+        mobile={{ width: 360, height: 1165 }}
+      />
 
       <H2>First, do you really need to split the order?</H2>
       <p>
