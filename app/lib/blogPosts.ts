@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-structured-data",
+    title: "SuiteCommerce Structured Data: JSON-LD for Products",
+    metaTitle: "SuiteCommerce Structured Data (JSON-LD) | Mercurion",
+    description:
+      "How to turn on JSON-LD product structured data in SuiteCommerce, what it includes, the Out of Stock Behavior setting, and how to test it in Google.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-structured-data-share.webp",
+  },
+  {
+    slug: "suitecommerce-item-urls",
+    title: "SuiteCommerce Item URLs: URL Components and Aliases",
+    metaTitle: "SuiteCommerce Item URLs and URL Aliases | Mercurion",
+    description:
+      "Set readable product URLs in SuiteCommerce with URL Components, change them safely with URL Component Aliases, and pick one canonical domain.",
+    publishedAt: "2026-12-25",
+    shareImage: "/blog/suitecommerce-item-urls-share.webp",
+  },
+  {
     slug: "suitecommerce-robots-txt",
     title: "SuiteCommerce robots.txt, Facets and Redirects",
     metaTitle: "SuiteCommerce robots.txt, Facets and Redirects | Mercurion",

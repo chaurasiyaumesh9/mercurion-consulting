@@ -113,6 +113,10 @@ const startItems = [
 
 const relatedPosts = [
   {
+    title: "SuiteCommerce Item URLs: URL Components and Aliases",
+    href: "/blogs/suitecommerce-item-urls",
+  },
+  {
     title: "SuiteCommerce Sitemap Generator: Fix Missing Pages",
     href: "/blogs/suitecommerce-sitemap-generator",
   },
