@@ -158,7 +158,7 @@ export default function RcrdLockedByWfPost() {
       <ul className="list-disc pl-6 space-y-2">
         <li><Link href="/blogs/netsuite-insufficient-permission" className={linkClass}>INSUFFICIENT_PERMISSION</Link>: the role cannot see or edit the record.</li>
         <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: the record ID does not exist for that type.</li>
-        <li><Link href="/blogs/celigo-record-has-been-changed" className={linkClass}>Record has been changed</Link>: someone else saved the record first.</li>
+        <li><Link href="/blogs/netsuite-rcrd-has-been-changed" className={linkClass}>RCRD_HAS_BEEN_CHANGED</Link>: someone else saved the record first.</li>
       </ul>
     </ArticleLayout>
   );

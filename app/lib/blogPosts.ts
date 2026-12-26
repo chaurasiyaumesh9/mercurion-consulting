@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-rcrd-has-been-changed",
+    title: "RCRD_HAS_BEEN_CHANGED in SuiteScript: Causes and Fixes",
+    metaTitle: "RCRD_HAS_BEEN_CHANGED in SuiteScript: Fixes | Mercurion",
+    description:
+      "Fix RCRD_HAS_BEEN_CHANGED (Record has been changed) in SuiteScript: use submitFields, move afterSubmit saves to beforeSubmit, and reload and retry safely.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-rcrd-has-been-changed-share.webp",
+  },
+  {
+    slug: "netsuite-please-enter-values-for",
+    title: "“Please enter value(s) for” in NetSuite: Causes and Fixes",
+    metaTitle: "Please enter value(s) for: NetSuite Fix | Mercurion",
+    description:
+      "Fix “Please enter value(s) for” (USER_ERROR) in NetSuite scripts, CSV imports and integrations: required fields, sourcing, custom forms, ignoreMandatoryFields.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-please-enter-values-for-share.webp",
+  },
+  {
     slug: "netsuite-sss-connection-time-out",
     title: "SSS_CONNECTION_TIME_OUT in NetSuite: Causes and Fixes",
     metaTitle: "SSS_CONNECTION_TIME_OUT in NetSuite: Fixes | Mercurion",

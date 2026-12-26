@@ -75,7 +75,7 @@ export default function CeligoRecordChangedPost() {
         In NetSuite&apos;s list of <a href={`${ORACLE}/section_N3539978.html`} className={linkClass}>error status codes</a>, this is <code>RCRD_HAS_BEEN_CHANGED</code>, with the message &quot;Record has been changed&quot;. Celigo shows it as &quot;Failed to save record because Record has been changed&quot;.
       </p>
       <p>
-        A call reads the record, changes it and saves it. If something else saved the same record in between, NetSuite stops the second save so that it does not overwrite the first change. Nothing is broken in the record itself. The save simply lost the race.
+        A call reads the record, changes it and saves it. If something else saved the same record in between, NetSuite stops the second save so that it does not overwrite the first change. Nothing is broken in the record itself. The save simply lost the race. If the error comes from your own SuiteScript rather than Celigo, see <Link href="/blogs/netsuite-rcrd-has-been-changed" className={linkClass}>RCRD_HAS_BEEN_CHANGED in SuiteScript</Link>.
       </p>
 
       <H2>Why does Celigo get &quot;Record has been changed&quot;?</H2>
