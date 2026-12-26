@@ -29,6 +29,11 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   {
+    path: "/services/suitecommerce-consultant",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     path: "/services/suitecommerce-support",
     changeFrequency: "monthly",
     priority: 0.8,

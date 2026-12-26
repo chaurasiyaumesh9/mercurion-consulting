@@ -53,6 +53,13 @@ const services = [
     link: "Explore SuiteCommerce development",
   },
   {
+    title: "SuiteCommerce consulting",
+    description:
+      "Help deciding what to build: SuiteCommerce or SCA, when to upgrade, apps or custom work, and what to fix first.",
+    href: "/services/suitecommerce-consultant",
+    link: "Explore SuiteCommerce consulting",
+  },
+  {
     title: "SuiteCommerce support",
     description:
       "Fixes for stores that are live but not working right, including problems after a NetSuite update.",
@@ -354,8 +361,10 @@ export default function NetSuiteConsultantPage() {
                 <h3 className="font-heading text-[21px] font-bold text-[#12201F]">Your store runs on SuiteCommerce</h3>
                 <p className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">
                   The store and NetSuite are one system, so checkout, pricing and stock rules are built in NetSuite. See our{" "}
-                  <Link href="/services/suitecommerce-development" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce consultant and developer</Link>
-                  {" "}page, or{" "}
+                  <Link href="/services/suitecommerce-consultant" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce consultant</Link>
+                  {" "}and{" "}
+                  <Link href="/services/suitecommerce-development" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce development</Link>
+                  {" "}pages, or{" "}
                   <Link href="/services/suitecommerce-support" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">SuiteCommerce support</Link>
                   {" "}for a live store with problems.
                 </p>
