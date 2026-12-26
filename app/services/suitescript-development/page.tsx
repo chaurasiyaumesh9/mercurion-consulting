@@ -278,6 +278,14 @@ export default function SuiteScriptDevelopmentPage() {
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
               Errors we explain in detail:{" "}
+              <Link href="/blogs/netsuite-csv-import-errors" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                CSV import errors
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-unexpected-error" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                UNEXPECTED_ERROR
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-rcrd-has-been-changed" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 RCRD_HAS_BEEN_CHANGED
               </Link>

@@ -145,6 +145,7 @@ export default function PleaseEnterValuesForPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>: the common import messages and their fixes in one place.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: an argument to a SuiteScript method is missing, not a field on the record.</li>
         <li><Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE</Link>: the field has a value, but the wrong type or format.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field has an ID NetSuite will not accept.</li>

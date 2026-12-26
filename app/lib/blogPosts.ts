@@ -23,6 +23,24 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-rcrd-has-been-changed-share.webp",
   },
   {
+    slug: "netsuite-csv-import-errors",
+    title: "NetSuite CSV Import Errors: Common Messages and Fixes",
+    metaTitle: "NetSuite CSV Import Errors: Common Fixes | Mercurion",
+    description:
+      "Fix common NetSuite CSV import errors: file encoding, extra commas, reference keys, dates, amounts, duplicates and script errors, using Oracle's error pages.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-csv-import-errors-share.webp",
+  },
+  {
+    slug: "netsuite-unexpected-error",
+    title: "UNEXPECTED_ERROR in NetSuite: How to Find the Cause",
+    metaTitle: "UNEXPECTED_ERROR in NetSuite: What to Do | Mercurion",
+    description:
+      "Fix UNEXPECTED_ERROR in NetSuite: save the Error ID, check scripts on the record and the data, and know when to contact Customer Support. Based on Oracle.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-unexpected-error-share.webp",
+  },
+  {
     slug: "netsuite-invalid-login-attempt",
     title: "INVALID_LOGIN_ATTEMPT in NetSuite: Causes and Fixes",
     metaTitle: "INVALID_LOGIN_ATTEMPT in NetSuite: Fixes | Mercurion",

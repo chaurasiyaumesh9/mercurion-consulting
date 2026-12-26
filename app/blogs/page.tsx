@@ -79,6 +79,8 @@ const topics = [
     slugs: [
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
+      "netsuite-csv-import-errors",
+      "netsuite-unexpected-error",
       "netsuite-rcrd-has-been-changed",
       "netsuite-please-enter-values-for",
       "netsuite-dup-entity",

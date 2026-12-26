@@ -176,6 +176,7 @@ export default function InvalidFldValuePost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>: the common import messages and their fixes in one place.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: the value was empty or undefined.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field got an ID NetSuite will not accept.</li>
         <li><Link href="/blogs/netsuite-invalid-rcrd-type" className={linkClass}>INVALID_RCRD_TYPE</Link>: the record type itself is not valid.</li>

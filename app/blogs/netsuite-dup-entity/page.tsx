@@ -165,6 +165,7 @@ export default function DupEntityPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>: the common import messages and their fixes in one place.</li>
         <li><code>DUP_ENTITY_NAME</code>: another customer, vendor or employee with access to the account already uses that entity name.</li>
         <li><Link href="/blogs/netsuite-please-enter-values-for" className={linkClass}>Please enter value(s) for</Link>: required fields are empty on the record you are saving.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field has an ID NetSuite will not accept.</li>
