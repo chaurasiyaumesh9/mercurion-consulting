@@ -27,7 +27,23 @@ const testTable = [
   ["Tracking", "Analytics page views and purchase events"],
 ];
 
+const versionTable = [
+  ["Denali, Mont Blanc, Vinson, Elbrus or Kilimanjaro", "No themes or extensions. Customizations must be rebuilt as themes and extensions, so plan it as a project."],
+  ["Aconcagua (2018.1)", "First release with themes, extensions and the Extensibility API. Activate them again on the new version and test."],
+  ["2018.2 and later", "Releases use year-based numbers. The same steps apply: install the newer bundle, move custom code, test."],
+];
+
 const faqs = [
+  {
+    question: "Is a SuiteCommerce Advanced upgrade the same as a migration?",
+    answer:
+      "Yes, in Oracle's documentation. Oracle calls installing a newer SCA release and moving your customizations to it a migration. A move from SuiteCommerce Advanced to SuiteCommerce, or to another platform, is a different project.",
+  },
+  {
+    question: "How do I find my SuiteCommerce Advanced version?",
+    answer:
+      "Look at the SuiteCommerce Advanced bundle in Customization > SuiteBundler > Search & Install Bundles > List. The bundle name and version show which release your site uses.",
+  },
   {
     question: "Does SuiteCommerce Advanced update automatically?",
     answer:
@@ -90,18 +106,26 @@ export default function SuiteCommerceAdvancedUpgradePost() {
         The number of orange items tells you more about the cost of the upgrade than the version number does.
       </p>
 
-      <H2>How old is your version?</H2>
+      <H2>Which SuiteCommerce Advanced version are you on?</H2>
       <p>
-        There is one big dividing line: the 2018.1 release, called Aconcagua. It was the first to support themes and extensions.
+        Oracle calls moving to a newer SCA release a migration, so &quot;upgrade&quot; and &quot;migration&quot; mean the same job here. How big it is depends on your current version. There is one big dividing line: the 2018.1 release, called Aconcagua, the first to support themes and extensions.
       </p>
-      <ul>
-        <li>
-          <strong>Aconcagua or later:</strong> if everything was built as themes and extensions, Oracle&apos;s <a href={`${ORACLE}/section_1559153774.html`} className={linkClass}>migration steps</a> have you activate them again on the new version.
-        </li>
-        <li>
-          <strong>Kilimanjaro or earlier:</strong> your customizations have to be <a href={`${ORACLE}/section_1559153746.html`} className={linkClass}>turned into themes and extensions</a>. This is closer to a rebuild than an update, so plan it as a project.
-        </li>
-      </ul>
+      <DataTable
+        label="SuiteCommerce Advanced versions and what an upgrade means"
+        headers={["Your version", "What the upgrade means"]}
+        rows={versionTable}
+      />
+      <p>
+        To check your version, look at the SuiteCommerce Advanced bundle in <strong>Customization &gt; SuiteBundler &gt; Search &amp; Install Bundles &gt; List</strong>. Its name and version show the release.
+      </p>
+      <p>Oracle&apos;s migration steps are the same in outline for both paths:</p>
+      <ol className="list-decimal pl-6 space-y-2">
+        <li>Read the release notes for the version you are moving to, including its minor releases.</li>
+        <li>Install the new bundle using the bundle ID from those release notes.</li>
+        <li>Do not copy your old distro.json into the new one. Oracle says to compare the two, because the new file may reference new modules.</li>
+        <li>Compare module version numbers: a module that changed has a higher number, so those are the ones to check against your customizations.</li>
+        <li>Deploy and test on a development domain before the live site.</li>
+      </ol>
       <p>
         In December 2026, Oracle&apos;s release notes list <a href={`${ORACLE}/section_63163753220.html`} className={linkClass}>2026.1</a> as the current SuiteCommerce Advanced release. NetSuite&apos;s <a href={MATRIX} className={linkClass}>compatibility matrix</a> shows which features each version supports.
       </p>

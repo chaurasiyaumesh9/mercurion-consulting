@@ -402,11 +402,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "suitecommerce-advanced-upgrade",
-    title: "SuiteCommerce Advanced Upgrade: What Breaks and How to Check It",
-    metaTitle: "SuiteCommerce Advanced Upgrade: What Breaks, What to Test",
+    title: "SuiteCommerce Advanced Upgrade and Migration: What Breaks",
+    metaTitle: "SuiteCommerce Advanced Upgrade and Migration: What Breaks",
     description:
-      "Upgrading SuiteCommerce Advanced? See which customizations carry over, which must be rebuilt, what to check in extensions, and what to test before you go live.",
+      "Upgrading or migrating SuiteCommerce Advanced? See every SCA version, which customizations carry over, what to rebuild, and what to test before go-live.",
     publishedAt: "2026-12-21",
+    updatedAt: "2026-12-26",
     shareImage: "/blog/suitecommerce-advanced-upgrade-share.webp",
   },
   {

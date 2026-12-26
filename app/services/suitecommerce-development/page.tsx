@@ -202,7 +202,7 @@ const guides = [
   { href: "/blogs/suitecommerce-structured-data", label: "Structured data (JSON-LD)", text: "Turn on product schema and check what Google reads." },
   { href: "/blogs/suitecommerce-google-analytics-4", label: "GA4 and Google Tag Manager", text: "Set up GA4 by release and fix wrong ecommerce events." },
   { href: "/blogs/suitecommerce-site-slow", label: "SuiteCommerce site slow", text: "Nine checks to find where a slow store loses time." },
-  { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade", text: "What breaks in an upgrade and how to test it." },
+  { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade and migration", text: "Every SCA version, what breaks in an upgrade, and how to test it." },
   { href: "/blogs/suitecommerce-extension-not-showing", label: "Extension not showing on the site", text: "Five checks, in order, when an activated extension does not appear." },
   { href: "/blogs/suitecommerce-suitescript-2-1", label: "SuiteCommerce and SuiteScript 2.1", text: "Why Commerce scripts are exempt from the 2.1 deadline, and what still has to move." },
   { href: "/blogs/suitecommerce-preorders-backorders", label: "Preorders and backorders", text: "Selling items before they are in stock without manual order fixes." },
