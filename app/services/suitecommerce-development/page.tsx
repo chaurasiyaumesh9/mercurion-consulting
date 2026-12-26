@@ -11,9 +11,9 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitecommerce-development";
-const PAGE_TITLE = "SuiteCommerce Developer & Consultant | Mercurion";
+const PAGE_TITLE = "SuiteCommerce Advanced Developer & Consultant | Mercurion";
 const PAGE_DESCRIPTION =
-  "SuiteCommerce developer for eCommerce brands: custom checkout, shipping rates, order logic and NetSuite integrations. Talk to a consultant.";
+  "SuiteCommerce and SuiteCommerce Advanced developer for eCommerce brands: custom checkout, shipping rates, order logic and NetSuite integrations.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -335,10 +335,10 @@ export default function SuiteCommerceDevelopmentPage() {
               SuiteCommerce Advanced · NetSuite eCommerce
             </p>
             <h1 className="max-w-[900px] font-heading text-3xl sm:text-4xl md:text-[48px] font-bold leading-[1.15] tracking-tight text-white">
-              SuiteCommerce Developer for eCommerce Brands
+              SuiteCommerce Advanced Developer for eCommerce Brands
             </h1>
             <p className="max-w-[760px] text-lg md:text-[20px] leading-relaxed text-[#E2F3F1]">
-              We are SuiteCommerce Advanced developers. We build and customize storefronts that run on NetSuite, so checkout, shipping, inventory rules and integrations work the way your business sells. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of experience and works on every project himself.
+              We are SuiteCommerce and SuiteCommerce Advanced developers. We build and customize storefronts that run on NetSuite, so checkout, shipping, inventory rules and integrations work the way your business sells. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of experience and works on every project himself.
             </p>
             <div className="pt-1">
               <ContactCtaLinks location="service_suitecommerce_hero" />
@@ -562,6 +562,17 @@ export default function SuiteCommerceDevelopmentPage() {
               </Link>
               .
             </p>
+            <h3 className="font-heading text-[22px] font-bold text-[#12201F] pt-2">
+              What we do as SuiteCommerce Advanced developers
+            </h3>
+            <ul className="max-w-[800px] list-disc pl-6 flex flex-col gap-2 text-[17px] text-[#12201F] leading-relaxed">
+              <li>Customize the SuiteCommerce Advanced source code where an extension cannot do the job.</li>
+              <li>Build extensions and themes, so more of your changes stay separate from the core code.</li>
+              <li>Customize checkout, including live shipping rates. See how we approach{" "}<Link href="/blogs/shiphawk-live-rates-suitecommerce-checkout" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">ShipHawk rates in checkout</Link>.</li>
+              <li>Add order logic such as order splitting,{" "}<Link href="/blogs/suitecommerce-preorders-backorders" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">preorders and backorders</Link>.</li>
+              <li>Fix problems on an existing store and support go-live.</li>
+              <li>Connect the store to NetSuite and third-party tools with SuiteScript, Suitelets and RESTlets.</li>
+            </ul>
           </div>
         </section>
 

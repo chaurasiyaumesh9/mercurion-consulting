@@ -125,11 +125,23 @@ export default function HireSuiteCommerceDeveloperPost() {
         Also find out which product you have. SuiteCommerce is updated by NetSuite, and <a href={`${ORACLE}/section_161730713682.html`} className={linkClass}>you cannot change its source code</a>. SuiteCommerce Advanced gives you the source code, and your team has to manage the upgrades.
       </p>
 
+      <H2>Hiring a SuiteCommerce Advanced developer</H2>
+      <p>
+        SuiteCommerce Advanced needs a few extra checks, because the developer works with source code and your team owns the upgrades:
+      </p>
+      <ul className="list-disc pl-6 space-y-2">
+        <li><strong>Version:</strong> tell them your release name and ask which SuiteCommerce Advanced releases they have worked on. Tools and file structure can differ between releases.</li>
+        <li><strong>Extension or core change:</strong> ask them to explain when they would change the source code instead of building an extension. Every core change is something to carry through the next upgrade.</li>
+        <li><strong>Upgrades:</strong> ask how they would find and test your customizations before moving to a newer release. Our guide to <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>SuiteCommerce Advanced upgrades</Link> lists what usually needs checking.</li>
+        <li><strong>Deploys:</strong> ask how they deploy to a sandbox first and how they roll back. See <Link href="/blogs/suitecommerce-gulp-deploy-errors" className={linkClass}>common gulp deploy errors</Link> for what can go wrong.</li>
+      </ul>
+
       <H2>Freelancer, consultancy, partner or in-house?</H2>
       <DataTable
         label="Ways to hire a SuiteCommerce developer"
         headers={["Option", "Good fit when", "Ask about"]}
         rows={optionTable}
+        cardsOnPhone
       />
       <p>
         We are a specialist consultancy, so read this with that in mind. If you need a full NetSuite setup with finance and warehouse processes, a full-service partner is usually the better start.

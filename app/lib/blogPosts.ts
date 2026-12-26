@@ -339,11 +339,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hire-suitecommerce-developer",
-    title: "How to Hire a SuiteCommerce Developer: What to Check and Ask",
-    metaTitle: "How to Hire a SuiteCommerce Developer: 10 Questions",
+    title: "How to Hire a SuiteCommerce or SuiteCommerce Advanced Developer",
+    metaTitle: "Hire a SuiteCommerce Advanced Developer: 10 Questions",
     description:
-      "How to hire a SuiteCommerce developer: the skills each job needs, freelancer or agency, 10 questions to ask with good answers, and warning signs to avoid.",
+      "How to hire a SuiteCommerce or SuiteCommerce Advanced developer: skills each job needs, freelancer or agency, 10 questions to ask and warning signs to avoid.",
     publishedAt: "2026-12-20",
+    updatedAt: "2026-12-26",
   },
   {
     slug: "suitecommerce-suitescript-2-1",
