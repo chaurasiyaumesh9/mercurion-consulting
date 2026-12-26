@@ -11,7 +11,7 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitecommerce-support";
-const PAGE_TITLE = "SuiteCommerce Support & Bug Fixes | Mercurion";
+const PAGE_TITLE = "SuiteCommerce Support Services & Bug Fixes | Mercurion";
 const PAGE_DESCRIPTION =
   "SuiteCommerce support for stores that are broken, slow or left without a developer. We find the cause, fix it in a sandbox and release it safely.";
 
@@ -72,6 +72,25 @@ const problems = [
   {
     lead: "Wrong stock or prices:",
     detail: "the site shows something different from NetSuite.",
+  },
+  {
+    lead: "Items missing from the store:",
+    detail: "a product is set up in NetSuite but does not appear on the website.",
+  },
+  {
+    lead: "Failed deploys:",
+    detail: "gulp deploy stops with an error, or changes never reach the site.",
+  },
+];
+
+const supportByProduct = [
+  {
+    title: "SuiteCommerce and SuiteCommerce MyAccount",
+    text: "Oracle updates the core application for you. Support means keeping your theme and extensions working after each release, fixing what breaks, and testing before Oracle's updates reach your live site.",
+  },
+  {
+    title: "SuiteCommerce Advanced",
+    text: "SCA is an unmanaged bundle: you own the source code and choose when to upgrade. Support means fixing custom modules, applying Oracle's patches, and planning upgrades so customizations are not lost.",
   },
 ];
 
@@ -167,6 +186,30 @@ const relatedPosts = [
   {
     title: "How to Handle Preorders and Backorders in SuiteCommerce",
     href: "/blogs/suitecommerce-preorders-backorders",
+  },
+  {
+    title: "SuiteCommerce Item Not Showing on the Website: What to Check",
+    href: "/blogs/suitecommerce-item-not-showing",
+  },
+  {
+    title: "SuiteCommerce Extension Not Showing After Activation",
+    href: "/blogs/suitecommerce-extension-not-showing",
+  },
+  {
+    title: "SuiteCommerce Gulp Deploy Errors: Node Versions and Fixes",
+    href: "/blogs/suitecommerce-gulp-deploy-errors",
+  },
+  {
+    title: "SuiteCommerce Advanced Upgrade and Migration: What Breaks",
+    href: "/blogs/suitecommerce-advanced-upgrade",
+  },
+  {
+    title: "SuiteCommerce GA4 and Google Tag Manager Setup",
+    href: "/blogs/suitecommerce-google-analytics-4",
+  },
+  {
+    title: "SuiteCommerce Out-of-Stock Overselling: How to Stop It",
+    href: "/blogs/suitecommerce-out-of-stock-overselling",
   },
 ];
 
@@ -350,6 +393,38 @@ export default function SuiteCommerceSupportPage() {
         <section className="bg-white py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              How is SuiteCommerce Advanced support different?
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              The work depends on which product your store runs on, because Oracle updates them differently.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {supportByProduct.map((item) => (
+                <div
+                  key={item.title}
+                  className="bg-[#F5F8F8] border border-[#D5E5E3] rounded-xl p-6"
+                >
+                  <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-[16px] md:text-[17px] text-[#12201F] leading-relaxed">
+                    {item.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              Not sure which one you have? Our guide to{" "}
+              <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>
+                SuiteCommerce Advanced upgrades and versions
+              </Link>{" "}
+              shows how to check.
+            </p>
+          </div>
+        </section>
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-8">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
               How do we fix it?
             </h2>
             <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -370,7 +445,7 @@ export default function SuiteCommerceSupportPage() {
           </div>
         </section>
 
-        <section className="bg-[#F5F8F8] py-16 md:py-20">
+        <section className="bg-white py-16 md:py-20">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
               What do we need to get started?
