@@ -30,6 +30,11 @@ const startingPoints = [
 
 const faqs = [
   {
+    question: "How does ShipHawk connect to NetSuite?",
+    answer:
+      "ShipHawk describes itself as a Hybrid SuiteApp that connects to NetSuite through its own APIs, without a separate iPaaS tool. Staff can get rates on the item fulfillment record, and shipping data is written back to the item fulfillment.",
+  },
+  {
     question: "Does ShipHawk work with SuiteCommerce?",
     answer:
       "Yes. ShipHawk lists ready-made integrations for both NetSuite SuiteCommerce and SuiteCommerce Advanced.",
@@ -94,6 +99,30 @@ export default function ShipHawkRatesPost() {
         <li>Your own negotiated carrier rates</li>
         <li>Rules to mark rates up or down, offer free shipping or filter carriers</li>
         <li>Packing logic that uses product sizes and weights to choose boxes or pallets</li>
+      </ul>
+
+      <H2>How does ShipHawk work with NetSuite?</H2>
+      <p>
+        Checkout rates are only one part. ShipHawk&apos;s <a href="https://shiphawk.com/solutions/netsuite-shipping-software/" className={linkClass}>NetSuite shipping page</a> describes the wider integration:
+      </p>
+      <ul className="list-disc pl-6 space-y-2">
+        <li><strong>A Hybrid SuiteApp.</strong> ShipHawk connects to NetSuite through its own APIs, without a separate iPaaS tool.</li>
+        <li><strong>Rates on the item fulfillment.</strong> Warehouse staff click Get Rates on the item fulfillment record to see parcel and LTL rates.</li>
+        <li><strong>Data written back.</strong> Shipping data is written back to the item fulfillment automatically, which partners can use for ASNs.</li>
+        <li><strong>A separate web tool for the warehouse.</strong> By default, warehouse users print labels and dispatch shipments in ShipHawk&apos;s own web tool. A fully NetSuite-based process is possible as a custom setup through ShipHawk&apos;s APIs.</li>
+        <li><strong>Product sizes and weights.</strong> Smart Packing needs them to choose boxes or pallets. ShipHawk offers a dimensioner that writes them back to the item record.</li>
+      </ul>
+      <p>
+        That last point matters for checkout too: if items in NetSuite have no weights or sizes, the rates shown to shoppers will be wrong. Check this before you connect checkout.
+      </p>
+
+      <H2>What to prepare in NetSuite</H2>
+      <ul className="list-disc pl-6 space-y-2">
+        <li>Weights and dimensions on every item you ship, including kits and matrix items.</li>
+        <li>A clear list of shipping methods (ship items) and how each maps to a ShipHawk service.</li>
+        <li>Your warehouse locations, if you ship from more than one.</li>
+        <li>Your carrier accounts, so ShipHawk can use your negotiated rates.</li>
+        <li>A sandbox, so rates and write-back can be tested without touching live orders.</li>
       </ul>
 
       <H2>How the connection works</H2>

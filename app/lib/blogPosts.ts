@@ -629,11 +629,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "shiphawk-live-rates-suitecommerce-checkout",
-    title: "How to Show Live ShipHawk Rates in SuiteCommerce Checkout",
-    metaTitle: "ShipHawk in SuiteCommerce: Live Checkout Rates | Mercurion",
+    title: "ShipHawk and NetSuite: Live Rates in SuiteCommerce Checkout",
+    metaTitle: "ShipHawk NetSuite Integration and SuiteCommerce Rates",
     description:
-      "How to show live ShipHawk shipping rates in SuiteCommerce checkout: what NetSuite offers, how the connection works, common problems and what to test.",
+      "How ShipHawk works with NetSuite and how to show live ShipHawk rates in SuiteCommerce checkout: setup, what to prepare, common problems and what to test.",
     publishedAt: "2026-12-13",
+    updatedAt: "2026-12-26",
   },
   {
     slug: "suitecommerce-preorders-backorders",
