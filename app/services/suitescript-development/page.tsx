@@ -278,6 +278,14 @@ export default function SuiteScriptDevelopmentPage() {
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
               Errors we explain in detail:{" "}
+              <Link href="/blogs/netsuite-sss-connection-time-out" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_CONNECTION_TIME_OUT
+              </Link>
+              ,{" "}
+              <Link href="/blogs/netsuite-sss-invalid-host-cert" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_HOST_CERT
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-invalid-fld-value" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 INVALID_FLD_VALUE
               </Link>

@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-connection-time-out",
+    title: "SSS_CONNECTION_TIME_OUT in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_CONNECTION_TIME_OUT in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_CONNECTION_TIME_OUT in SuiteScript: Oracle's 5-second connect and 45-second send limits, slow APIs, large requests and safe retries from the background.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-sss-connection-time-out-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-host-cert",
+    title: "SSS_INVALID_HOST_CERT in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_HOST_CERT in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_HOST_CERT in SuiteScript: check the URL and domain name rules first, then the server's certificate and security settings. Plus SSS_UNKNOWN_HOST.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-sss-invalid-host-cert-share.webp",
+  },
+  {
     slug: "netsuite-invalid-fld-value",
     title: "INVALID_FLD_VALUE in NetSuite: Causes and Fixes",
     metaTitle: "INVALID_FLD_VALUE in NetSuite: Fixes | Mercurion",

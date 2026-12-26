@@ -79,6 +79,8 @@ const topics = [
     slugs: [
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
+      "netsuite-sss-connection-time-out",
+      "netsuite-sss-invalid-host-cert",
       "netsuite-invalid-fld-value",
       "netsuite-invalid-rcrd-type",
       "netsuite-invalid-key-or-ref",

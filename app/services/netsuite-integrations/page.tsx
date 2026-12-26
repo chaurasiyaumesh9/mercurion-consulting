@@ -317,6 +317,17 @@ export default function NetSuiteIntegrationsPage() {
             >
               Read the SOAP to REST guide
             </Link>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              Connection errors from scripts that call other systems:{" "}
+              <Link href="/blogs/netsuite-sss-connection-time-out" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_CONNECTION_TIME_OUT
+              </Link>
+              {" "}and{" "}
+              <Link href="/blogs/netsuite-sss-invalid-host-cert" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                SSS_INVALID_HOST_CERT
+              </Link>
+              .
+            </p>
           </div>
         </section>
 
