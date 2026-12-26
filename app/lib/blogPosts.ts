@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-error-codes",
+    title: "NetSuite Error Codes: Common Errors and How to Fix Them",
+    metaTitle: "NetSuite Error Codes: List of Common Errors | Mercurion",
+    description:
+      "A list of common NetSuite and SuiteScript error codes: what each one means, what to check first, and a link to the full fix for every error.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-error-codes-share.webp",
+  },
+  {
+    slug: "suitecommerce-item-not-showing",
+    title: "SuiteCommerce Item Not Showing on the Website: What to Check",
+    metaTitle: "SuiteCommerce Item Not Showing on Website? | Mercurion",
+    description:
+      "Fix a SuiteCommerce item not showing on your website: check Display in Web Site, category, stock, subsidiary and catalog views, then the search index.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/suitecommerce-item-not-showing-share.webp",
+  },
+  {
     slug: "netsuite-rcrd-has-been-changed",
     title: "RCRD_HAS_BEEN_CHANGED in SuiteScript: Causes and Fixes",
     metaTitle: "RCRD_HAS_BEEN_CHANGED in SuiteScript: Fixes | Mercurion",

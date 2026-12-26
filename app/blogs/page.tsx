@@ -43,6 +43,7 @@ const topics = [
     intro: "Store setup, customization, upgrades, checkout and performance.",
     service: { href: "/services/suitecommerce-development", label: "SuiteCommerce development services" },
     slugs: [
+      "suitecommerce-item-not-showing",
       "suitecommerce-pages-not-indexed",
       "suitecommerce-secure-domain-https",
       "suitecommerce-login-to-see-prices",
@@ -79,6 +80,7 @@ const topics = [
     slugs: [
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
+      "netsuite-error-codes",
       "netsuite-csv-import-errors",
       "netsuite-unexpected-error",
       "netsuite-rcrd-has-been-changed",

@@ -1,0 +1,161 @@
+import Link from "next/link";
+import {
+  ArticleLayout,
+  Diagram,
+  getPostMetadata,
+  H2,
+  linkClass,
+} from "@/app/blogs/components/ArticleLayout";
+import { getBlogPost } from "@/app/lib/blogPosts";
+
+const post = getBlogPost("netsuite-error-codes");
+
+export const metadata = getPostMetadata(post);
+
+type ErrorEntry = { code: string; slug: string; meaning: string; check: string };
+
+const limitErrors: ErrorEntry[] = [
+  { code: "SSS_USAGE_LIMIT_EXCEEDED", slug: "netsuite-sss-usage-limit-exceeded", meaning: "The script ran out of governance units.", check: "Calls that repeat inside a loop, such as load and save." },
+  { code: "SSS_TIME_LIMIT_EXCEEDED", slug: "netsuite-sss-time-limit-exceeded", meaning: "The script ran longer than its script type allows.", check: "Log the elapsed time to find the slow step." },
+  { code: "SSS_INSTRUCTION_COUNT_EXCEEDED", slug: "netsuite-sss-instruction-count-exceeded", meaning: "The script did too much JavaScript work in one run.", check: "Loops that never end, and loops inside loops." },
+  { code: "SSS_REQUEST_LIMIT_EXCEEDED", slug: "netsuite-sss-request-limit-exceeded", meaning: "Too many requests reached the account at once.", check: "Jobs that start together, and the Integration Governance page." },
+];
+
+const searchErrors: ErrorEntry[] = [
+  { code: "SSS_SEARCH_TIMEOUT", slug: "netsuite-sss-search-timeout", meaning: "A search the script ran took too long.", check: "Add a date range and drop “contains” filters and unused columns." },
+  { code: "SSS_INVALID_SRCH_COL", slug: "netsuite-sss-invalid-srch-col", meaning: "A search column is not valid for that search.", check: "The field ID, and whether the field needs a join." },
+  { code: "SSS_INVALID_SRCH_COLUMN_JOIN", slug: "netsuite-sss-invalid-srch-column-join", meaning: "A column uses a join NetSuite does not recognise.", check: "The join ID in the Search Joins table of the Records Browser." },
+  { code: "SSS_INVALID_SRCH_FILTER", slug: "netsuite-sss-invalid-srch-filter", meaning: "A filter has a value, operator or field NetSuite cannot use.", check: "Internal IDs for list fields, and the operator for the field type." },
+];
+
+const recordErrors: ErrorEntry[] = [
+  { code: "INVALID_FLD_VALUE", slug: "netsuite-invalid-fld-value", meaning: "NetSuite would not accept the value for a field.", check: "The value type: dates as dates, amounts as numbers." },
+  { code: "INVALID_KEY_OR_REF", slug: "netsuite-invalid-key-or-ref", meaning: "A reference field got a value NetSuite does not accept.", check: "That the internal ID exists in this account and the field allows it." },
+  { code: "Please enter value(s) for", slug: "netsuite-please-enter-values-for", meaning: "Required fields are empty.", check: "The fields listed after the colon, including ones the UI fills in." },
+  { code: "DUP_ENTITY", slug: "netsuite-dup-entity", meaning: "The entity would duplicate one that already exists.", check: "An entity saved search on External ID." },
+  { code: "RCRD_DSNT_EXIST", slug: "netsuite-rcrd-dsnt-exist", meaning: "No record with that ID for that record type.", check: "The type, whether it was deleted, and sandbox versus production." },
+  { code: "SSS_RECORD_TYPE_MISMATCH", slug: "netsuite-sss-record-type-mismatch", meaning: "The record exists but is a different type.", check: "Load it with its real type, such as a search result’s recordType." },
+  { code: "INVALID_RCRD_TYPE", slug: "netsuite-invalid-rcrd-type", meaning: "NetSuite did not accept the record type.", check: "The record.Type enum, custom record IDs, and turned-off features." },
+  { code: "RCRD_HAS_BEEN_CHANGED", slug: "netsuite-rcrd-has-been-changed", meaning: "Someone else saved the record after the script loaded it.", check: "Use submitFields, or reload the record and try again." },
+  { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
+];
+
+const scriptErrors: ErrorEntry[] = [
+  { code: "SSS_MISSING_REQD_ARGUMENT", slug: "netsuite-sss-missing-reqd-argument", meaning: "A SuiteScript call was made without a value it needs.", check: "The argument named at the end of the message, and empty variables." },
+  { code: "SSS_INVALID_SUBLIST_OPERATION", slug: "netsuite-sss-invalid-sublist-operation", meaning: "The script used a sublist line that does not exist, or a sublist that does not allow it.", check: "The line number against getLineCount; lines start at 0." },
+  { code: "INSUFFICIENT_PERMISSION", slug: "netsuite-insufficient-permission", meaning: "The role the script runs with is not allowed to do this.", check: "Which role runs the script, then the permission named in the message." },
+  { code: "UNEXPECTED_ERROR", slug: "netsuite-unexpected-error", meaning: "NetSuite’s catch-all error; the message names no cause.", check: "Save the Error ID and check scripts on the record." },
+];
+
+const loginErrors: ErrorEntry[] = [
+  { code: "INVALID_LOGIN_ATTEMPT", slug: "netsuite-invalid-login-attempt", meaning: "NetSuite refused the login on that request.", check: "The Detail column in the Login Audit Trail." },
+  { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
+  { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
+  { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
+];
+
+function ErrorList({ label, entries }: { label: string; entries: ErrorEntry[] }) {
+  return (
+    <ul aria-label={label} className="space-y-4">
+      {entries.map((entry) => (
+        <li key={entry.slug} className="border border-[#D5E5E3] rounded-xl p-4 sm:p-5">
+          <p className="font-bold [overflow-wrap:anywhere]">
+            <Link href={`/blogs/${entry.slug}`} className={linkClass}>
+              {entry.code}
+            </Link>
+          </p>
+          <p className="mt-1">{entry.meaning}</p>
+          <p className="mt-1">
+            <strong>Check first:</strong> {entry.check}
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const faqs = [
+  {
+    question: "Where do I find the full NetSuite error message?",
+    answer:
+      "For a script, open the script deployment and check its Execution Log. For a login or token error, open the Login Audit Trail and add the Detail column. For a CSV import, check the import email, which has a zip file listing the errors and the rows affected.",
+  },
+  {
+    question: "What does SSS mean in a NetSuite error code?",
+    answer:
+      "Codes that start with SSS come from SuiteScript, such as SSS_USAGE_LIMIT_EXCEEDED or SSS_INVALID_SRCH_COL. Other codes, such as INVALID_FLD_VALUE or RCRD_DSNT_EXIST, can come from scripts, imports, web services and integrations.",
+  },
+  {
+    question: "Why does the same error appear in Celigo and in my script?",
+    answer:
+      "Integration tools pass NetSuite’s own error through. When Celigo shows INVALID_FLD_VALUE or Record has been changed, the cause is the same as in a script, so the fixes on these pages apply to both.",
+  },
+  {
+    question: "Which NetSuite error should I fix first?",
+    answer:
+      "Start with errors that stop orders, payments or fulfilments from saving, then errors that repeat on many records. A single UNEXPECTED_ERROR that does not come back is usually less urgent than a limit error that fails every night.",
+  },
+];
+
+export default function NetSuiteErrorCodesPost() {
+  return (
+    <ArticleLayout
+      post={post}
+      faqs={faqs}
+      ctaTitle="An error you cannot pin down?"
+      ctaText="Send us the full error message and where it happens. We find the cause in the script, the data or the integration, and fix it."
+      ctaButton="Send us the error"
+      service={{
+        href: "/services/suitescript-development",
+        label: "SuiteScript and NetSuite development",
+      }}
+    >
+      <p className="bg-[#EEF7F6] rounded-xl p-6">
+        <strong>Short answer:</strong> Most NetSuite error codes fall into five groups: script limits (SSS_…_EXCEEDED), search errors (SSS_INVALID_SRCH_…), record and data errors (INVALID_…, RCRD_…, Please enter value(s)), script code errors, and login or connection errors. Find your code in the lists below. Each entry says what it means, what to check first, and links to a full guide with the fixes.
+      </p>
+
+      <Diagram
+        name="netsuite-error-codes-groups"
+        alt="NetSuite error codes: which group? SSS_…_EXCEEDED or a timeout: script limits, such as units, time and instructions. SSS_INVALID_SRCH_…: search errors in a column, join or filter. INVALID_…, RCRD_… or Please enter value(s): record errors in a field value, ID or type. INVALID_LOGIN_ATTEMPT or invalid_grant: login errors, check the Login Audit Trail. UNEXPECTED_ERROR: save the Error ID and check scripts on the record."
+        caption="Find the group first. Grouped from Oracle's SuiteScript error pages."
+        desktop={{ width: 800, height: 599 }}
+        mobile={{ width: 360, height: 1056 }}
+      />
+
+      <H2>How do you read a NetSuite error?</H2>
+      <p>
+        A NetSuite error has a code, such as INVALID_FLD_VALUE, and a message. The message often names the field, record, argument or role involved, so read it to the end before you change anything. Then note where it happened: in a script, a CSV import, an integration or the user interface. The same code can have different causes in each place.
+      </p>
+      <ul className="list-disc pl-6 space-y-2">
+        <li><strong>Scripts:</strong> the Execution Log on the script deployment.</li>
+        <li><strong>Logins and tokens:</strong> the Login Audit Trail, with the Detail column added.</li>
+        <li><strong>CSV imports:</strong> the import email and its zip file of errors.</li>
+      </ul>
+
+      <H2>Script limit errors</H2>
+      <p>NetSuite stopped the script because it used too much of something. The fix is in how the script does the work, not in the data.</p>
+      <ErrorList label="NetSuite script limit errors" entries={limitErrors} />
+
+      <H2>Search errors</H2>
+      <p>A saved search or a search in SuiteScript used a column, join or filter NetSuite could not run, or took too long.</p>
+      <ErrorList label="NetSuite search errors" entries={searchErrors} />
+
+      <H2>Record and data errors</H2>
+      <p>NetSuite would not save or load a record because of a value, an ID, a record type or another process using the same record. These appear in scripts, imports and integrations alike.</p>
+      <ErrorList label="NetSuite record and data errors" entries={recordErrors} />
+
+      <H2>Script code and permission errors</H2>
+      <p>The script itself called NetSuite the wrong way, or ran with a role that is not allowed to do the job.</p>
+      <ErrorList label="NetSuite script code and permission errors" entries={scriptErrors} />
+
+      <H2>Login and connection errors</H2>
+      <p>An integration could not log in, or a script could not reach an outside server.</p>
+      <ErrorList label="NetSuite login and connection errors" entries={loginErrors} />
+
+      <H2>CSV import and Celigo errors</H2>
+      <p>
+        CSV imports have their own messages, such as invalid reference keys and file encoding problems. See our guide to <Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>. For integration flows, see <Link href="/blogs/celigo-netsuite-errors" className={linkClass}>common Celigo NetSuite errors</Link>, which covers how the same NetSuite errors look inside Celigo.
+      </p>
+    </ArticleLayout>
+  );
+}

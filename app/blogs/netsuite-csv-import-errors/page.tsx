@@ -133,6 +133,10 @@ export default function CsvImportErrorsPost() {
         Oracle calls these post processing errors. They happen after the data reaches NetSuite, such as an invalid value in a list field or a reference to the wrong record type. The import email goes to the address of the user who started the import, with a zip file listing the errors, the column names and the number of rows affected. Fix those rows and import only them again.
       </p>
 
+      <p>
+        For errors outside imports, see our list of <Link href="/blogs/netsuite-error-codes" className={linkClass}>NetSuite error codes</Link>.
+      </p>
+
       <H2>Before your next import</H2>
       <ol className="list-decimal pl-6 space-y-2">
         <li>Test with a few rows, ideally in a sandbox.</li>

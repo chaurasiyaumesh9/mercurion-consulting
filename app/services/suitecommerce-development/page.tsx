@@ -193,6 +193,7 @@ const developerQuestions = [
 
 const guides = [
   { href: "/blogs/hire-suitecommerce-developer", label: "How to hire a SuiteCommerce developer", text: "What to check and what to ask before you hire." },
+  { href: "/blogs/suitecommerce-item-not-showing", label: "Item not showing on the website", text: "The item, category, stock and search index checks, in order." },
   { href: "/blogs/suitecommerce-customization", label: "SuiteCommerce customization", text: "What you can change without code, and when to use a theme or an extension." },
   { href: "/blogs/suitecommerce-advanced-to-suitecommerce", label: "SCA to SuiteCommerce", text: "Whether to move from SuiteCommerce Advanced, and what happens to your customizations." },
   { href: "/blogs/suitecommerce-gulp-deploy-errors", label: "Gulp deploy errors", text: "The right Node.js version for each release and fixes for common deploy errors." },
