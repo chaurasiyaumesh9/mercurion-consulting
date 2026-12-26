@@ -328,6 +328,13 @@ export default function NetSuiteIntegrationsPage() {
               </Link>
               .
             </p>
+            <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">
+              Choosing how to connect a store? Our{" "}
+              <Link href="/blogs/celigo-woocommerce-netsuite-integration" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E]">
+                WooCommerce NetSuite integration guide
+              </Link>
+              {" "}compares Oracle&apos;s NetSuite Connector, Celigo, plugins and a custom build.
+            </p>
           </div>
         </section>
 

@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   ArticleLayout,
   DataTable,
+  Diagram,
   getPostMetadata,
   H2,
   linkClass,
@@ -36,6 +37,17 @@ const options = [
     "Custom build",
     "WooCommerce REST API on one side, NetSuite REST web services or RESTlets on the other. For rules no ready-made option handles",
   ],
+];
+
+const connectorMappings = [
+  ["WooCommerce SKU", "Item Name/Number (itemid) in NetSuite"],
+  ["Parent product (parent_id)", "The parent item, for products with variations"],
+  ["Title, descriptions, categories, attributes", "Connector custom item fields, such as custitem_fa_wc_title"],
+  ["In stock", "A connector custom item field (custitem_fa_wc_instock)"],
+  ["Images", "The item's store display image"],
+  ["Weight", "Weight"],
+  ["Order billing and shipping details", "The billing and shipping addresses on the order"],
+  ["WooCommerce order ID", "A custom body field on the order (custbody_gokeyless_storefrontorder)"],
 ];
 
 const flows = [
@@ -85,6 +97,11 @@ const faqs = [
       "Yes. Celigo has a WooCommerce – NetSuite quickstart integration template that syncs customers, products and orders to NetSuite, and order status and cash refunds back to WooCommerce.",
   },
   {
+    question: "How does Oracle's connector match WooCommerce products to NetSuite items?",
+    answer:
+      "In Oracle's default product mappings, the WooCommerce SKU maps to the NetSuite item's Item Name/Number (itemid), and the WooCommerce parent_id maps to the parent item. So SKUs and item names must match exactly.",
+  },
+  {
     question: "Does the template sync inventory to WooCommerce?",
     answer:
       "Inventory is not in the template's list of supported flows. If WooCommerce must show NetSuite stock levels, plan and build a flow for it.",
@@ -128,6 +145,14 @@ export default function CeligoWooCommercePost() {
         Whichever you choose, the planning and testing below are the same. Most of the work is deciding which system owns each type of data, not installing the tool.
       </p>
 
+      <Diagram
+        name="woocommerce-netsuite-options"
+        alt="WooCommerce NetSuite integration: which option fits. The standard product and order flows fit your store: choose Oracle's NetSuite Connector. You want ready-made flows you can extend: a Celigo template, plus your own flows. A small store with simple orders: a WooCommerce plugin, after checking its login and API. Rules no ready-made option handles: a custom build on the REST APIs. Stock must come from NetSuite locations: plan an inventory flow, whichever you pick."
+        caption="A starting point, not a rule. Based on Oracle's and Celigo's documentation."
+        desktop={{ width: 800, height: 622 }}
+        mobile={{ width: 360, height: 1158 }}
+      />
+
       <H2>Check how it connects to NetSuite</H2>
       <p>
         NetSuite is changing how integrations log in and talk to it. Ask any vendor, or check any plugin, before you commit:
@@ -139,6 +164,27 @@ export default function CeligoWooCommercePost() {
       </ul>
       <p>
         Using Oracle&apos;s connector? If saving the WooCommerce credentials fails with an Invalid signature error, <a href={`${ORACLE}/section_163889217363.html`} className={linkClass}>Oracle says</a> to check that the WooCommerce endpoint starts with https://.
+      </p>
+
+      <H2>Using Oracle&apos;s NetSuite Connector for WooCommerce</H2>
+      <p>
+        Oracle publishes the <a href={`${ORACLE}/section_1018024455.html`} className={linkClass}>default mappings</a> for the WooCommerce connector. These are the ones that shape most projects:
+      </p>
+      <DataTable
+        label="NetSuite Connector default mappings for WooCommerce"
+        headers={["WooCommerce", "NetSuite"]}
+        rows={connectorMappings}
+      />
+      <p>What this means in practice:</p>
+      <ul>
+        <li><strong>SKUs must equal NetSuite item names.</strong> The SKU maps to Item Name/Number, so a product whose SKU does not match any item cannot be matched. Clean this up before the first sync.</li>
+        <li><strong>Variations need parent items.</strong> A WooCommerce product with variations maps to a parent item in NetSuite, with the variations under it. Check your matrix or parent items are set up this way.</li>
+        <li><strong>Store content lives in connector fields.</strong> Title, descriptions, categories and attributes go to the connector&apos;s own custom item fields, not to the standard NetSuite fields. Decide who edits them.</li>
+        <li><strong>Images can use a different field.</strong> If your images are in another NetSuite field, <a href={`${ORACLE}/section_164500127548.html`} className={linkClass}>Oracle&apos;s steps</a> are: in app.farapp.com, open the WooCommerce connector, go to Mappings &gt; Products &gt; Full Product, add the images mapping, set it to Item Field and enter the NetSuite field ID.</li>
+        <li><strong>The WooCommerce order ID is kept on the order.</strong> Use it to find an order and to check for duplicates.</li>
+      </ul>
+      <p>
+        Payment methods, shipping methods and tax still need their own decisions. The questions in the planning table below apply to Oracle&apos;s connector too.
       </p>
 
       <H2>Setting it up with Celigo: what the template syncs</H2>

@@ -512,12 +512,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "celigo-woocommerce-netsuite-integration",
-    title: "WooCommerce NetSuite Integration: Options and Celigo Setup",
-    metaTitle: "WooCommerce NetSuite Integration: Options | Mercurion",
+    title: "WooCommerce NetSuite Integration: 4 Options and Setup",
+    metaTitle: "WooCommerce NetSuite Integration: 4 Options | Mercurion",
     description:
-      "Compare the ways to connect WooCommerce and NetSuite: NetSuite Connector, Celigo, a plugin or a custom build. Then follow the Celigo setup, mapping and tests.",
+      "Compare 4 ways to connect WooCommerce and NetSuite: Oracle's NetSuite Connector, Celigo, a plugin or a custom build. See the SKU mappings, setup and tests.",
     publishedAt: "2026-12-15",
-    updatedAt: "2026-12-23",
+    updatedAt: "2026-12-26",
     shareImage: "/blog/celigo-woocommerce-netsuite-integration-share.webp",
   },
   {
