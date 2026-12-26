@@ -23,6 +23,24 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-rcrd-has-been-changed-share.webp",
   },
   {
+    slug: "netsuite-invalid-login-attempt",
+    title: "INVALID_LOGIN_ATTEMPT in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_LOGIN_ATTEMPT in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix INVALID_LOGIN_ATTEMPT in NetSuite RESTlets, REST and SOAP: read the Login Audit Trail, then fix InvalidSignature, NonceUsed, timestamps and tokens.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-invalid-login-attempt-share.webp",
+  },
+  {
+    slug: "netsuite-dup-entity",
+    title: "DUP_ENTITY in NetSuite: “This entity already exists” Fixes",
+    metaTitle: "DUP_ENTITY: This Entity Already Exists Fix | Mercurion",
+    description:
+      "Fix DUP_ENTITY, “This entity already exists”, in NetSuite imports and integrations: find the external ID clash, match before create, stop duplicates.",
+    publishedAt: "2026-12-26",
+    shareImage: "/blog/netsuite-dup-entity-share.webp",
+  },
+  {
     slug: "netsuite-please-enter-values-for",
     title: "“Please enter value(s) for” in NetSuite: Causes and Fixes",
     metaTitle: "Please enter value(s) for: NetSuite Fix | Mercurion",

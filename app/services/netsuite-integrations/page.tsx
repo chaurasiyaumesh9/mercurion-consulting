@@ -326,6 +326,14 @@ export default function NetSuiteIntegrationsPage() {
               <Link href="/blogs/netsuite-sss-invalid-host-cert" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_INVALID_HOST_CERT
               </Link>
+              . Login and duplicate errors from integrations:{" "}
+              <Link href="/blogs/netsuite-invalid-login-attempt" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                INVALID_LOGIN_ATTEMPT
+              </Link>
+              {" "}and{" "}
+              <Link href="/blogs/netsuite-dup-entity" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                DUP_ENTITY
+              </Link>
               .
             </p>
             <p className="max-w-[800px] text-[17px] text-[#12201F] leading-relaxed">

@@ -163,6 +163,9 @@ Please view Login Audit Trail in NetSuite for more details.
       <p>
         Once the connection is back, other errors may show up in the flows. See <Link href="/blogs/celigo-netsuite-errors" className={linkClass}>Common Celigo NetSuite Errors and How to Fix Them</Link> and <Link href="/blogs/celigo-record-has-been-changed" className={linkClass}>how to fix the Record has been changed error</Link>.
       </p>
+      <p>
+        Building your own integration instead of using Celigo? Our guide to <Link href="/blogs/netsuite-invalid-login-attempt" className={linkClass}>INVALID_LOGIN_ATTEMPT in RESTlets, REST and SOAP</Link> covers signing, nonces, timestamps and OAuth 2.0 tokens.
+      </p>
     </ArticleLayout>
   );
 }

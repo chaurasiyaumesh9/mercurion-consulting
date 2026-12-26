@@ -286,6 +286,10 @@ export default function SuiteScriptDevelopmentPage() {
                 Please enter value(s) for
               </Link>
               ,{" "}
+              <Link href="/blogs/netsuite-dup-entity" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
+                DUP_ENTITY
+              </Link>
+              ,{" "}
               <Link href="/blogs/netsuite-sss-connection-time-out" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E] [overflow-wrap:anywhere]">
                 SSS_CONNECTION_TIME_OUT
               </Link>

@@ -148,6 +148,7 @@ export default function PleaseEnterValuesForPost() {
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: an argument to a SuiteScript method is missing, not a field on the record.</li>
         <li><Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE</Link>: the field has a value, but the wrong type or format.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field has an ID NetSuite will not accept.</li>
+        <li><Link href="/blogs/netsuite-dup-entity" className={linkClass}>DUP_ENTITY</Link>: the customer or other entity already exists.</li>
       </ul>
     </ArticleLayout>
   );
