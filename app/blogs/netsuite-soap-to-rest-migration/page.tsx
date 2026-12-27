@@ -214,7 +214,7 @@ export default function SoapToRestPost() {
         Not any more. SOAP is being removed, and new records are no longer added to it. The upgrade guide lists what REST adds: OAuth 2.0, asynchronous requests for long jobs, SuiteQL queries, and no server-side code for standard record work. NetSuite also says a business flow may need fewer calls in REST than in SOAP.
       </p>
 
-      <H2>How to plan the move</H2>
+      <H2>How to plan the move for legacy SOAP integrations</H2>
       <ol>
         <li><strong>Start with risk:</strong> oldest version and most critical process first.</li>
         <li><strong>Map each call:</strong> list every SOAP operation and its REST or RESTlet replacement from the table above.</li>

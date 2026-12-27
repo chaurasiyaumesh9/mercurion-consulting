@@ -632,7 +632,7 @@ export const blogPosts: BlogPost[] = [
     title: "NetSuite SOAP to REST Migration: Key Dates and Steps",
     metaTitle: "NetSuite SOAP to REST Migration: Dates and Steps | Mercurion",
     description:
-      "NetSuite removes SOAP web services in 2028.2 and older versions stop sooner. See each version's dates, the SOAP to REST operation map and a migration plan.",
+      "NetSuite removes SOAP in 2028.2 and older versions stop sooner. Dates per version, the SOAP to REST operation map and a plan to move legacy integrations.",
     publishedAt: "2026-12-13",
     updatedAt: "2026-12-22",
     shareImage: "/blog/netsuite-soap-to-rest-migration-share.webp",
