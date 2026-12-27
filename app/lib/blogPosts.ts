@@ -23,6 +23,15 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
+    slug: "common-suitecommerce-mistakes",
+    title: "10 Common SuiteCommerce Mistakes and How to Fix Them",
+    metaTitle: "10 Common SuiteCommerce Mistakes (and Fixes) | Mercurion",
+    description:
+      "Ten common SuiteCommerce mistakes, from editing SCA core files to installing GA4 twice, what each one causes and how to fix it, based on Oracle's docs.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/suitecommerce-common-mistakes-share.webp",
+  },
+  {
     slug: "suitecommerce-theme-development",
     title: "SuiteCommerce Theme Development: How to Build a Theme",
     metaTitle: "SuiteCommerce Theme Development Guide | Mercurion",

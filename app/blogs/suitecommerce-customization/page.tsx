@@ -178,7 +178,7 @@ export default function SuiteCommerceCustomizationPost() {
         rows={beforeYouStart}
       />
       <p>
-        If you are hiring someone for the work, our guide to <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>hiring a SuiteCommerce developer</Link> lists what to ask.
+        If you are hiring someone for the work, our guide to <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>hiring a SuiteCommerce developer</Link> lists what to ask. Before you start, read the <Link href="/blogs/common-suitecommerce-mistakes" className={linkClass}>ten common SuiteCommerce mistakes</Link> we see most often.
       </p>
     </ArticleLayout>
   );
