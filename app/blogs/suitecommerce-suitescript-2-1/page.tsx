@@ -124,6 +124,9 @@ export default function SuiteCommerceSuiteScriptPost() {
         <li>Start on the back-office scripts. SuiteScript 1.0 comes first, because from 2027.1 it gets support for critical issues only.</li>
         <li>Check Oracle&apos;s notice again after each NetSuite release.</li>
       </ul>
+      <p>
+        This guide is about scripts. If you are looking at moving the store itself, for example from SuiteCommerce Advanced to SuiteCommerce, see our <Link href="/blogs/suitecommerce-advanced-to-suitecommerce" className={linkClass}>SuiteCommerce migration guide</Link>.
+      </p>
     </ArticleLayout>
   );
 }

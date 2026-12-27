@@ -357,12 +357,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "suitecommerce-advanced-to-suitecommerce",
-    title: "SuiteCommerce Advanced to SuiteCommerce: Should You Migrate?",
-    metaTitle: "SuiteCommerce Advanced to SuiteCommerce Migration Guide",
+    title: "SuiteCommerce Migration: SCA to SuiteCommerce and Back",
+    metaTitle: "SuiteCommerce Migration Guide: SCA to SuiteCommerce",
     description:
-      "Should you migrate from SuiteCommerce Advanced to SuiteCommerce? How the two differ, what happens to SCA customizations, and how to audit your site first.",
+      "SuiteCommerce migration explained: SCA to SuiteCommerce, SuiteCommerce to SCA, old SCA releases and other platforms, and what happens to customizations.",
     publishedAt: "2026-12-24",
-    shareImage: "/blog/suitecommerce-advanced-to-suitecommerce-share.webp",
+    updatedAt: "2026-12-27",
+    shareImage: "/blog/suitecommerce-migration-share.webp",
   },
   {
     slug: "suitecommerce-customization",

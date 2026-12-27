@@ -50,6 +50,16 @@ const auditSteps = [
 
 const faqs = [
   {
+    question: "What does SuiteCommerce migration mean?",
+    answer:
+      "It can mean moving from SuiteCommerce Advanced to SuiteCommerce, from SuiteCommerce to SuiteCommerce Advanced, from an older SCA release to a newer one, or from another eCommerce platform to SuiteCommerce. Each needs a different plan.",
+  },
+  {
+    question: "How do you move from SuiteCommerce to SuiteCommerce Advanced?",
+    answer:
+      "Oracle documents it: have the SCA modules provisioned, test on a development domain linked to the SuiteCommerce Advanced Dev application, activate your themes and extensions there, clear the cache and test, then switch the production domain at a quiet time.",
+  },
+  {
     question: "What is the difference between SuiteCommerce and SuiteCommerce Advanced?",
     answer:
       "SuiteCommerce runs from a managed bundle that NetSuite updates automatically, and you customize it with themes and extensions. SuiteCommerce Advanced runs from an unmanaged bundle, so you can also change its source code, but you have to install each new release yourself.",
@@ -90,8 +100,28 @@ export default function ScaToSuiteCommercePost() {
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
-        <strong>Short answer:</strong> Move from SuiteCommerce Advanced (SCA) to SuiteCommerce if your customizations can run as themes and extensions. You then get NetSuite&apos;s updates automatically. Stay on SCA if your site depends on source code changes that the Extensibility API cannot reach. The decision comes down to an audit of your customizations, not the size of your store.
+        <strong>Short answer:</strong> &quot;SuiteCommerce migration&quot; can mean four different jobs: SuiteCommerce Advanced to SuiteCommerce, SuiteCommerce to SuiteCommerce Advanced, an old SCA release to a new one, or another platform to SuiteCommerce. The most common question is the first one. Move from SuiteCommerce Advanced (SCA) to SuiteCommerce if your customizations can run as themes and extensions. You then get NetSuite&apos;s updates automatically. Stay on SCA if your site depends on source code changes that the Extensibility API cannot reach. The decision comes down to an audit of your customizations, not the size of your store.
       </p>
+
+      <H2>Which SuiteCommerce migration do you mean?</H2>
+      <p>
+        Each kind of migration has a different amount of work. Start by finding yours:
+      </p>
+      <Diagram
+        name="suitecommerce-migration-types"
+        alt="Which SuiteCommerce migration is yours? SuiteCommerce Advanced to SuiteCommerce: audit customizations, only themes and extensions can move. SuiteCommerce to SuiteCommerce Advanced: follow Oracle's steps, testing on a development domain first. An older SCA release to a newer one: treat it as an SCA upgrade and migrate custom modules. Another platform to SuiteCommerce: a new build with a theme, item data and URL redirects. SCA Kilimanjaro or older: no extension framework, plan to rebuild customizations."
+        caption="Four kinds of SuiteCommerce migration. Based on Oracle's Commerce upgrade and migration guides."
+        desktop={{ width: 800, height: 689 }}
+        mobile={{ width: 360, height: 1187 }}
+      />
+      <ul>
+        <li><strong>SCA to SuiteCommerce:</strong> the rest of this guide.</li>
+        <li><strong>SuiteCommerce to SCA:</strong> Oracle documents the steps. See the section below.</li>
+        <li><strong>Old SCA release to a new one:</strong> this is an upgrade. Our <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>SuiteCommerce Advanced upgrade and migration guide</Link> has the version table and Oracle&apos;s migration steps.</li>
+        <li>
+          <strong>Another platform to SuiteCommerce:</strong> there is no code to carry over. It is a new SuiteCommerce build: a theme for the design, items and customers set up in NetSuite, and redirects from the old URLs so search rankings are not lost. Our guide to <Link href="/blogs/suitecommerce-item-urls" className={linkClass}>SuiteCommerce item URLs</Link> covers URL components and aliases.
+        </li>
+      </ul>
 
       <H2>SuiteCommerce vs SuiteCommerce Advanced</H2>
       <p>
@@ -160,9 +190,25 @@ export default function ScaToSuiteCommercePost() {
         rows={auditSteps}
       />
 
+      <H2>Moving from SuiteCommerce to SuiteCommerce Advanced</H2>
+      <p>
+        Going the other way is documented. Oracle&apos;s guide to <a href={SC_TO_SCA} className={linkClass}>upgrading SuiteCommerce to SuiteCommerce Advanced</a> sets out these steps:
+      </p>
+      <ol className="list-decimal pl-6 space-y-2">
+        <li>Ask your account representative to provision the SCA modules for your account.</li>
+        <li>Note the active themes and extensions at <strong>Commerce &gt; Extensions &gt; Extension Manager</strong>.</li>
+        <li>Create a development domain on the website record and copy the configuration record from production to it.</li>
+        <li>Install the theme and extension SuiteApps, and link the development domain to the latest SuiteCommerce Advanced Dev application for all touch points.</li>
+        <li>Activate the themes and extensions on the development domain, clear the cache, and test thoroughly.</li>
+        <li>Then switch the production domain at a quiet time and check that it works.</li>
+      </ol>
+      <p>
+        Your themes and extensions are designed to keep working on SCA, which is why this direction is simpler.
+      </p>
+
       <H2>What we could not confirm</H2>
       <p>
-        Oracle&apos;s help has a step-by-step guide to <a href={SC_TO_SCA} className={linkClass}>upgrading SuiteCommerce to SuiteCommerce Advanced</a>: test on a development domain, link the domain to the new application, activate themes and extensions, and check every touch point. We did not find an equivalent Oracle guide for moving from SCA to SuiteCommerce. Ask NetSuite to confirm the steps and any licence change for your account before you plan a date.
+        We did not find an equivalent Oracle guide for moving from SCA to SuiteCommerce. The SuiteCommerce to SCA steps above show the kind of process to expect. Ask NetSuite to confirm the steps and any licence change for your account before you plan a date.
       </p>
       <p>
         Whatever the steps, the same good practice applies as in Oracle&apos;s upgrade guides: test on a development domain first, go live at a quiet time, and check log in, register, My Account, cart and checkout right after the switch.
