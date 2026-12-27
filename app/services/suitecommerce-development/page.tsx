@@ -11,7 +11,7 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitecommerce-development";
-const PAGE_TITLE = "SuiteCommerce Advanced Developer & Consultant | Mercurion";
+const PAGE_TITLE = "SuiteCommerce & SuiteCommerce Advanced Developer | Mercurion";
 const PAGE_DESCRIPTION =
   "SuiteCommerce and SuiteCommerce Advanced developer for eCommerce brands: custom checkout, shipping rates, order logic and NetSuite integrations.";
 
@@ -350,10 +350,17 @@ export default function SuiteCommerceDevelopmentPage() {
         <section className="bg-[#EEF7F6] py-14 md:py-16">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-3">
             <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
-              What does a SuiteCommerce consultant do?
+              What does a SuiteCommerce developer do?
             </h2>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              A SuiteCommerce consultant works out what your store needs and how it should fit with NetSuite. A SuiteCommerce developer builds it. We do both, so the person who plans the work also understands the code.
+              <strong>Short answer:</strong> a SuiteCommerce developer changes how a NetSuite web store looks and works. On the storefront that means extensions and themes written in JavaScript, Backbone.js views, Handlebars templates and Sass. On the NetSuite side it means SuiteScript that the store calls for cart, checkout and order logic. The work is deployed with Oracle&apos;s SuiteCommerce developer tools and tested before it reaches the live store.
+            </p>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              If you first need help deciding what to build, see our{" "}
+              <Link href="/services/suitecommerce-consultant" className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                SuiteCommerce consultant
+              </Link>{" "}
+              page. We do both, so the person who plans the work also writes the code.
             </p>
           </div>
         </section>
@@ -475,7 +482,7 @@ export default function SuiteCommerceDevelopmentPage() {
                   Technology we work with
                 </h2>
                 <p className="text-[17px] text-[#12201F] leading-relaxed">
-                  SuiteCommerce and SuiteCommerce Advanced, SuiteCommerce extensions, SuiteScript 2.x including 2.1, Suitelets and RESTlets for integrations, and JavaScript. The full technology list is on our{" "}
+                  SuiteCommerce and SuiteCommerce Advanced, SuiteCommerce extensions and themes, JavaScript with Backbone.js, Handlebars and Sass, the SuiteCommerce developer tools, Scriptable Cart, SuiteScript 2.x including 2.1, and Suitelets and RESTlets for integrations. The full technology list is on our{" "}
                   <Link
                     href="/#professional-projects"
                     className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
