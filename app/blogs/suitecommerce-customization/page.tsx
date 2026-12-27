@@ -129,7 +129,7 @@ export default function SuiteCommerceCustomizationPost() {
         A theme is a package of templates and styles that changes the look and feel of the whole site. You usually start from the SuiteCommerce Base Theme and use the theme developer tools to change the Sass, HTML (Handlebars templates) and other assets, and to add your own images and fonts.
       </p>
       <p>
-        Use a theme when the Theme Skin Manager is not enough: a different page layout, a new header or footer, or a design that has to match your brand closely.
+        Use a theme when the Theme Skin Manager is not enough: a different page layout, a new header or footer, or a design that has to match your brand closely. Our <Link href="/blogs/suitecommerce-theme-development" className={linkClass}>SuiteCommerce theme development guide</Link> covers the steps.
       </p>
 
       <H2>SuiteCommerce extensions</H2>

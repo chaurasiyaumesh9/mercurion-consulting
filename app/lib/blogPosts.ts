@@ -23,6 +23,15 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
+    slug: "suitecommerce-theme-development",
+    title: "SuiteCommerce Theme Development: How to Build a Theme",
+    metaTitle: "SuiteCommerce Theme Development Guide | Mercurion",
+    description:
+      "How SuiteCommerce theme development works: what a theme can change, theme:create vs theme:fetch, the Base Theme, deploy steps and best practices.",
+    publishedAt: "2026-12-27",
+    shareImage: "/blog/suitecommerce-theme-development-share.webp",
+  },
+  {
     slug: "suitecommerce-extensions",
     title: "SuiteCommerce Extensions: How to Build and Deploy",
     metaTitle: "SuiteCommerce Extensions: Build and Deploy | Mercurion",

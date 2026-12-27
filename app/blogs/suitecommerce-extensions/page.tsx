@@ -92,7 +92,7 @@ export default function SuiteCommerceExtensionsPost() {
         mobile={{ width: 360, height: 1177 }}
       />
       <p>
-        On SuiteCommerce Advanced, Oracle&apos;s <a href={DEVELOP} className={linkClass}>Develop Your Extension</a> page sets out the rule by version. From Aconcagua onwards extensions are the best practice. If you need JavaScript, SuiteScript or configuration objects that the API does not expose, you use the SCA developer tools instead. Kilimanjaro and older versions have no Extensibility API at all. Our <Link href="/blogs/suitecommerce-customization" className={linkClass}>SuiteCommerce customization guide</Link> compares all four ways in more detail.
+        On SuiteCommerce Advanced, Oracle&apos;s <a href={DEVELOP} className={linkClass}>Develop Your Extension</a> page sets out the rule by version. From Aconcagua onwards extensions are the best practice. If you need JavaScript, SuiteScript or configuration objects that the API does not expose, you use the SCA developer tools instead. Kilimanjaro and older versions have no Extensibility API at all. Our <Link href="/blogs/suitecommerce-customization" className={linkClass}>SuiteCommerce customization guide</Link> compares all four ways in more detail, and our <Link href="/blogs/suitecommerce-theme-development" className={linkClass}>theme development guide</Link> covers the design side.
       </p>
 
       <H2>What is inside a SuiteCommerce extension?</H2>
