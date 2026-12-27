@@ -134,7 +134,7 @@ export default function SuiteCommerceCustomizationPost() {
 
       <H2>SuiteCommerce extensions</H2>
       <p>
-        An extension adds or changes what the site does. It can include JavaScript, SuiteScript, configuration JSON and other files. It uses the <a href={FRAMEWORK} className={linkClass}>Extensibility API</a>, which gives stable access to parts of the site, so the extension keeps working as the site is updated.
+        An extension adds or changes what the site does. It can include JavaScript, SuiteScript, configuration JSON and other files. It uses the <a href={FRAMEWORK} className={linkClass}>Extensibility API</a>, which gives stable access to parts of the site, so the extension keeps working as the site is updated. Our guide to <Link href="/blogs/suitecommerce-extensions" className={linkClass}>SuiteCommerce extensions</Link> explains how one is built, deployed and activated.
       </p>
       <p>
         Typical extensions add checkout rules, show extra information on product pages, connect to another system, or show live shipping rates, like our guide to <Link href="/blogs/shiphawk-live-rates-suitecommerce-checkout" className={linkClass}>ShipHawk rates in SuiteCommerce checkout</Link>. If an extension is active but nothing changes on the site, see <Link href="/blogs/suitecommerce-extension-not-showing" className={linkClass}>why a SuiteCommerce extension is not showing</Link>.

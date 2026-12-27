@@ -23,6 +23,15 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
+    slug: "suitecommerce-extensions",
+    title: "SuiteCommerce Extensions: How to Build and Deploy",
+    metaTitle: "SuiteCommerce Extensions: Build and Deploy | Mercurion",
+    description:
+      "What a SuiteCommerce extension is, when to use one instead of a theme, what is inside it, and how to build, deploy and activate it, from Oracle's docs.",
+    publishedAt: "2026-12-27",
+    shareImage: "/blog/suitecommerce-extensions-share.webp",
+  },
+  {
     slug: "suitecommerce-item-not-showing",
     title: "SuiteCommerce Item Not Showing on the Website: What to Check",
     metaTitle: "SuiteCommerce Item Not Showing on Website? | Mercurion",
