@@ -11,9 +11,9 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/netsuite-agency-partner";
-const PAGE_TITLE = "White-Label NetSuite Developers for Agencies | Mercurion";
+const PAGE_TITLE = "White-Label SuiteCommerce & SuiteScript Agency | Mercurion";
 const PAGE_DESCRIPTION =
-  "White-label SuiteCommerce and SuiteScript development for US NetSuite agencies. We work hourly, under your brand, on one project or as ongoing support.";
+  "White-label SuiteCommerce and SuiteScript agency for US NetSuite agencies. We build under your brand, hourly: one project, weekly hours or ongoing support.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -110,6 +110,22 @@ const engagementSteps = [
   },
 ];
 
+const handover = [
+  "Code goes into your repository or your client's NetSuite account, not ours.",
+  "Every change is tested in the sandbox before it goes to production.",
+  "You get notes on what changed and how to test it, so your team can support it later.",
+  "Your agency stays the point of contact. We speak to your client only if you want us to.",
+];
+
+const agencyGuides = [
+  { href: "/blogs/netsuite-error-codes", label: "NetSuite error codes: what each one means" },
+  { href: "/blogs/find-scripts-not-on-suitescript-2-1", label: "Find scripts that are not on SuiteScript 2.1" },
+  { href: "/blogs/netsuite-sss-usage-limit-exceeded", label: "SSS_USAGE_LIMIT_EXCEEDED: how to fix it" },
+  { href: "/blogs/suitecommerce-advanced-upgrade", label: "SuiteCommerce Advanced upgrade and migration" },
+  { href: "/blogs/suitecommerce-gulp-deploy-errors", label: "SuiteCommerce gulp deploy errors" },
+  { href: "/blogs/suitecommerce-extension-not-showing", label: "SuiteCommerce extension not showing" },
+];
+
 const relatedWork = [
   {
     industry: "Global Logistics & Freight",
@@ -132,6 +148,16 @@ const relatedWork = [
 ];
 
 const faqs = [
+  {
+    question: "What is a white-label SuiteScript agency?",
+    answer:
+      "A team that writes SuiteScript for another NetSuite partner. Your agency sells the project and manages the client, and we build the scripts under your brand.",
+  },
+  {
+    question: "Will our client know you are involved?",
+    answer:
+      "Only if you want them to. Your agency stays the point of contact, and we speak to the client only when you ask us to.",
+  },
   {
     question: "Do you work white label?",
     answer: "Yes. We do the development under your agency's brand.",
@@ -245,6 +271,20 @@ export default function NetSuiteAgencyPartnerPage() {
             <div className="pt-1">
               <ContactCtaLinks location="agency_partner_hero" />
             </div>
+          </div>
+        </section>
+
+        <section className="bg-white pt-16 md:pt-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-4">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              What is a white-label SuiteCommerce and SuiteScript agency?
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              <strong>Short answer:</strong> it is a development team that works behind a NetSuite partner. Your agency wins the project and owns the client relationship. We write the SuiteCommerce extensions, themes and SuiteScript, test them in the sandbox and hand them back under your brand. You pay by the hour, only for the work you send.
+            </p>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              It suits agencies that sell NetSuite work but do not have a SuiteCommerce or SuiteScript developer free for every project.
+            </p>
           </div>
         </section>
 
@@ -399,6 +439,30 @@ export default function NetSuiteAgencyPartnerPage() {
           </div>
         </section>
 
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              How we hand the work back
+            </h2>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {handover.map((item) => (
+                <li
+                  key={item}
+                  className="border border-[#D5E5E3] rounded-xl p-6 bg-white flex items-start gap-3"
+                >
+                  <Check
+                    className="w-5 h-5 shrink-0 mt-1 text-[#0F766E]"
+                    aria-hidden="true"
+                  />
+                  <span className="text-[17px] font-medium text-[#12201F] leading-relaxed">
+                    {item}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="bg-[#EEF7F6] py-14 md:py-16">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-3">
             <h2 className="font-heading text-2xl md:text-[32px] font-bold leading-[1.2] text-[#12201F]">
@@ -446,13 +510,33 @@ export default function NetSuiteAgencyPartnerPage() {
           </div>
         </section>
 
-        <section className="bg-white py-16 md:py-20 border-b border-[#EEF7F6]">
+        <section className="bg-white py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-5">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              Guides your team can use
+            </h2>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              Free to share with your developers or your client. They show how we approach common SuiteCommerce and SuiteScript problems.
+            </p>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 max-w-[900px]">
+              {agencyGuides.map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors">
+                    <span className="min-h-11 inline-flex items-center">{g.label}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="bg-[#F5F8F8] py-16 md:py-20 border-b border-[#EEF7F6]">
           <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
             <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
               Related services
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <article className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
+              <article className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
                 <div>
                   <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
                     SuiteScript 2.1 Migration Services
@@ -471,7 +555,7 @@ export default function NetSuiteAgencyPartnerPage() {
                 </div>
               </article>
 
-              <article className="bg-[#F5F8F8] rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
+              <article className="bg-white rounded-xl border border-[#D5E5E3] p-7 flex flex-col justify-between gap-4">
                 <div>
                   <h3 className="font-heading text-[21px] font-bold text-[#12201F] mb-2">
                     SuiteCommerce Development
