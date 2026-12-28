@@ -49,6 +49,11 @@ const INDEXABLE_ROUTES: SitemapRoute[] = [
     priority: 0.8,
   },
   {
+    path: "/services/shopify-netsuite-integration",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     path: "/netsuite-consultant",
     changeFrequency: "monthly",
     priority: 0.8,

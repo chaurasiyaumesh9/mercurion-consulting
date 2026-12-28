@@ -59,8 +59,8 @@ export default function ShopifyRefundNotSyncingPost() {
       ctaText="We follow a failed refund from Shopify to NetSuite, fix the setting, mapping or script behind it, and help you clear the ones that are stuck."
       ctaButton="Send us the error"
       service={{
-        href: "/services/celigo-netsuite-integration",
-        label: "Celigo integration services",
+        href: "/services/shopify-netsuite-integration",
+        label: "Shopify NetSuite integration services",
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">

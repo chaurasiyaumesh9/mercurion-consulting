@@ -58,8 +58,8 @@ export default function NetsuiteItemGroupWrongPricesPost() {
       ctaText="We check the flow, the item group fields and the scripts behind them, find the orders that are wrong, and fix the custom logic that caused it."
       ctaButton="Tell us what you see"
       service={{
-        href: "/services/celigo-netsuite-integration",
-        label: "Celigo integration services",
+        href: "/services/shopify-netsuite-integration",
+        label: "Shopify NetSuite integration services",
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">

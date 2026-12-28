@@ -270,6 +270,16 @@ export default function NetSuiteIntegrationsPage() {
                 </li>
               ))}
             </ul>
+            <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
+              Selling on Shopify? See our{" "}
+              <Link
+                href="/services/shopify-netsuite-integration"
+                className="font-bold text-[#0F766E] underline underline-offset-4 hover:text-[#0F3D3E] transition-colors"
+              >
+                Shopify NetSuite integration services
+              </Link>
+              .
+            </p>
           </div>
         </section>
 
