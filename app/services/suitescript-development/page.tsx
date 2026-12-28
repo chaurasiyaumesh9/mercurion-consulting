@@ -11,9 +11,9 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitescript-development";
-const PAGE_TITLE = "SuiteScript Development Services | Mercurion";
+const PAGE_TITLE = "SuiteScript Development Agency & Services | Mercurion";
 const PAGE_DESCRIPTION =
-  "SuiteScript development for US NetSuite users and agencies: new scripts, fixes for slow or failing scripts, Suitelets and RESTlets. India-based, billed hourly.";
+  "SuiteScript development agency for US NetSuite users and partners: new scripts, fixes for slow or failing scripts, Suitelets and RESTlets. Billed hourly.";
 
 const IMAGE = {
   url: "https://mercurionconsulting.com/og-image.webp",
@@ -119,6 +119,11 @@ const processSteps = [
 
 const faqs = [
   {
+    question: "What does a SuiteScript development agency do?",
+    answer:
+      "It writes, fixes and maintains the custom code that runs inside NetSuite: user event, client, scheduled and Map/Reduce scripts, Suitelets and RESTlets. A good one also tests in a sandbox, hands over the code and explains what changed.",
+  },
+  {
     question: "Do you write scripts in SuiteScript 2.1?",
     answer:
       "Yes. New scripts are written in SuiteScript 2.1. We also maintain older 1.0 and 2.0 scripts and can migrate them.",
@@ -188,7 +193,7 @@ function ContactCtaLinks({ location }: { location: string }) {
 
 export default function SuiteScriptDevelopmentPage() {
   const serviceSchema = getOrganizationServiceSchema(
-    "SuiteScript Development Services",
+    "SuiteScript Development Agency and Services",
     PAGE_DESCRIPTION,
     PAGE_URL,
     "SuiteScript Development",
@@ -215,7 +220,7 @@ export default function SuiteScriptDevelopmentPage() {
               SuiteScript 2.1 · Suitelets · RESTlets · Map/Reduce
             </p>
             <h1 className="max-w-[900px] font-heading text-3xl sm:text-4xl md:text-[48px] font-bold leading-[1.15] tracking-tight text-white">
-              SuiteScript Development Services
+              SuiteScript Development Agency and Services
             </h1>
             <p className="max-w-[760px] text-lg md:text-[20px] leading-relaxed text-[#E2F3F1]">
               We write new SuiteScript, and we fix scripts that are slow, fail or no longer match how your business works. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of NetSuite experience and works on every project himself.
@@ -223,6 +228,41 @@ export default function SuiteScriptDevelopmentPage() {
             <div className="pt-1">
               <ContactCtaLinks location="service_suitescript_dev_hero" />
             </div>
+          </div>
+        </section>
+
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              What does a SuiteScript development agency do?
+            </h2>
+            <p className="bg-white border border-[#D5E5E3] rounded-xl p-6 text-[17px] md:text-[18px] text-[#12201F] leading-relaxed">
+              <strong>Short answer:</strong> a SuiteScript development agency writes, fixes and maintains the custom code that runs inside NetSuite: scripts that react when a record is saved, scheduled and Map/Reduce jobs, Suitelet pages and RESTlet endpoints for other systems. You get the work done without hiring an in-house NetSuite developer.
+            </p>
+            <p className="text-[17px] md:text-[18px] text-[#12201F] leading-relaxed">With us, every piece of work comes with:</p>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {[
+                "New code written in SuiteScript 2.1",
+                "Testing in your sandbox before anything reaches production",
+                "The code and short notes on what changed, handed over to you",
+                "One person you talk to: Umesh, who also writes the code",
+              ].map((item) => (
+                <li
+                  key={item}
+                  className="border border-[#D5E5E3] rounded-xl p-5 bg-white flex items-start gap-3"
+                >
+                  <Check className="w-5 h-5 shrink-0 mt-1 text-[#0F766E]" aria-hidden="true" />
+                  <span className="text-[17px] font-medium text-[#12201F] leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-[17px] md:text-[18px] text-[#12201F] leading-relaxed">
+              Are you a NetSuite partner looking for extra SuiteScript hands? See our{" "}
+              <Link href="/netsuite-agency-partner" className="font-bold text-[#0F766E] underline hover:text-[#0F3D3E]">
+                white-label SuiteScript agency
+              </Link>{" "}
+              page.
+            </p>
           </div>
         </section>
 

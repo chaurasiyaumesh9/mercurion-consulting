@@ -11,9 +11,9 @@ import {
 
 const PAGE_URL =
   "https://mercurionconsulting.com/services/suitecommerce-support";
-const PAGE_TITLE = "SuiteCommerce Support Services & Bug Fixes | Mercurion";
+const PAGE_TITLE = "SuiteCommerce & SuiteCommerce Advanced Support | Mercurion";
 const PAGE_DESCRIPTION =
-  "SuiteCommerce support for stores that are broken, slow or left without a developer. We find the cause, fix it in a sandbox and release it safely.";
+  "Support for SuiteCommerce and SuiteCommerce Advanced stores that are broken, slow or left without a developer. We find the cause and fix it safely.";
 
 const IMAGE = {
   url: "https://mercurionconsulting.com/og-image.webp",
@@ -215,6 +215,11 @@ const relatedPosts = [
 
 const faqs = [
   {
+    question: "What does SuiteCommerce support include?",
+    answer:
+      "Fixing bugs and errors on the live store, checkout and payment problems, slow pages, extensions or themes that stopped working, problems after a SuiteCommerce Advanced upgrade, and small changes. Each fix is tested in a sandbox or on a development domain first.",
+  },
+  {
     question: "Can you work on a site another agency built?",
     answer:
       "Yes. We start by reading the existing code and settings, so we understand how the site was built before we change anything.",
@@ -289,7 +294,7 @@ function ContactCtaLinks({ location }: { location: string }) {
 
 export default function SuiteCommerceSupportPage() {
   const serviceSchema = getOrganizationServiceSchema(
-    "SuiteCommerce Support and Bug Fixes",
+    "SuiteCommerce and SuiteCommerce Advanced Support",
     PAGE_DESCRIPTION,
     PAGE_URL,
     "SuiteCommerce Support",
@@ -324,6 +329,20 @@ export default function SuiteCommerceSupportPage() {
             <div className="pt-1">
               <ContactCtaLinks location="service_suitecommerce_support_hero" />
             </div>
+          </div>
+        </section>
+
+        <section className="bg-[#F5F8F8] py-16 md:py-20">
+          <div className="max-w-[1120px] mx-auto px-6 flex flex-col gap-6">
+            <h2 className="font-heading text-3xl md:text-[36px] font-bold leading-[1.2] text-[#12201F]">
+              What does SuiteCommerce support include?
+            </h2>
+            <p className="bg-white border border-[#D5E5E3] rounded-xl p-6 text-[17px] md:text-[18px] text-[#12201F] leading-relaxed">
+              <strong>Short answer:</strong> SuiteCommerce support means a developer who keeps your NetSuite web store working: fixing bugs and errors, checkout and payment problems, slow pages, extensions and themes that stop working, and problems after a SuiteCommerce Advanced upgrade. NetSuite&apos;s own support covers the platform. Custom code on your store, and the help you need with it, comes from a developer.
+            </p>
+            <p className="text-[17px] md:text-[18px] text-[#12201F] leading-relaxed">
+              We support both SuiteCommerce and SuiteCommerce Advanced, for a single fix or ongoing help. Below are the problems we see most, how we fix them, and free guides you can check first.
+            </p>
           </div>
         </section>
 

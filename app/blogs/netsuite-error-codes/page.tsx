@@ -162,6 +162,9 @@ export default function NetSuiteErrorCodesPost() {
       <p>
         CSV imports have their own messages, such as invalid reference keys and file encoding problems. See our guide to <Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>. For integration flows, see <Link href="/blogs/celigo-netsuite-errors" className={linkClass}>common Celigo NetSuite errors</Link>, which covers how the same NetSuite errors look inside Celigo.
       </p>
+      <p>
+        If an error keeps coming back, or you would rather hand it over, our <Link href="/services/suitescript-development" className={linkClass}>SuiteScript development agency</Link> service fixes scripts like these, and our <Link href="/services/suitecommerce-support" className={linkClass}>SuiteCommerce support</Link> service covers errors on your web store.
+      </p>
     </ArticleLayout>
   );
 }
