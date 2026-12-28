@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-invalid-search",
+    title: "INVALID_SEARCH in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_SEARCH in NetSuite: Causes and Fixes | Mercurion",
+    description:
+      "INVALID_SEARCH means NetSuite could not find the saved search a script asked for. Check the customsearch ID, the account, and options.type for standalone types.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-invalid-search-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-type-arg",
+    title: "SSS_INVALID_TYPE_ARG in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_TYPE_ARG in NetSuite: Causes and Fixes",
+    description:
+      "SSS_INVALID_TYPE_ARG means a SuiteScript call got a value of the wrong type. Fix file.create with file.Type, and send runSuiteQL params as strings or numbers.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-sss-invalid-type-arg-share.webp",
+  },
+  {
+    slug: "netsuite-missing-reqd-fld",
+    title: "MISSING_REQD_FLD in NetSuite: Causes and Fixes",
+    metaTitle: "MISSING_REQD_FLD in NetSuite: Causes and Fixes | Mercurion",
+    description:
+      "MISSING_REQD_FLD means a NetSuite SOAP request left a mandatory field empty. Check the record, the custom form, mandatory custom fields and failed batch rows.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-missing-reqd-fld-share.webp",
+  },
+  {
     slug: "netsuite-error-codes",
     title: "NetSuite Error Codes: Common Errors and How to Fix Them",
     metaTitle: "NetSuite Error Codes: List of Common Errors | Mercurion",

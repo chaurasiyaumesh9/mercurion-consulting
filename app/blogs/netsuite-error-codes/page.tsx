@@ -22,6 +22,7 @@ const limitErrors: ErrorEntry[] = [
 ];
 
 const searchErrors: ErrorEntry[] = [
+  { code: "INVALID_SEARCH", slug: "netsuite-invalid-search", meaning: "NetSuite could not find the saved search the script asked for.", check: "The customsearch ID, and whether the search exists in this account." },
   { code: "SSS_SEARCH_TIMEOUT", slug: "netsuite-sss-search-timeout", meaning: "A search the script ran took too long.", check: "Add a date range and drop “contains” filters and unused columns." },
   { code: "SSS_INVALID_SRCH_COL", slug: "netsuite-sss-invalid-srch-col", meaning: "A search column is not valid for that search.", check: "The field ID, and whether the field needs a join." },
   { code: "SSS_INVALID_SRCH_COLUMN_JOIN", slug: "netsuite-sss-invalid-srch-column-join", meaning: "A column uses a join NetSuite does not recognise.", check: "The join ID in the Search Joins table of the Records Browser." },
@@ -32,6 +33,7 @@ const recordErrors: ErrorEntry[] = [
   { code: "INVALID_FLD_VALUE", slug: "netsuite-invalid-fld-value", meaning: "NetSuite would not accept the value for a field.", check: "The value type: dates as dates, amounts as numbers." },
   { code: "INVALID_KEY_OR_REF", slug: "netsuite-invalid-key-or-ref", meaning: "A reference field got a value NetSuite does not accept.", check: "That the internal ID exists in this account and the field allows it." },
   { code: "Please enter value(s) for", slug: "netsuite-please-enter-values-for", meaning: "Required fields are empty.", check: "The fields listed after the colon, including ones the UI fills in." },
+  { code: "MISSING_REQD_FLD", slug: "netsuite-missing-reqd-fld", meaning: "A SOAP request left a mandatory field empty.", check: "The field in the message, and the custom form the request uses." },
   { code: "DUP_ENTITY", slug: "netsuite-dup-entity", meaning: "The entity would duplicate one that already exists.", check: "An entity saved search on External ID." },
   { code: "RCRD_DSNT_EXIST", slug: "netsuite-rcrd-dsnt-exist", meaning: "No record with that ID for that record type.", check: "The type, whether it was deleted, and sandbox versus production." },
   { code: "SSS_RECORD_TYPE_MISMATCH", slug: "netsuite-sss-record-type-mismatch", meaning: "The record exists but is a different type.", check: "Load it with its real type, such as a search result’s recordType." },
@@ -43,6 +45,7 @@ const recordErrors: ErrorEntry[] = [
 ];
 
 const scriptErrors: ErrorEntry[] = [
+  { code: "SSS_INVALID_TYPE_ARG", slug: "netsuite-sss-invalid-type-arg", meaning: "A SuiteScript call got a value of the wrong type.", check: "file.Type for file.create, and strings or numbers for SuiteQL params." },
   { code: "SSS_MISSING_REQD_ARGUMENT", slug: "netsuite-sss-missing-reqd-argument", meaning: "A SuiteScript call was made without a value it needs.", check: "The argument named at the end of the message, and empty variables." },
   { code: "SSS_INVALID_SUBLIST_OPERATION", slug: "netsuite-sss-invalid-sublist-operation", meaning: "The script used a sublist line that does not exist, or a sublist that does not allow it.", check: "The line number against getLineCount; lines start at 0." },
   { code: "INSUFFICIENT_PERMISSION", slug: "netsuite-insufficient-permission", meaning: "The role the script runs with is not allowed to do this.", check: "Which role runs the script, then the permission named in the message." },
