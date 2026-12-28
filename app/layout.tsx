@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Script from "next/script";
 import { LeadSourceTracker } from "./components/analytics/LeadSourceTracker";
+import { CtaClickTracker } from "./components/analytics/CtaClickTracker";
 import { BackToTop } from "./components/ui/BackToTop";
 import { WhatsAppButton } from "@/app/components/ui/WhatsAppButton";
 import { Analytics } from '@vercel/analytics/react';
@@ -147,6 +148,7 @@ export default function RootLayout({
         <BackToTop />
         <WhatsAppButton />
         <LeadSourceTracker />
+        <CtaClickTracker />
         <Analytics />
         <SpeedInsights />
       </body>
