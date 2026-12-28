@@ -37,6 +37,8 @@ const recordErrors: ErrorEntry[] = [
   { code: "SSS_RECORD_TYPE_MISMATCH", slug: "netsuite-sss-record-type-mismatch", meaning: "The record exists but is a different type.", check: "Load it with its real type, such as a search result’s recordType." },
   { code: "INVALID_RCRD_TYPE", slug: "netsuite-invalid-rcrd-type", meaning: "NetSuite did not accept the record type.", check: "The record.Type enum, custom record IDs, and turned-off features." },
   { code: "RCRD_HAS_BEEN_CHANGED", slug: "netsuite-rcrd-has-been-changed", meaning: "Someone else saved the record after the script loaded it.", check: "Use submitFields, or reload the record and try again." },
+  { code: "INVALID_RCRD_INITIALIZE", slug: "netsuite-invalid-rcrd-initialize", meaning: "A default value used to create the record was not accepted.", check: "That the field is a supported default, and the internal ID is valid." },
+  { code: "CANT_MODIFY_SUB", slug: "netsuite-cant-modify-sub", meaning: "The entity has transactions, so its subsidiary cannot change.", check: "Add a secondary subsidiary instead, or stop imports sending it." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
 ];
 
@@ -53,6 +55,7 @@ const loginErrors: ErrorEntry[] = [
   { code: "INVALID_LOGIN_ATTEMPT", slug: "netsuite-invalid-login-attempt", meaning: "NetSuite refused the login on that request.", check: "The Detail column in the Login Audit Trail." },
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
   { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },
+  { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
 ];

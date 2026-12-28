@@ -23,6 +23,33 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
+    slug: "netsuite-cant-modify-sub",
+    title: "CANT_MODIFY_SUB in NetSuite: Why You Cannot Change It",
+    metaTitle: "CANT_MODIFY_SUB in NetSuite: What to Do | Mercurion",
+    description:
+      "CANT_MODIFY_SUB means a NetSuite customer or vendor with transactions cannot change subsidiary. What you can do instead, and how to fix imports.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-cant-modify-sub-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-url",
+    title: "SSS_INVALID_URL in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_URL in NetSuite: Causes and Fixes | Mercurion",
+    description:
+      "SSS_INVALID_URL means a NetSuite https call got an incomplete URL. Use the full address, url.resolveScript for Suitelets, and encode special characters.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-sss-invalid-url-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-rcrd-initialize",
+    title: "INVALID_RCRD_INITIALIZE in NetSuite: How to Fix It",
+    metaTitle: "INVALID_RCRD_INITIALIZE in NetSuite: Fix | Mercurion",
+    description:
+      "INVALID_RCRD_INITIALIZE means a default value in record.create, copy or transform was not accepted. What defaultValues takes and how to find the bad one.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-invalid-rcrd-initialize-share.webp",
+  },
+  {
     slug: "netsuite-ws-concur-session-disallwd",
     title: "WS_CONCUR_SESSION_DISALLWD in NetSuite: Causes and Fixes",
     metaTitle: "WS_CONCUR_SESSION_DISALLWD in NetSuite: Fixes | Mercurion",
