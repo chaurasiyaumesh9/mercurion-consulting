@@ -44,12 +44,15 @@ const scriptErrors: ErrorEntry[] = [
   { code: "SSS_MISSING_REQD_ARGUMENT", slug: "netsuite-sss-missing-reqd-argument", meaning: "A SuiteScript call was made without a value it needs.", check: "The argument named at the end of the message, and empty variables." },
   { code: "SSS_INVALID_SUBLIST_OPERATION", slug: "netsuite-sss-invalid-sublist-operation", meaning: "The script used a sublist line that does not exist, or a sublist that does not allow it.", check: "The line number against getLineCount; lines start at 0." },
   { code: "INSUFFICIENT_PERMISSION", slug: "netsuite-insufficient-permission", meaning: "The role the script runs with is not allowed to do this.", check: "Which role runs the script, then the permission named in the message." },
+  { code: "SSS_INVALID_FORM_ELEMENT_NAME", slug: "netsuite-sss-invalid-form-element-name", meaning: "A field or sublist was added with an ID NetSuite will not accept.", check: "The custpage prefix, lowercase, and no spaces or symbols." },
+  { code: "SSS_STACK_FRAME_DEPTH_EXCEEDED", slug: "netsuite-sss-stack-frame-depth-exceeded", meaning: "Functions called each other until the call stack ran out.", check: "Recursion with no exit, and fieldChanged loops." },
   { code: "UNEXPECTED_ERROR", slug: "netsuite-unexpected-error", meaning: "NetSuite’s catch-all error; the message names no cause.", check: "Save the Error ID and check scripts on the record." },
 ];
 
 const loginErrors: ErrorEntry[] = [
   { code: "INVALID_LOGIN_ATTEMPT", slug: "netsuite-invalid-login-attempt", meaning: "NetSuite refused the login on that request.", check: "The Detail column in the Login Audit Trail." },
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
+  { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
 ];

@@ -23,6 +23,33 @@ export const blogPosts: BlogPost[] = [
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
+    slug: "netsuite-ws-concur-session-disallwd",
+    title: "WS_CONCUR_SESSION_DISALLWD in NetSuite: Causes and Fixes",
+    metaTitle: "WS_CONCUR_SESSION_DISALLWD in NetSuite: Fixes | Mercurion",
+    description:
+      "WS_CONCUR_SESSION_DISALLWD means NetSuite rejected a SOAP request because the login was busy. Why it happens, how to retry, and the lasting fix.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-ws-concur-session-disallwd-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-form-element-name",
+    title: "SSS_INVALID_FORM_ELEMENT_NAME in NetSuite: How to Fix It",
+    metaTitle: "SSS_INVALID_FORM_ELEMENT_NAME: How to Fix It | Mercurion",
+    description:
+      "SSS_INVALID_FORM_ELEMENT_NAME means a field or sublist ID is not valid. The custpage rules, IDs that work and fail, and how to fix the script.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-sss-invalid-form-element-name-share.webp",
+  },
+  {
+    slug: "netsuite-sss-stack-frame-depth-exceeded",
+    title: "SSS_STACK_FRAME_DEPTH_EXCEEDED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_STACK_FRAME_DEPTH_EXCEEDED: Fixes | Mercurion",
+    description:
+      "SSS_STACK_FRAME_DEPTH_EXCEEDED means a NetSuite script hit the call stack limit. Find the recursive loop, fix fieldChanged loops and deep recursion.",
+    publishedAt: "2026-12-28",
+    shareImage: "/blog/netsuite-sss-stack-frame-depth-exceeded-share.webp",
+  },
+  {
     slug: "common-suitecommerce-mistakes",
     title: "10 Common SuiteCommerce Mistakes and How to Fix Them",
     metaTitle: "10 Common SuiteCommerce Mistakes (and Fixes) | Mercurion",
