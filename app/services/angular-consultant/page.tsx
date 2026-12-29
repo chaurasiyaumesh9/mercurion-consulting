@@ -348,6 +348,9 @@ export default function AngularConsultantPage() {
               <Link href="/services/netsuite-integrations" className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors">
                 Explore NetSuite integrations
               </Link>
+              <Link href="/blogs/suitecommerce-angular-hybrid-frontend" className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors">
+                Angular on SuiteCommerce: hybrid frontend guide
+              </Link>
             </div>
           </div>
         </section>

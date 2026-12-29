@@ -43,6 +43,7 @@ const topics = [
     intro: "Store setup, customization, upgrades, checkout and performance.",
     service: { href: "/services/suitecommerce-development", label: "SuiteCommerce development services" },
     slugs: [
+      "suitecommerce-angular-hybrid-frontend",
       "common-suitecommerce-mistakes",
       "suitecommerce-theme-development",
       "suitecommerce-extensions",
@@ -162,7 +163,7 @@ const topics = [
     name: "Angular",
     intro: "Upgrading and maintaining Angular applications.",
     service: { href: "/services/angular-consultant", label: "Angular consulting services" },
-    slugs: ["angular-20-to-22-upgrade"],
+    slugs: ["suitecommerce-angular-hybrid-frontend", "angular-20-to-22-upgrade"],
   },
 ];
 

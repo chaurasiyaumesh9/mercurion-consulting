@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-angular-hybrid-frontend",
+    title: "SuiteCommerce with Angular: A Hybrid Frontend Guide",
+    metaTitle: "SuiteCommerce Angular Hybrid Frontend Guide | Mercurion",
+    description:
+      "Modernize SuiteCommerce Advanced with Angular, React or Vue without replatforming: an SSP shell, NetSuite APIs, routing, trade-offs and SEO.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/suitecommerce-angular-hybrid-frontend-share.webp",
+  },
+  {
     slug: "netsuite-invalid-initialize-ref",
     title: "INVALID_INITIALIZE_REF in NetSuite: Causes and Fixes",
     metaTitle: "INVALID_INITIALIZE_REF in NetSuite: How to Fix It",
