@@ -158,6 +158,7 @@ export default function UsageLimitPost() {
       <H2>Step 1: find where the units go</H2>
       <p>
         Log the remaining units before and after each block of work. The check itself costs nothing.
+        To estimate the total before you run the script, use our <Link href="/blogs/suitescript-governance-calculator" className={linkClass}>SuiteScript governance calculator</Link>.
       </p>
       <pre className={codeClass} tabIndex={0} aria-label="Code to log remaining usage units">
         <code>{logCode}</code>

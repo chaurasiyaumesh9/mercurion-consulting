@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-governance-calculator",
+    title: "SuiteScript Governance Calculator: Usage Units by API and Script Type",
+    metaTitle: "SuiteScript Governance Calculator | Mercurion",
+    description:
+      "Free SuiteScript governance calculator: add up usage units for your API calls with Oracle's costs, check the script type limit and see how many records fit.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/suitescript-governance-calculator-share.webp",
+  },
+  {
     slug: "suitescript-1-0-to-2-1-api-map",
     title: "SuiteScript 1.0 to 2.1 API Map: Search Every nlapi and nlobj Call",
     metaTitle: "SuiteScript 1.0 to 2.1 API Map: Search Tool | Mercurion",
