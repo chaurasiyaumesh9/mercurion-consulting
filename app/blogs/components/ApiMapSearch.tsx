@@ -75,7 +75,7 @@ export function ApiMapSearch() {
 
       {results.length > 0 && (
         <ul
-          className="max-h-[70vh] overflow-y-auto rounded-xl border border-[#E1EEEC] bg-[#F7FBFA] px-4 divide-y divide-[#E1EEEC]"
+          className="relative max-h-[70vh] overflow-y-auto rounded-xl border border-[#E1EEEC] bg-[#F7FBFA] px-4 divide-y divide-[#E1EEEC]"
           aria-label="SuiteScript 1.0 to 2.1 API map results"
           tabIndex={0}
         >
