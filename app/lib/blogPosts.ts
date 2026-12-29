@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-invalid-initialize-ref",
+    title: "INVALID_INITIALIZE_REF in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_INITIALIZE_REF in NetSuite: How to Fix It",
+    description:
+      "INVALID_INITIALIZE_REF means NetSuite would not create a record from its source, such as an invoice from a billed or closed order. See the checks and fixes.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-invalid-initialize-ref-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-rcrd-transfrm",
+    title: "INVALID_RCRD_TRANSFRM in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_RCRD_TRANSFRM in NetSuite: How to Fix It",
+    description:
+      "INVALID_RCRD_TRANSFRM means a NetSuite record.transform is not allowed or has a bad default value. Check the supported pairs and set fields after the transform.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-invalid-rcrd-transfrm-share.webp",
+  },
+  {
     slug: "netsuite-sss-invalid-api-usage",
     title: "SSS_INVALID_API_USAGE in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INVALID_API_USAGE in NetSuite: How to Fix It",

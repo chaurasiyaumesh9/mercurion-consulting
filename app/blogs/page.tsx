@@ -85,6 +85,8 @@ const topics = [
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-error-codes",
       "netsuite-csv-import-errors",
+      "netsuite-invalid-initialize-ref",
+      "netsuite-invalid-rcrd-transfrm",
       "netsuite-sss-invalid-api-usage",
       "netsuite-wrong-parameter-type",
       "netsuite-sss-invalid-scriptlet-id",

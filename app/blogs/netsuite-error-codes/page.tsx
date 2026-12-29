@@ -39,6 +39,8 @@ const recordErrors: ErrorEntry[] = [
   { code: "SSS_RECORD_TYPE_MISMATCH", slug: "netsuite-sss-record-type-mismatch", meaning: "The record exists but is a different type.", check: "Load it with its real type, such as a search result’s recordType." },
   { code: "INVALID_RCRD_TYPE", slug: "netsuite-invalid-rcrd-type", meaning: "NetSuite did not accept the record type.", check: "The record.Type enum, custom record IDs, and turned-off features." },
   { code: "RCRD_HAS_BEEN_CHANGED", slug: "netsuite-rcrd-has-been-changed", meaning: "Someone else saved the record after the script loaded it.", check: "Use submitFields, or reload the record and try again." },
+  { code: "INVALID_INITIALIZE_REF", slug: "netsuite-invalid-initialize-ref", meaning: "The source record cannot be used, such as an order already billed or closed.", check: "The source ID, its type and its status." },
+  { code: "INVALID_RCRD_TRANSFRM", slug: "netsuite-invalid-rcrd-transfrm", meaning: "The record.transform pair or a default value is not allowed.", check: "Oracle’s Supported Transformation Types table, then defaultValues." },
   { code: "INVALID_RCRD_INITIALIZE", slug: "netsuite-invalid-rcrd-initialize", meaning: "A default value used to create the record was not accepted.", check: "That the field is a supported default, and the internal ID is valid." },
   { code: "CANT_MODIFY_SUB", slug: "netsuite-cant-modify-sub", meaning: "The entity has transactions, so its subsidiary cannot change.", check: "Add a secondary subsidiary instead, or stop imports sending it." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
