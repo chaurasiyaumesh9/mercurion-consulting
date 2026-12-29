@@ -22,9 +22,9 @@ export const scriptTypes = [
 ];
 
 const recordTypes = [
-  { id: 0, label: "Standard transaction (sales order, invoice)" },
-  { id: 1, label: "Custom record" },
-  { id: 2, label: "Other standard record (customer, item)" },
+  { id: 0, label: "Transaction record", hint: "For example sales order or invoice." },
+  { id: 1, label: "Custom record", hint: "Any custom record type." },
+  { id: 2, label: "Other standard record", hint: "For example customer or item." },
 ];
 
 const modules = Array.from(new Set(govApis.map((api) => api.mod))).sort();
@@ -54,6 +54,7 @@ function ApiRows({
   setRows,
   recordType,
   nextKey,
+  subtotal,
 }: {
   title: string;
   hint: string;
@@ -61,21 +62,25 @@ function ApiRows({
   setRows: (rows: Row[]) => void;
   recordType: number;
   nextKey: () => number;
+  subtotal: string;
 }) {
   const baseId = useId();
   return (
     <fieldset className="space-y-3">
       <legend className="font-heading text-xl font-bold text-[#12201F]">{title}</legend>
-      <p className="text-[15px] text-[#3D4F4D]">{hint}</p>
+      <p className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-[15px] text-[#3D4F4D]">
+        <span>{hint}</span>
+        <span className="font-bold text-[#12201F]">{subtotal}</span>
+      </p>
       {rows.map((row, index) => {
         const api = byId.get(row.apiId);
         const each = unitsFor(api, recordType);
         return (
           <div
             key={row.key}
-            className="grid gap-2 rounded-xl border border-[#E1EEEC] bg-[#F7FBFA] p-3 md:grid-cols-[1fr_110px_auto] md:items-end"
+            className="grid grid-cols-[96px_minmax(0,1fr)] items-end gap-3 rounded-xl border border-[#E1EEEC] bg-[#F7FBFA] p-3 md:grid-cols-[minmax(0,1fr)_100px_190px]"
           >
-            <div className="space-y-1">
+            <div className="col-span-2 space-y-1 md:col-span-1">
               <label htmlFor={`${baseId}-api-${row.key}`} className="block text-[15px] font-bold text-[#12201F]">
                 API call {index + 1}
               </label>
@@ -116,20 +121,23 @@ function ApiRows({
                 className={`${fieldClass} w-full`}
               />
             </div>
-            <div className="flex items-center justify-between gap-3 md:justify-end">
-              <span className="text-[15px] text-[#3D4F4D]">
-                {each} × {row.calls} = <strong className="text-[#12201F]">{(each * row.calls).toLocaleString("en-US")}</strong>
+            <div className="flex min-h-[48px] items-center justify-between gap-2">
+              <span className="whitespace-nowrap text-[15px] leading-tight text-[#3D4F4D]">
+                <span className="block text-[13px]">
+                  {each} × {row.calls}
+                </span>
+                <strong className="text-[17px] text-[#12201F]">{(each * row.calls).toLocaleString("en-US")} units</strong>
               </span>
               <button
                 type="button"
                 onClick={() => setRows(rows.filter((r) => r.key !== row.key))}
-                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl text-[#9A3412] underline underline-offset-4"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[#E8B4A4] bg-white px-3 text-[14px] font-bold text-[#9A3412] hover:bg-[#FDECE7]"
                 aria-label={`Remove API call ${index + 1}`}
               >
                 Remove
               </button>
             </div>
-            {api?.n && <p className="text-[14px] text-[#3D4F4D] md:col-span-3">Oracle: {api.n}.</p>}
+            {api?.n && <p className="text-[14px] text-[#3D4F4D] col-span-2 md:col-span-3">Oracle: {api.n}.</p>}
           </div>
         );
       })}
@@ -180,7 +188,7 @@ export function GovernanceCalculator() {
 
   return (
     <div className="rounded-2xl border border-[#D5E7E4] bg-white p-4 md:p-6 space-y-6">
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.2fr)_minmax(0,0.8fr)]">
         <div className="space-y-1">
           <label htmlFor={scriptId} className="block font-bold text-[#12201F]">
             Script type
@@ -188,14 +196,15 @@ export function GovernanceCalculator() {
           <select id={scriptId} value={scriptType} onChange={(e) => setScriptType(e.target.value)} className={`${fieldClass} w-full`}>
             {scriptTypes.map((s) => (
               <option key={s.id} value={s.id}>
-                {s.label} ({fmt(s.limit)})
+                {s.label}
               </option>
             ))}
           </select>
+          <p className="text-[14px] text-[#3D4F4D]">Limit: {fmt(result.limit)} units</p>
         </div>
         <div className="space-y-1">
           <label htmlFor={recordId} className="block font-bold text-[#12201F]">
-            Record type the script works on
+            Record type
           </label>
           <select id={recordId} value={recordType} onChange={(e) => setRecordType(Number(e.target.value))} className={`${fieldClass} w-full`}>
             {recordTypes.map((r) => (
@@ -204,10 +213,11 @@ export function GovernanceCalculator() {
               </option>
             ))}
           </select>
+          <p className="text-[14px] text-[#3D4F4D]">{recordTypes[recordType].hint}</p>
         </div>
         <div className="space-y-1">
           <label htmlFor={countId} className="block font-bold text-[#12201F]">
-            Records processed in one run
+            Records per run
           </label>
           <input
             id={countId}
@@ -228,6 +238,7 @@ export function GovernanceCalculator() {
         setRows={setOnceRows}
         recordType={recordType}
         nextKey={nextKey}
+        subtotal={`Subtotal: ${fmt(result.once)} units`}
       />
       <ApiRows
         title="Calls made for each record"
@@ -236,6 +247,7 @@ export function GovernanceCalculator() {
         setRows={setEachRows}
         recordType={recordType}
         nextKey={nextKey}
+        subtotal={`${fmt(result.perRecord)} units a record`}
       />
 
       <div
@@ -245,6 +257,12 @@ export function GovernanceCalculator() {
         <p className="font-heading text-2xl font-bold text-[#12201F]">
           {fmt(result.total)} of {fmt(result.limit)} units ({result.percent}%)
         </p>
+        <div className="h-3 w-full overflow-hidden rounded-full bg-white" aria-hidden="true">
+          <div
+            className={`h-full rounded-full ${over ? "bg-[#C2410C]" : "bg-[#0D9488]"}`}
+            style={{ width: `${Math.min(100, result.percent)}%` }}
+          />
+        </div>
         <p className={`font-bold ${over ? "text-[#9A3412]" : "text-[#0F5F58]"}`}>
           {over
             ? "Over the limit: this run would fail with SSS_USAGE_LIMIT_EXCEEDED."
