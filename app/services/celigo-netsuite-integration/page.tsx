@@ -318,10 +318,10 @@ export default function CeligoNetSuiteIntegrationPage() {
                 WooCommerce and NetSuite data needed to stay dependable across connected commerce operations. We implemented WooCommerce–NetSuite data synchronization through Celigo iPaaS.
               </p>
               <Link
-                href="/blogs/celigo-woocommerce-netsuite-integration"
+                href="/services/woocommerce-netsuite-integration"
                 className="self-start min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
               >
-                Read the WooCommerce and Celigo guide
+                See WooCommerce NetSuite integration
               </Link>
             </article>
           </div>

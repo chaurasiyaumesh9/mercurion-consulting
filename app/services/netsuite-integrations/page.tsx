@@ -127,8 +127,8 @@ const relatedWork = [
     title: "WooCommerce and NetSuite data sync",
     summary:
       "WooCommerce and NetSuite data needed to stay dependable across connected commerce operations. We implemented WooCommerce–NetSuite data synchronization through Celigo iPaaS.",
-    href: "/services/celigo-netsuite-integration",
-    linkLabel: "See Celigo integration services",
+    href: "/services/woocommerce-netsuite-integration",
+    linkLabel: "See WooCommerce NetSuite integration",
   },
   {
     industry: "Customer Retention eCommerce",
@@ -271,14 +271,21 @@ export default function NetSuiteIntegrationsPage() {
               ))}
             </ul>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              Selling on Shopify? See our{" "}
+              Selling on Shopify or WooCommerce? See our{" "}
               <Link
                 href="/services/shopify-netsuite-integration"
                 className="font-bold text-[#0F766E] underline underline-offset-4 hover:text-[#0F3D3E] transition-colors"
               >
-                Shopify NetSuite integration services
-              </Link>
-              .
+                Shopify NetSuite integration
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/services/woocommerce-netsuite-integration"
+                className="font-bold text-[#0F766E] underline underline-offset-4 hover:text-[#0F3D3E] transition-colors"
+              >
+                WooCommerce NetSuite integration
+              </Link>{" "}
+              services.
             </p>
           </div>
         </section>

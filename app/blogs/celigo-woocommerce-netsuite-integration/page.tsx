@@ -127,8 +127,8 @@ export default function CeligoWooCommercePost() {
       ctaText="We build and fix Celigo flows between WooCommerce and NetSuite, including the mappings and the NetSuite side."
       ctaButton="Discuss your integration"
       service={{
-        href: "/services/celigo-netsuite-integration",
-        label: "Celigo integration services",
+        href: "/services/woocommerce-netsuite-integration",
+        label: "WooCommerce NetSuite integration services",
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
