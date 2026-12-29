@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-restlet-vs-rest-web-services",
+    title: "RESTlet vs REST Web Services in NetSuite: When to Use Each",
+    metaTitle: "NetSuite RESTlet vs REST Web Services | Mercurion",
+    description:
+      "RESTlet or SuiteTalk REST web services? Compare code, login, SuiteQL, limits and calls per flow, with Oracle's advice on which to use for integrations.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-restlet-vs-rest-web-services-share.webp",
+  },
+  {
     slug: "suitecommerce-vs-shopify-netsuite",
     title: "SuiteCommerce vs Shopify for NetSuite Brands",
     metaTitle: "SuiteCommerce vs Shopify for NetSuite | Mercurion",

@@ -157,6 +157,7 @@ const topics = [
       "netsuite-oauth-2-invalid-grant",
       "netsuite-tba-to-oauth-2",
       "netsuite-soap-to-rest-migration",
+      "netsuite-restlet-vs-rest-web-services",
     ],
   },
   {

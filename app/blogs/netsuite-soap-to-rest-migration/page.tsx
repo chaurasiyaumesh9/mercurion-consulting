@@ -206,7 +206,7 @@ export default function SoapToRestPost() {
         rows={options}
       />
       <p>
-        NetSuite says you should not expect REST to match SOAP completely, because some old SOAP features will not be added to REST. Where something is missing, it recommends RESTlets. For legacy tax, it suggests SuiteTax.
+        NetSuite says you should not expect REST to match SOAP completely, because some old SOAP features will not be added to REST. Where something is missing, it recommends RESTlets. For legacy tax, it suggests SuiteTax. Our guide to <Link href="/blogs/netsuite-restlet-vs-rest-web-services" className={linkClass}>RESTlet vs REST web services</Link> compares the two in detail.
       </p>
 
       <H2>Is SOAP better than REST for NetSuite?</H2>
