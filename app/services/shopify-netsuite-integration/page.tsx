@@ -320,7 +320,11 @@ export default function ShopifyNetSuiteIntegrationPage() {
               <Link href="/blogs/celigo-vs-netsuite-connector-shopify" className={linkClass}>
                 Celigo vs NetSuite Connector for Shopify
               </Link>{" "}
-              compares the two in detail.
+              compares the two in detail. Still choosing a platform? See{" "}
+              <Link href="/blogs/suitecommerce-vs-shopify-netsuite" className={linkClass}>
+                SuiteCommerce vs Shopify
+              </Link>
+              .
             </p>
           </div>
         </section>

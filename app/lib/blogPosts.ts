@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-vs-shopify-netsuite",
+    title: "SuiteCommerce vs Shopify for NetSuite Brands",
+    metaTitle: "SuiteCommerce vs Shopify for NetSuite | Mercurion",
+    description:
+      "SuiteCommerce or Shopify for a NetSuite business? Compare data sync, B2B, customization and stores, and when fixing the sync beats replatforming.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/suitecommerce-vs-shopify-netsuite-share.webp",
+  },
+  {
     slug: "suitecommerce-angular-hybrid-frontend",
     title: "SuiteCommerce with Angular: A Hybrid Frontend Guide",
     metaTitle: "SuiteCommerce Angular Hybrid Frontend Guide | Mercurion",

@@ -195,6 +195,7 @@ const guides = [
   { href: "/blogs/hire-suitecommerce-developer", label: "How to hire a SuiteCommerce developer", text: "What to check and what to ask before you hire." },
   { href: "/blogs/common-suitecommerce-mistakes", label: "Common SuiteCommerce mistakes", text: "Ten mistakes we see on SuiteCommerce stores, what they cause and how to fix them." },
   { href: "/blogs/suitecommerce-angular-hybrid-frontend", label: "SuiteCommerce with Angular", text: "A hybrid frontend: Angular, React or Vue on SuiteCommerce, with NetSuite as the backend." },
+  { href: "/blogs/suitecommerce-vs-shopify-netsuite", label: "SuiteCommerce vs Shopify", text: "Which store platform fits a NetSuite business, and when fixing the sync beats replatforming." },
   { href: "/blogs/suitecommerce-theme-development", label: "SuiteCommerce theme development", text: "How a theme is built from the Base Theme, deployed and activated." },
   { href: "/blogs/suitecommerce-extensions", label: "SuiteCommerce extensions", text: "What is inside an extension, and how to build, deploy and activate one." },
   { href: "/blogs/suitecommerce-item-not-showing", label: "Item not showing on the website", text: "The item, category, stock and search index checks, in order." },
