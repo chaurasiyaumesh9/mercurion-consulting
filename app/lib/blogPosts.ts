@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "celigo-vs-netsuite-connector-shopify",
+    title: "Celigo vs NetSuite Connector for Shopify: How to Choose",
+    metaTitle: "Celigo vs NetSuite Connector for Shopify | Mercurion",
+    description:
+      "Celigo or NetSuite Connector for Shopify and NetSuite? Compare flows, refunds, stores and custom logic, with Oracle's documented limits and how to switch.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/celigo-vs-netsuite-connector-shopify-share.webp",
+  },
+  {
     slug: "netsuite-invalid-search",
     title: "INVALID_SEARCH in NetSuite: Causes and Fixes",
     metaTitle: "INVALID_SEARCH in NetSuite: Causes and Fixes | Mercurion",

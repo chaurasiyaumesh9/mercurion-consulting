@@ -127,6 +127,7 @@ const topics = [
     intro: "Celigo errors, and connecting Shopify, WooCommerce and Stripe to NetSuite.",
     service: { href: "/services/netsuite-integrations", label: "NetSuite integration services" },
     slugs: [
+      "celigo-vs-netsuite-connector-shopify",
       "shopify-refund-not-syncing-netsuite",
       "netsuite-item-group-wrong-prices",
       "stripe-netsuite-integration",

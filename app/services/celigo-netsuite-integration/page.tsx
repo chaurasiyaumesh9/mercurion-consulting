@@ -267,7 +267,14 @@ export default function CeligoNetSuiteIntegrationPage() {
               </table>
             </div>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              If you already pay for Celigo, start there. We only suggest custom code when it is clearly simpler to build and run.
+              If you already pay for Celigo, start there. We only suggest custom code when it is clearly simpler to build and run. On Shopify, see{" "}
+              <Link
+                href="/blogs/celigo-vs-netsuite-connector-shopify"
+                className="font-bold text-[#0F766E] underline underline-offset-4 hover:text-[#0F3D3E] transition-colors"
+              >
+                Celigo vs NetSuite Connector for Shopify
+              </Link>
+              .
             </p>
           </div>
         </section>

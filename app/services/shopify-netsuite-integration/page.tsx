@@ -316,7 +316,11 @@ export default function ShopifyNetSuiteIntegrationPage() {
               </table>
             </div>
             <p className="max-w-[820px] text-lg text-[#12201F] leading-relaxed">
-              If a connector already runs your store, we start by fixing it. We only suggest a switch or custom code when it is clearly simpler to run.
+              If a connector already runs your store, we start by fixing it. We only suggest a switch or custom code when it is clearly simpler to run. Our guide{" "}
+              <Link href="/blogs/celigo-vs-netsuite-connector-shopify" className={linkClass}>
+                Celigo vs NetSuite Connector for Shopify
+              </Link>{" "}
+              compares the two in detail.
             </p>
           </div>
         </section>
