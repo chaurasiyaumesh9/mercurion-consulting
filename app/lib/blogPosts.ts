@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-invalid-header",
+    title: "SSS_INVALID_HEADER in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_HEADER in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_HEADER in SuiteScript: the headers Suitelets cannot set, sendRedirect instead of Location, and header names without underscores.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-sss-invalid-header-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-fld-range",
+    title: "INVALID_FLD_RANGE in NetSuite: Causes and Fixes",
+    metaTitle: "INVALID_FLD_RANGE in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix INVALID_FLD_RANGE (Value outside of valid min/max range) in NetSuite: find the field's Minimum and Maximum Value, percent field defaults and bad data.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-invalid-fld-range-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-srch-column-sum",
+    title: "SSS_INVALID_SRCH_COLUMN_SUM in NetSuite: Fixes",
+    metaTitle: "SSS_INVALID_SRCH_COLUMN_SUM: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_SRCH_COLUMN_SUM in SuiteScript: the six search.Summary types, Sum on text fields, grouped searches and reading summary values.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-sss-invalid-srch-column-sum-share.webp",
+  },
+  {
     slug: "netsuite-restlet-vs-rest-web-services",
     title: "RESTlet vs REST Web Services in NetSuite: When to Use Each",
     metaTitle: "NetSuite RESTlet vs REST Web Services | Mercurion",

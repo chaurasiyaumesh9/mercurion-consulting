@@ -27,10 +27,12 @@ const searchErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_SRCH_COL", slug: "netsuite-sss-invalid-srch-col", meaning: "A search column is not valid for that search.", check: "The field ID, and whether the field needs a join." },
   { code: "SSS_INVALID_SRCH_COLUMN_JOIN", slug: "netsuite-sss-invalid-srch-column-join", meaning: "A column uses a join NetSuite does not recognise.", check: "The join ID in the Search Joins table of the Records Browser." },
   { code: "SSS_INVALID_SRCH_FILTER", slug: "netsuite-sss-invalid-srch-filter", meaning: "A filter has a value, operator or field NetSuite cannot use.", check: "Internal IDs for list fields, and the operator for the field type." },
+  { code: "SSS_INVALID_SRCH_COLUMN_SUM", slug: "netsuite-sss-invalid-srch-column-sum", meaning: "A column has a summary type NetSuite does not accept.", check: "search.Summary values, and Sum or Average only on numbers." },
 ];
 
 const recordErrors: ErrorEntry[] = [
   { code: "INVALID_FLD_VALUE", slug: "netsuite-invalid-fld-value", meaning: "NetSuite would not accept the value for a field.", check: "The value type: dates as dates, amounts as numbers." },
+  { code: "INVALID_FLD_RANGE", slug: "netsuite-invalid-fld-range", meaning: "A number is below the field’s minimum or above its maximum.", check: "Minimum Value and Maximum Value on the custom field." },
   { code: "INVALID_KEY_OR_REF", slug: "netsuite-invalid-key-or-ref", meaning: "A reference field got a value NetSuite does not accept.", check: "That the internal ID exists in this account and the field allows it." },
   { code: "Please enter value(s) for", slug: "netsuite-please-enter-values-for", meaning: "Required fields are empty.", check: "The fields listed after the colon, including ones the UI fills in." },
   { code: "MISSING_REQD_FLD", slug: "netsuite-missing-reqd-fld", meaning: "A SOAP request left a mandatory field empty.", check: "The field in the message, and the custom form the request uses." },
@@ -63,6 +65,7 @@ const loginErrors: ErrorEntry[] = [
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
   { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },
   { code: "SSS_INVALID_SCRIPTLET_ID", slug: "netsuite-sss-invalid-scriptlet-id", meaning: "The Suitelet URL points to a script NetSuite cannot run.", check: "The script and deploy IDs, and the Deployed box." },
+  { code: "SSS_INVALID_HEADER", slug: "netsuite-sss-invalid-header", meaning: "A script set a blocked or invalid header.", check: "Location, Server and security headers on Suitelet responses." },
   { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
