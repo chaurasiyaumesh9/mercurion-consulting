@@ -45,6 +45,8 @@ const recordErrors: ErrorEntry[] = [
 ];
 
 const scriptErrors: ErrorEntry[] = [
+  { code: "SSS_INVALID_API_USAGE", slug: "netsuite-sss-invalid-api-usage", meaning: "A record method ran in an order standard mode does not allow.", check: "getText in user events, and getText after setValue on one field." },
+  { code: "WRONG_PARAMETER_TYPE", slug: "netsuite-wrong-parameter-type", meaning: "A SuiteScript call got a parameter of the wrong type.", check: "Strings for response.write, getParameter and error.create." },
   { code: "SSS_INVALID_TYPE_ARG", slug: "netsuite-sss-invalid-type-arg", meaning: "A SuiteScript call got a value of the wrong type.", check: "file.Type for file.create, and strings or numbers for SuiteQL params." },
   { code: "SSS_MISSING_REQD_ARGUMENT", slug: "netsuite-sss-missing-reqd-argument", meaning: "A SuiteScript call was made without a value it needs.", check: "The argument named at the end of the message, and empty variables." },
   { code: "SSS_INVALID_SUBLIST_OPERATION", slug: "netsuite-sss-invalid-sublist-operation", meaning: "The script used a sublist line that does not exist, or a sublist that does not allow it.", check: "The line number against getLineCount; lines start at 0." },
@@ -58,6 +60,7 @@ const loginErrors: ErrorEntry[] = [
   { code: "INVALID_LOGIN_ATTEMPT", slug: "netsuite-invalid-login-attempt", meaning: "NetSuite refused the login on that request.", check: "The Detail column in the Login Audit Trail." },
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
   { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },
+  { code: "SSS_INVALID_SCRIPTLET_ID", slug: "netsuite-sss-invalid-scriptlet-id", meaning: "The Suitelet URL points to a script NetSuite cannot run.", check: "The script and deploy IDs, and the Deployed box." },
   { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },

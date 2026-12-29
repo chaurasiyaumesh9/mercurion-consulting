@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-invalid-api-usage",
+    title: "SSS_INVALID_API_USAGE in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_API_USAGE in NetSuite: How to Fix It",
+    description:
+      "SSS_INVALID_API_USAGE means a record method ran in an order standard mode does not allow, often getText in a user event. Fix the order or use dynamic mode.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-sss-invalid-api-usage-share.webp",
+  },
+  {
+    slug: "netsuite-wrong-parameter-type",
+    title: "WRONG_PARAMETER_TYPE in NetSuite: Causes and Fixes",
+    metaTitle: "WRONG_PARAMETER_TYPE in NetSuite: Causes and Fixes",
+    description:
+      "WRONG_PARAMETER_TYPE means a SuiteScript call got a value of the wrong type. Fix response.write, getParameter and error.create with the types Oracle expects.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-wrong-parameter-type-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-scriptlet-id",
+    title: "SSS_INVALID_SCRIPTLET_ID in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SCRIPTLET_ID in NetSuite: How to Fix It",
+    description:
+      "SSS_INVALID_SCRIPTLET_ID means a Suitelet URL points to a script NetSuite cannot run. Check the IDs, the Deployed box, and build URLs with url.resolveScript.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/netsuite-sss-invalid-scriptlet-id-share.webp",
+  },
+  {
     slug: "celigo-vs-netsuite-connector-shopify",
     title: "Celigo vs NetSuite Connector for Shopify: How to Choose",
     metaTitle: "Celigo vs NetSuite Connector for Shopify | Mercurion",
