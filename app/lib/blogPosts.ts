@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-1-0-to-2-1-api-map",
+    title: "SuiteScript 1.0 to 2.1 API Map: Search Every nlapi and nlobj Call",
+    metaTitle: "SuiteScript 1.0 to 2.1 API Map: Search Tool | Mercurion",
+    description:
+      "Search Oracle's SuiteScript 1.0 to 2.1 API map: find the 2.1 equivalent and module for any nlapi function or nlobj method, and what to use where none exists.",
+    publishedAt: "2026-12-29",
+    shareImage: "/blog/suitescript-1-0-to-2-1-api-map-share.webp",
+  },
+  {
     slug: "netsuite-sss-invalid-header",
     title: "SSS_INVALID_HEADER in NetSuite: Causes and Fixes",
     metaTitle: "SSS_INVALID_HEADER in NetSuite: Fixes | Mercurion",

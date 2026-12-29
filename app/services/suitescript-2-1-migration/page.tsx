@@ -308,6 +308,13 @@ export default function SuiteScriptMigrationPage() {
                   >
                     SuiteScript 2.0 vs 2.1: what changes and what breaks
                   </Link>
+                  . To look up the 2.1 equivalent of any 1.0 function, use our{" "}
+                  <Link
+                    href="/blogs/suitescript-1-0-to-2-1-api-map"
+                    className="font-bold text-[#0F766E] hover:text-[#0F3D3E] underline underline-offset-4 transition-colors"
+                  >
+                    SuiteScript 1.0 to 2.1 API map
+                  </Link>
                   .
                 </p>
               </div>

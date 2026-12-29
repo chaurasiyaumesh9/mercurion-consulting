@@ -179,7 +179,7 @@ export default function SuiteScript20vs21Post() {
         <strong>The exception is SuiteCommerce.</strong> Oracle has said SuiteScript 2.1 is not yet supported for Commerce scripts and asks customers not to migrate them yet. See <Link href="/blogs/suitecommerce-suitescript-2-1" className={linkClass}>which SuiteCommerce scripts can wait</Link>.
       </p>
       <p>
-        Not sure which scripts are still on 2.0, 2.x or 1.0? Start with our guide to <Link href="/blogs/find-scripts-not-on-suitescript-2-1" className={linkClass}>finding scripts that are not on SuiteScript 2.1</Link>. If you also have SOAP or TBA integrations, see <Link href="/blogs/netsuite-2027-1-changes" className={linkClass}>what changes in NetSuite 2027.1</Link>, so you can plan the work together.
+        Not sure which scripts are still on 2.0, 2.x or 1.0? Start with our guide to <Link href="/blogs/find-scripts-not-on-suitescript-2-1" className={linkClass}>finding scripts that are not on SuiteScript 2.1</Link>. Converting from 1.0? Look up each call in our <Link href="/blogs/suitescript-1-0-to-2-1-api-map" className={linkClass}>SuiteScript 1.0 to 2.1 API map</Link>. If you also have SOAP or TBA integrations, see <Link href="/blogs/netsuite-2027-1-changes" className={linkClass}>what changes in NetSuite 2027.1</Link>, so you can plan the work together.
       </p>
     </ArticleLayout>
   );

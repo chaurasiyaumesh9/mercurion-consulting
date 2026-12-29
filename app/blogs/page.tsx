@@ -83,6 +83,7 @@ const topics = [
     intro: "SuiteScript 2.1, script errors and governance limits, and NetSuite customization.",
     service: { href: "/services/suitescript-development", label: "SuiteScript development services" },
     slugs: [
+      "suitescript-1-0-to-2-1-api-map",
       "suitescript-2-0-vs-2-1",
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-error-codes",
