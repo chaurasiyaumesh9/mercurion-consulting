@@ -158,6 +158,7 @@ export default function InsufficientPermissionPost() {
 
       <H2>Related SuiteScript errors</H2>
       <ul>
+        <li><Link href="/blogs/netsuite-feature-disabled" className={linkClass}>FEATURE_DISABLED</Link>: the feature itself is turned off in the account.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: a required value is missing.</li>
         <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: no record with that ID for that type.</li>
         <li><Link href="/blogs/netsuite-rcrd-locked-by-wf" className={linkClass}>RCRD_LOCKED_BY_WF</Link>: a workflow has locked the record.</li>

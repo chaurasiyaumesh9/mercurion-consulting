@@ -167,6 +167,7 @@ export default function WsConcurSessionDisallwdPost() {
 
       <H2>Related errors</H2>
       <ul className="[overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-session-timed-out" className={linkClass}>SESSION_TIMED_OUT</Link>: the SOAP session ended or its cookies were lost.</li>
         <li><Link href="/blogs/netsuite-invalid-login-attempt" className={linkClass}>INVALID_LOGIN_ATTEMPT</Link>: NetSuite refused the login.</li>
         <li><Link href="/blogs/netsuite-sss-request-limit-exceeded" className={linkClass}>SSS_REQUEST_LIMIT_EXCEEDED</Link>: too many requests at once.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>

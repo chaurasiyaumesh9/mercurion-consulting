@@ -58,11 +58,13 @@ const recordErrors: ErrorEntry[] = [
   { code: "DUP_RCRD", slug: "netsuite-dup-rcrd", meaning: "The record already exists, or the match found more than one record.", check: "Match on internal ID, external ID or entity ID, and upsert." },
   { code: "EXCEEDED_MAX_FIELD_LENGTH", slug: "netsuite-exceeded-max-field-length", meaning: "A value is longer than the field allows.", check: "Shorten or truncate it to the limit in the message." },
   { code: "BIN_ITEM_UNAVAILBL", slug: "netsuite-bin-item-unavailbl", meaning: "The bin is not available for the item.", check: "Associate the bin with the item, in the right location." },
+  { code: "INVALID_ACCT_TYP", slug: "netsuite-invalid-acct-typ", meaning: "An account's type is invalid, missing, or doesn't match its parent.", check: "Use a parent of the same type, or create a new account." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
   { code: "CANT_DELETE_… (record cannot be deleted)", slug: "netsuite-record-cannot-be-deleted", meaning: "Other records depend on the one you are deleting.", check: "Make it inactive, or remove the child records and links first." },
 ];
 
 const scriptErrors: ErrorEntry[] = [
+  { code: "FEATURE_DISABLED", slug: "netsuite-feature-disabled", meaning: "The request needs a feature that is turned off.", check: "Enable it in Enable Features, or check it in the script first." },
   { code: "SSS_INVALID_API_USAGE", slug: "netsuite-sss-invalid-api-usage", meaning: "A record method ran in an order standard mode does not allow.", check: "getText in user events, and getText after setValue on one field." },
   { code: "WRONG_PARAMETER_TYPE", slug: "netsuite-wrong-parameter-type", meaning: "A SuiteScript call got a parameter of the wrong type.", check: "Strings for response.write, getParameter and error.create." },
   { code: "SSS_INVALID_TYPE_ARG", slug: "netsuite-sss-invalid-type-arg", meaning: "A SuiteScript call got a value of the wrong type.", check: "file.Type for file.create, and strings or numbers for SuiteQL params." },
@@ -77,6 +79,7 @@ const scriptErrors: ErrorEntry[] = [
 ];
 
 const loginErrors: ErrorEntry[] = [
+  { code: "SESSION_TIMED_OUT", slug: "netsuite-session-timed-out", meaning: "The session the request uses has ended.", check: "Keep session cookies, retry with a new session, or use token-based auth." },
   { code: "INVALID_LOGIN_ATTEMPT", slug: "netsuite-invalid-login-attempt", meaning: "NetSuite refused the login on that request.", check: "The Detail column in the Login Audit Trail." },
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
   { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },

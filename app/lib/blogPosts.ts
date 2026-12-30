@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-session-timed-out",
+    title: "SESSION_TIMED_OUT in NetSuite: Why the Session Ended",
+    metaTitle: "SESSION_TIMED_OUT in NetSuite: Session Fixes | Mercurion",
+    description:
+      "Fix NetSuite SESSION_TIMED_OUT: SOAP session timeouts from Oracle (20 idle, 60 total), session cookies, safe retries, and moving to sessionless auth.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-session-timed-out-share.webp",
+  },
+  {
+    slug: "netsuite-feature-disabled",
+    title: "FEATURE_DISABLED in NetSuite: Feature Not Enabled",
+    metaTitle: "FEATURE_DISABLED in NetSuite: What to Do | Mercurion",
+    description:
+      "Fix NetSuite FEATURE_DISABLED: enable the feature in Setup > Company > Enable Features, compare accounts, or check runtime.isFeatureInEffect in scripts.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-feature-disabled-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-acct-typ",
+    title: "INVALID_ACCT_TYP in NetSuite: Account Type Errors",
+    metaTitle: "INVALID_ACCT_TYP in NetSuite: Account Types | Mercurion",
+    description:
+      "Fix NetSuite INVALID_ACCT_TYP: invalid account type, no account of type, parent with a different type, and why A/R or A/P types can't be changed.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-invalid-acct-typ-share.webp",
+  },
+  {
     slug: "netsuite-dup-rcrd",
     title: "DUP_RCRD in NetSuite: Record Already Exists or Matched Twice",
     metaTitle: "DUP_RCRD in NetSuite: Duplicate Record Fixes | Mercurion",
