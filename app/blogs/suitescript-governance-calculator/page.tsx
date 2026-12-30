@@ -131,7 +131,7 @@ export default function GovernanceCalculatorPost() {
         cardsOnPhone
       />
       <p>
-        The map/reduce limits come from Oracle&apos;s <a href={MR_GOVERNANCE} className={linkClass}>map/reduce governance</a> page. Each stage also has time and instruction limits, which this calculator does not check.
+        The map/reduce limits come from Oracle&apos;s <a href={MR_GOVERNANCE} className={linkClass}>map/reduce governance</a> page. Each stage also has time and instruction limits, which this calculator does not check. Not sure which type to use? See <Link href="/blogs/suitescript-map-reduce-vs-scheduled-script" className={linkClass}>map/reduce vs scheduled script</Link>.
       </p>
 
       <H2>What record calls cost</H2>

@@ -192,7 +192,7 @@ export default function UsageLimitPost() {
         Some jobs will never fit. A scheduled script in SuiteScript 2.x cannot pause and continue, because the yield and recovery point functions from 1.0 are gone. Oracle recommends a <a href={`${ORACLE}/section_164314457772.html`} className={linkClass}>map/reduce script for large amounts of data</a>. It splits the work into small parts, gives each part its own units, and reschedules itself between parts.
       </p>
       <p>
-        If the slow work starts when a user saves a record, let the user event script submit a map/reduce task and finish. Submitting costs 20 units, and the user does not have to wait. We used map/reduce for <Link href="/blogs/netsuite-split-sales-order" className={linkClass}>splitting very large sales orders</Link>.
+        If the slow work starts when a user saves a record, let the user event script submit a map/reduce task and finish. Submitting costs 20 units, and the user does not have to wait. We used map/reduce for <Link href="/blogs/netsuite-split-sales-order" className={linkClass}>splitting very large sales orders</Link>. To choose between the two, see <Link href="/blogs/suitescript-map-reduce-vs-scheduled-script" className={linkClass}>map/reduce vs scheduled script</Link>.
       </p>
 
       <H2>SSS_USAGE_LIMIT_EXCEEDED in a map/reduce script</H2>

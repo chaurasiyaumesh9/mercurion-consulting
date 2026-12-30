@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-map-reduce-vs-scheduled-script",
+    title: "Map/Reduce vs Scheduled Script in NetSuite: Which to Use",
+    metaTitle: "Map/Reduce vs Scheduled Script in NetSuite | Mercurion",
+    description:
+      "Map/reduce or scheduled script in SuiteScript 2.1? Oracle's limits side by side, how yielding and stages work, and a simple rule for choosing.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/suitescript-map-reduce-vs-scheduled-script-share.webp",
+  },
+  {
     slug: "netsuite-session-timed-out",
     title: "SESSION_TIMED_OUT in NetSuite: Why the Session Ended",
     metaTitle: "SESSION_TIMED_OUT in NetSuite: Session Fixes | Mercurion",
