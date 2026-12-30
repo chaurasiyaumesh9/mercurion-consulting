@@ -14,6 +14,22 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "hire-netsuite-integration-developer",
+    title: "How to Hire a NetSuite Integration Developer",
+    metaTitle: "Hire a NetSuite Integration Developer | Mercurion",
+    description:
+      "How to hire a NetSuite integration developer: skills each integration needs, connector team or consultancy, 10 questions to ask and the warning signs.",
+    publishedAt: "2026-12-31",
+  },
+  {
+    slug: "hire-suitescript-developer",
+    title: "How to Hire a SuiteScript Developer: 10 Questions to Ask",
+    metaTitle: "Hire a SuiteScript Developer: 10 Questions | Mercurion",
+    description:
+      "How to hire a SuiteScript developer: which skills each job needs, freelancer or consultancy, 10 questions to ask, warning signs and a small first task.",
+    publishedAt: "2026-12-31",
+  },
+  {
     slug: "netsuite-saved-search-vs-suiteql",
     title: "Saved Search vs SuiteQL in NetSuite: Which to Use",
     metaTitle: "Saved Search vs SuiteQL in NetSuite | Mercurion",

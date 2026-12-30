@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { pushDataLayerEvent } from "@/app/lib/analytics";
+import { OPEN_POPUP_EVENT } from "./OpenPopupLink";
 import type { PopupCopy } from "./popupCopy";
 
 const ContactForm = dynamic(() => import("@/app/components/forms/ContactForm"), {
@@ -54,6 +55,20 @@ export function BlogLeadPopup({ copy }: { copy: PopupCopy }) {
     lastFocus.current = document.activeElement as HTMLElement | null;
     setMode(next);
     track("popup_view", next);
+  }, []);
+
+  // A CTA button on the page asked for the form: open it whatever the timer says.
+  useEffect(() => {
+    const onOpen = (e: Event) => {
+      const source = (e as CustomEvent<{ source?: string }>).detail?.source || "cta";
+      triggered.current = true;
+      markSeen();
+      lastFocus.current = document.activeElement as HTMLElement | null;
+      setMode("modal");
+      track("popup_view", source);
+    };
+    window.addEventListener(OPEN_POPUP_EVENT, onOpen);
+    return () => window.removeEventListener(OPEN_POPUP_EVENT, onOpen);
   }, []);
 
   useEffect(() => {
@@ -173,7 +188,7 @@ export function BlogLeadPopup({ copy }: { copy: PopupCopy }) {
           </button>
         </div>
         <div className="px-4 pb-4 md:px-6 md:pb-6">
-          <ContactForm formName="blog_popup" />
+          <ContactForm formName="blog_popup" compact />
         </div>
       </div>
     </div>

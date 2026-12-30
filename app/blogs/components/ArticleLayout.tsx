@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Children, Fragment, isValidElement } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -6,7 +6,8 @@ import { Footer } from "@/app/components/layout/Footer";
 import { Navigation } from "@/app/components/layout/Navigation";
 import { type BlogPost, formatPostDate } from "@/app/lib/blogPosts";
 import { BlogLeadPopup } from "./BlogLeadPopup";
-import { getPopupCopy } from "./popupCopy";
+import { OpenPopupLink } from "./OpenPopupLink";
+import { getPopupCopy, type PopupCopy } from "./popupCopy";
 import {
   getBlogPostingSchema,
   getFaqPageSchema,
@@ -213,6 +214,43 @@ type ArticleLayoutProps = {
 };
 
 /** Shared page shell for blog posts: header, body, questions, CTA and JSON-LD. */
+/** Box in the middle of a post that opens the enquiry popup. */
+function MidArticleCta({ copy }: { copy: PopupCopy }) {
+  return (
+    <aside
+      aria-label={copy.inlineTitle}
+      className="not-prose my-2 rounded-xl border border-[#99F6E4] bg-[#EEF7F6] p-6 flex flex-col gap-3 items-start"
+    >
+      <p className="font-heading text-xl font-bold text-[#0F3D3E]">{copy.inlineTitle}</p>
+      <p className="text-[#33504D]">{copy.inlineText}</p>
+      <OpenPopupLink
+        source="mid_article"
+        className="bg-[#0F3D3E] text-white hover:bg-[#0F766E] font-bold px-6 min-h-11 inline-flex items-center justify-center rounded-lg transition-colors"
+      >
+        Ask our team
+      </OpenPopupLink>
+    </aside>
+  );
+}
+
+/**
+ * Put the mid-post box before the H2 that sits about halfway through the
+ * post. Posts with fewer than three H2s keep only the CTA at the end.
+ */
+function withMidCta(children: ReactNode, copy: PopupCopy): ReactNode {
+  const items = Children.toArray(children);
+  const h2s = items.flatMap((child, index) =>
+    isValidElement(child) && child.type === H2 ? [index] : [],
+  );
+  if (h2s.length < 3) return items;
+  const at = h2s[Math.floor(h2s.length / 2)];
+  return [
+    ...items.slice(0, at),
+    <MidArticleCta key="mid-article-cta" copy={copy} />,
+    ...items.slice(at),
+  ];
+}
+
 export function ArticleLayout({
   post,
   faqs,
@@ -225,6 +263,7 @@ export function ArticleLayout({
   },
   children,
 }: ArticleLayoutProps) {
+  const copy = getPopupCopy(post);
   const articleSchema = getBlogPostingSchema({
     title: post.title,
     description: post.description,
@@ -280,7 +319,7 @@ export function ArticleLayout({
           </header>
 
           <div className="max-w-[800px] mx-auto px-6 py-12 md:py-16 flex flex-col gap-5 text-[17px] md:text-lg text-[#12201F] leading-relaxed [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2">
-            {children}
+            {withMidCta(children, copy)}
 
             <H2>Questions</H2>
             {faqs.map((faq) => (
@@ -303,12 +342,12 @@ export function ArticleLayout({
               {ctaText}
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link
-                href="/#contact"
+              <OpenPopupLink
+                source="bottom_cta"
                 className="bg-[#2DD4BF] text-[#06201F] hover:bg-[#5EEAD4] font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
               >
                 {ctaButton}
-              </Link>
+              </OpenPopupLink>
               <Link
                 href={service.href}
                 className="border border-[#99F6E4] text-white hover:bg-white/10 font-bold px-7 min-h-[52px] inline-flex items-center justify-center rounded-lg transition-colors"
@@ -321,7 +360,7 @@ export function ArticleLayout({
       </main>
 
       <Footer />
-      <BlogLeadPopup copy={getPopupCopy(post)} />
+      <BlogLeadPopup copy={copy} />
     </div>
   );
 }

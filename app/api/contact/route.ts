@@ -91,7 +91,9 @@ export async function POST(req: Request) {
       }
     }
 
-    const name = formData.get("name");
+    const rawName = formData.get("name");
+    const name =
+      typeof rawName === "string" && rawName.trim() ? rawName : "Not given";
     const email = formData.get("email");
     const phone = formData.get("phone");
     const company = formData.get("company");
@@ -141,7 +143,7 @@ export async function POST(req: Request) {
       // ⭐ CC YOU
       cc: "chaurasiyaumesh9@gmail.com",
 
-      subject: `New Enquiry from ${name}${isBlogPopup ? " (blog popup)" : ""}`,
+      subject: `New Enquiry from ${name === "Not given" ? email : name}${isBlogPopup ? " (blog popup)" : ""}`,
 
       html: `
         <h3>New Website Enquiry</h3>

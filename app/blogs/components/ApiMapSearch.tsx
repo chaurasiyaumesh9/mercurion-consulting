@@ -2,6 +2,7 @@
 
 import { useDeferredValue, useId, useMemo, useState } from "react";
 import { apiMap } from "@/app/lib/suitescriptApiMap";
+import { OpenPopupLink } from "./OpenPopupLink";
 
 const ORACLE = "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help";
 
@@ -119,6 +120,13 @@ export function ApiMapSearch() {
           the module to All modules.
         </p>
       )}
+
+      <p className="text-[#12201F]">
+        Stuck on a 1.0 script that uses one of these?{" "}
+        <OpenPopupLink source="tool_api_map" className="font-bold text-[#0F766E] underline underline-offset-2 hover:text-[#0F3D3E] inline-flex items-center min-h-11">
+          Ask our team
+        </OpenPopupLink>
+      </p>
     </div>
   );
 }

@@ -35,10 +35,13 @@ const INITIAL_FORM: FormState = {
 type ContactFormProps = {
   /** Sent with the enquiry and the contact_form_submit event. */
   formName?: string;
+  /** Short form for the blog popup: email and message, name optional. */
+  compact?: boolean;
 };
 
 export default function ContactForm({
   formName = "contact_form",
+  compact = false,
 }: ContactFormProps = {}) {
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
   const [errors, setErrors] = useState<FormErrors>({});
@@ -51,7 +54,7 @@ export default function ContactForm({
   function validate(values: FormState): FormErrors {
     const newErrors: FormErrors = {};
 
-    if (!values.name.trim()) newErrors.name = "Name is required";
+    if (!compact && !values.name.trim()) newErrors.name = "Name is required";
 
     if (!values.email.trim()) newErrors.email = "Email is required";
     else if (!/\S+@\S+\.\S+/.test(values.email)) {
@@ -194,11 +197,11 @@ export default function ContactForm({
 
       {status !== "success" && (
         <form onSubmit={handleSubmit} className="space-y-6" noValidate>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className={compact ? "grid gap-6" : "grid md:grid-cols-2 gap-6"}>
             <Field
               id="name"
               name="name"
-              label="Your Name *"
+              label={compact ? "Your name (optional)" : "Your Name *"}
               type="text"
               autoComplete="name"
               value={form.name}
@@ -220,6 +223,8 @@ export default function ContactForm({
               disabled={isSubmitting}
             />
 
+            {!compact && (
+            <>
             <Field
               id="phone"
               name="phone"
@@ -243,6 +248,8 @@ export default function ContactForm({
               onChange={(value) => updateField("company", value)}
               disabled={isSubmitting}
             />
+            </>
+            )}
           </div>
 
           <div>
@@ -250,7 +257,7 @@ export default function ContactForm({
               htmlFor="message"
               className="block text-sm font-medium text-slate-900 mb-2"
             >
-              Message *
+              {compact ? "What's the problem? *" : "Message *"}
             </label>
             <textarea
               id="message"
@@ -258,7 +265,7 @@ export default function ContactForm({
               value={form.message}
               disabled={isSubmitting}
               onChange={(e) => updateField("message", e.target.value)}
-              rows={5}
+              rows={compact ? 4 : 5}
               aria-invalid={Boolean(errors.message)}
               aria-describedby={errors.message ? "message-error" : undefined}
               className="w-full border border-slate-200 bg-white rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500"
@@ -274,6 +281,7 @@ export default function ContactForm({
             )}
           </div>
 
+          {!compact && (
           <div>
             <label
               htmlFor="attachment"
@@ -306,6 +314,7 @@ export default function ContactForm({
               }
             />
           </div>
+          )}
 
           {IS_CAPTCHA_ENABLED && (
             <div>
@@ -333,7 +342,7 @@ export default function ContactForm({
               className="inline-flex items-center justify-center bg-[#0F3D3E] text-white px-8 min-h-12 rounded-lg shadow-sm text-base font-bold hover:bg-[#0F766E] transition-colors disabled:opacity-60"
             >
               <Send size={20} className="mr-2" aria-hidden="true" />
-              {isSubmitting ? "Sending..." : "Send Message"}
+              {isSubmitting ? "Sending..." : compact ? "Send to our team" : "Send Message"}
             </button>
           </div>
         </form>

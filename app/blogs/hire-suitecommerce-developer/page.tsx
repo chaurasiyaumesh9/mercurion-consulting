@@ -208,6 +208,9 @@ export default function HireSuiteCommerceDeveloperPost() {
       <p>
         To see what we build and how an engagement starts, visit our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
       </p>
+      <p>
+        Hiring for other NetSuite work? See how to hire a <Link href="/blogs/hire-suitescript-developer" className={linkClass}>SuiteScript developer</Link> or a <Link href="/blogs/hire-netsuite-integration-developer" className={linkClass}>NetSuite integration developer</Link>.
+      </p>
     </ArticleLayout>
   );
 }

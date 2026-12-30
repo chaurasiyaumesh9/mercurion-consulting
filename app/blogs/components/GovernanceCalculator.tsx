@@ -2,6 +2,7 @@
 
 import { useId, useMemo, useState } from "react";
 import { govApis, type GovApi } from "@/app/lib/governanceData";
+import { OpenPopupLink } from "./OpenPopupLink";
 
 export const scriptTypes = [
   { id: "scheduled", label: "Scheduled script", limit: 10000 },
@@ -276,6 +277,12 @@ export function GovernanceCalculator() {
             At {fmt(result.perRecord)} units a record, one run can handle about <strong>{fmt(result.maxRecords)} records</strong> before it hits the limit.
           </p>
         )}
+        <p className="text-[#12201F]">
+          {result.percent >= 70 ? "Close to the limit? " : "Want a second pair of eyes on the script? "}
+          <OpenPopupLink source="tool_governance" className="font-bold text-[#0F766E] underline underline-offset-2 hover:text-[#0F3D3E] inline-flex items-center min-h-11">
+            Ask our team to look at it
+          </OpenPopupLink>
+        </p>
       </div>
     </div>
   );

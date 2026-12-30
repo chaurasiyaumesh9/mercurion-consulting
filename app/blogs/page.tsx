@@ -83,6 +83,7 @@ const topics = [
     intro: "SuiteScript 2.1, script errors and governance limits, and NetSuite customization.",
     service: { href: "/services/suitescript-development", label: "SuiteScript development services" },
     slugs: [
+      "hire-suitescript-developer",
       "suitescript-1-0-to-2-1-api-map",
       "suitescript-governance-calculator",
       "suitescript-2-0-vs-2-1",
@@ -165,6 +166,7 @@ const topics = [
     intro: "Celigo errors, and connecting Shopify, WooCommerce and Stripe to NetSuite.",
     service: { href: "/services/netsuite-integrations", label: "NetSuite integration services" },
     slugs: [
+      "hire-netsuite-integration-developer",
       "celigo-vs-netsuite-connector-shopify",
       "shopify-refund-not-syncing-netsuite",
       "netsuite-item-group-wrong-prices",
@@ -286,7 +288,7 @@ export default function BlogsPage() {
                         </time>{" "}
                         · Umesh Chaurasiya
                       </p>
-                      <h3 className="font-heading text-[22px] font-bold leading-[1.3] text-[#12201F]">
+                      <h3 className="font-heading text-[22px] font-bold leading-[1.3] text-[#12201F] [overflow-wrap:anywhere]">
                         <Link
                           href={`/blogs/${post.slug}`}
                           className="hover:text-[#0F766E] transition-colors"
@@ -294,7 +296,7 @@ export default function BlogsPage() {
                           {post.title}
                         </Link>
                       </h3>
-                      <p className="text-[#12201F] text-[16px] leading-relaxed">
+                      <p className="text-[#12201F] text-[16px] leading-relaxed [overflow-wrap:anywhere]">
                         {post.description}
                       </p>
                     </article>

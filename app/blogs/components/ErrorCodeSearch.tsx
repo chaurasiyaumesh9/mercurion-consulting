@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { OpenPopupLink } from "./OpenPopupLink";
 
 export type GuideEntry = { code: string; slug: string; meaning: string };
 
@@ -133,6 +134,15 @@ export function ErrorCodeSearch({ guides }: { guides: GuideEntry[] }) {
           {oracle && results.guideHits.length === 0 && results.oracleHits.length === 0 && (
             <p className="text-[#12201F]">
               No match. Check the spelling, or try one word from the message.
+            </p>
+          )}
+
+          {results.guideHits.length === 0 && (
+            <p className="text-[#12201F]">
+              No guide for this error yet?{" "}
+              <OpenPopupLink source="tool_error_search" className="font-bold text-[#0F766E] underline underline-offset-2 hover:text-[#0F3D3E] inline-flex items-center min-h-11">
+                Send it to our team
+              </OpenPopupLink>
             </p>
           )}
         </div>
