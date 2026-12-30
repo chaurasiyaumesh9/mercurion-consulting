@@ -52,6 +52,9 @@ const recordErrors: ErrorEntry[] = [
   { code: "CANT_MODIFY_SUB", slug: "netsuite-cant-modify-sub", meaning: "The entity has transactions, so its subsidiary cannot change.", check: "Add a secondary subsidiary instead, or stop imports sending it." },
   { code: "INVALID_TRANS_SUB_ITEM (and _LOC, _ACCT, _DEPT, _CLASS, _ENTITY)", slug: "netsuite-transaction-subsidiary-not-valid", meaning: "Transaction subsidiary is not valid for the item, location, account or other record.", check: "Share the record with that subsidiary, or pick one that belongs to it." },
   { code: "INVALID_SUB", slug: "netsuite-invalid-sub", meaning: "Subsidiary restrictions on two records do not fit together.", check: "Line up the subsidiaries of the item and its accounts, or pick the right bank account." },
+  { code: "TRANS_UNBALNCD", slug: "netsuite-trans-unbalncd", meaning: "The transaction's debits and credits do not add up.", check: "Round each line to the currency precision and check tax lines." },
+  { code: "INVALID_AMT", slug: "netsuite-invalid-amt", meaning: "Amount applied greater than total payments and credits.", check: "Apply no more than each invoice's amount due." },
+  { code: "CANT_CREATE_SHIP_LABEL", slug: "netsuite-cant-create-ship-label", meaning: "A shipping label could not be generated: a value it needs is missing.", check: "Fill in the address field, weight or setup value the message names." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
   { code: "CANT_DELETE_… (record cannot be deleted)", slug: "netsuite-record-cannot-be-deleted", meaning: "Other records depend on the one you are deleting.", check: "Make it inactive, or remove the child records and links first." },
 ];

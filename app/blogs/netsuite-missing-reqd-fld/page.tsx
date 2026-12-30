@@ -109,6 +109,7 @@ export default function MissingReqdFldPost() {
 
       <H2>Related errors</H2>
       <ul className="[overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-cant-create-ship-label" className={linkClass}>CANT_CREATE_SHIP_LABEL</Link>: a shipping label is missing an address field or weight.</li>
         <li><Link href="/blogs/netsuite-please-enter-values-for" className={linkClass}>Please enter value(s) for</Link>: the same problem in scripts, CSV imports and other integrations.</li>
         <li><Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE</Link>: a value was sent, but NetSuite would not accept it.</li>
         <li><Link href="/blogs/netsuite-ws-concur-session-disallwd" className={linkClass}>WS_CONCUR_SESSION_DISALLWD</Link>: a SOAP request was rejected because the same login was busy.</li>

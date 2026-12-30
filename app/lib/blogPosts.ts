@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-trans-unbalncd",
+    title: "TRANS_UNBALNCD in NetSuite: Transaction Not in Balance",
+    metaTitle: "TRANS_UNBALNCD in NetSuite: Not in Balance | Mercurion",
+    description:
+      "Fix NetSuite TRANS_UNBALNCD: round line amounts to the currency precision, balance journal entry debits and credits, and check tax lines from connectors.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-trans-unbalncd-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-amt",
+    title: "INVALID_AMT: Amount Applied Greater Than Total Payments",
+    metaTitle: "INVALID_AMT in NetSuite: Amount Applied Error | Mercurion",
+    description:
+      "Fix NetSuite INVALID_AMT, \"Amount applied greater than total payments and credits\": apply payments only up to the amount due, and read the card messages.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-invalid-amt-share.webp",
+  },
+  {
+    slug: "netsuite-cant-create-ship-label",
+    title: "CANT_CREATE_SHIP_LABEL in NetSuite: Shipping Label Errors",
+    metaTitle: "CANT_CREATE_SHIP_LABEL in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix NetSuite CANT_CREATE_SHIP_LABEL: the 28 Oracle messages grouped by missing Ship To or Ship From field, package weight, carrier registration and setup.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-cant-create-ship-label-share.webp",
+  },
+  {
     slug: "netsuite-transaction-subsidiary-not-valid",
     title: "Transaction Subsidiary Is Not Valid for Item in NetSuite",
     metaTitle: "NetSuite: Transaction Subsidiary Not Valid | Mercurion",

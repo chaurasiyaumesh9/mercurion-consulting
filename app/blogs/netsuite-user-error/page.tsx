@@ -146,6 +146,7 @@ export default function UserErrorPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-trans-unbalncd" className={linkClass}>TRANS_UNBALNCD</Link>: the transaction is not in balance, such as from rounding.</li>
         <li><Link href="/blogs/netsuite-unexpected-error" className={linkClass}>UNEXPECTED_ERROR</Link>: NetSuite&apos;s catch-all for system errors.</li>
         <li><Link href="/blogs/netsuite-please-enter-values-for" className={linkClass}>Please enter value(s) for</Link>: required fields are empty.</li>
         <li><Link href="/blogs/netsuite-sss-request-limit-exceeded" className={linkClass}>SSS_REQUEST_LIMIT_EXCEEDED</Link>: too many requests at once.</li>
