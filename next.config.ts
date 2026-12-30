@@ -81,6 +81,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/data/:path*",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex",
+          },
+        ],
+      },
+      {
         source: "/Umesh-Chaurasiya-CV.pdf",
         headers: [
           {

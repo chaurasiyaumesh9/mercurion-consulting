@@ -7,6 +7,7 @@ import {
   linkClass,
 } from "@/app/blogs/components/ArticleLayout";
 import { getBlogPost } from "@/app/lib/blogPosts";
+import { ErrorCodeSearch } from "@/app/blogs/components/ErrorCodeSearch";
 
 const post = getBlogPost("netsuite-error-codes");
 
@@ -71,6 +72,10 @@ const loginErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
 ];
 
+const allGuides = [...limitErrors, ...searchErrors, ...recordErrors, ...scriptErrors, ...loginErrors].map(
+  ({ code, slug, meaning }) => ({ code, slug, meaning }),
+);
+
 function ErrorList({ label, entries }: { label: string; entries: ErrorEntry[] }) {
   return (
     <ul aria-label={label} className="space-y-4">
@@ -92,6 +97,11 @@ function ErrorList({ label, entries }: { label: string; entries: ErrorEntry[] })
 }
 
 const faqs = [
+  {
+    question: "Is there a full list of NetSuite error codes?",
+    answer:
+      "Yes. Oracle publishes the Error Status Codes list for SOAP web services, with about 1,300 codes and their messages, and many of the same codes appear in SuiteScript, imports and integrations. The search box on this page covers that list and our guides together.",
+  },
   {
     question: "Where do I find the full NetSuite error message?",
     answer:
@@ -128,8 +138,10 @@ export default function NetSuiteErrorCodesPost() {
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
-        <strong>Short answer:</strong> Most NetSuite error codes fall into five groups: script limits (SSS_…_EXCEEDED), search errors (SSS_INVALID_SRCH_…), record and data errors (INVALID_…, RCRD_…, Please enter value(s)), script code errors, and login or connection errors. Find your code in the lists below. Each entry says what it means, what to check first, and links to a full guide with the fixes.
+        <strong>Short answer:</strong> Most NetSuite error codes fall into five groups: script limits (SSS_…_EXCEEDED), search errors (SSS_INVALID_SRCH_…), record and data errors (INVALID_…, RCRD_…, Please enter value(s)), script code errors, and login or connection errors. Search for your code in the box below, or find it in the lists. Each entry says what it means, what to check first, and links to a full guide with the fixes.
       </p>
+
+      <ErrorCodeSearch guides={allGuides} />
 
       <Diagram
         name="netsuite-error-codes-groups"

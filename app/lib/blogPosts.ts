@@ -169,10 +169,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-error-codes",
     title: "NetSuite Error Codes: Common Errors and How to Fix Them",
-    metaTitle: "NetSuite Error Codes: List of Common Errors | Mercurion",
+    metaTitle: "NetSuite Error Codes: Searchable List and Fixes | Mercurion",
     description:
-      "A list of common NetSuite and SuiteScript error codes: what each one means, what to check first, and a link to the full fix for every error.",
+      "Search 1,300 NetSuite and SuiteScript error codes, see what each common one means and what to check first, and open the full fix for every error.",
     publishedAt: "2026-12-26",
+    updatedAt: "2026-12-30",
     shareImage: "/blog/netsuite-error-codes-share.webp",
   },
   {
