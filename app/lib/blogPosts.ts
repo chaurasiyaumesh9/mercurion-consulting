@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-invalid-script-deployment-id",
+    title: "INVALID_SCRIPT_DEPLOYMENT_ID_1 in NetSuite: Fixes",
+    metaTitle: "INVALID_SCRIPT_DEPLOYMENT_ID_1 in NetSuite | Mercurion",
+    description:
+      "Fix INVALID_SCRIPT_DEPLOYMENT_ID_1 and SSS_INVALID_SCRIPT_ID_1 in https.requestRestlet and requestSuitelet: pass the right script and deployment IDs.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-invalid-script-deployment-id-share.webp",
+  },
+  {
+    slug: "netsuite-sss-authorization-header-not-allowed",
+    title: "SSS_AUTHORIZATION_HEADER_NOT_ALLOWED in NetSuite: Fixes",
+    metaTitle: "SSS_AUTHORIZATION_HEADER_NOT_ALLOWED: Fix | Mercurion",
+    description:
+      "Fix SSS_AUTHORIZATION_HEADER_NOT_ALLOWED in https.requestRestlet and requestSuitelet: NetSuite adds the auth itself. When to use https.request instead.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-authorization-header-not-allowed-share.webp",
+  },
+  {
+    slug: "netsuite-sss-unknown-host",
+    title: "SSS_UNKNOWN_HOST in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_UNKNOWN_HOST in NetSuite: Causes and Fixes | Mercurion",
+    description:
+      "Fix SSS_UNKNOWN_HOST in SuiteScript https calls: typos in the host, localhost and internal servers, URLs built from settings, and domains that do not resolve.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-unknown-host-share.webp",
+  },
+  {
     slug: "netsuite-sss-request-loop-detected",
     title: "SSS_REQUEST_LOOP_DETECTED in NetSuite: Causes and Fixes",
     metaTitle: "SSS_REQUEST_LOOP_DETECTED in NetSuite: Fixes | Mercurion",

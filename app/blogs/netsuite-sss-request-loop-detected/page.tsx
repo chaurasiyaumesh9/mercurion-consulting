@@ -146,6 +146,7 @@ export default function SssRequestLoopDetectedPost() {
         <li><Link href="/blogs/netsuite-sss-stack-frame-depth-exceeded" className={linkClass}>SSS_STACK_FRAME_DEPTH_EXCEEDED</Link>: recursion inside one script, without HTTPS.</li>
         <li><Link href="/blogs/netsuite-sss-request-time-exceeded" className={linkClass}>SSS_REQUEST_TIME_EXCEEDED</Link>: an HTTPS call took too long.</li>
         <li><Link href="/blogs/netsuite-sss-request-limit-exceeded" className={linkClass}>SSS_REQUEST_LIMIT_EXCEEDED</Link>: too many requests reached the account at once.</li>
+        <li><Link href="/blogs/netsuite-invalid-script-deployment-id" className={linkClass}>INVALID_SCRIPT_DEPLOYMENT_ID_1</Link>: the RESTlet or Suitelet IDs on the call are wrong.</li>
         <li><Link href="/blogs/netsuite-restlet-vs-rest-web-services" className={linkClass}>RESTlet vs REST web services</Link>: which one to call.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link>, with a search box.</li>
       </ul>

@@ -157,6 +157,7 @@ export default function SssInvalidHeaderPost() {
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: the header name or value was not passed.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-url" className={linkClass}>SSS_INVALID_URL</Link>: the URL for an outbound call is not a full HTTP or HTTPS URL.</li>
+        <li><Link href="/blogs/netsuite-sss-authorization-header-not-allowed" className={linkClass}>SSS_AUTHORIZATION_HEADER_NOT_ALLOWED</Link>: an Authorization header set on requestRestlet or requestSuitelet.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-host-cert" className={linkClass}>SSS_INVALID_HOST_CERT</Link>: NetSuite would not trust the server&apos;s certificate.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>
       </ul>

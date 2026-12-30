@@ -70,12 +70,15 @@ const loginErrors: ErrorEntry[] = [
   { code: "invalid_grant (OAuth 2.0)", slug: "netsuite-oauth-2-invalid-grant", meaning: "NetSuite would not accept the authorization code or refresh token.", check: "The token’s age, then the Login Audit Trail." },
   { code: "WS_CONCUR_SESSION_DISALLWD", slug: "netsuite-ws-concur-session-disallwd", meaning: "A SOAP request was rejected because the same login was busy.", check: "Apps sharing one login, parallel requests, and retries." },
   { code: "SSS_INVALID_SCRIPTLET_ID", slug: "netsuite-sss-invalid-scriptlet-id", meaning: "The Suitelet URL points to a script NetSuite cannot run.", check: "The script and deploy IDs, and the Deployed box." },
+  { code: "INVALID_SCRIPT_DEPLOYMENT_ID_1", slug: "netsuite-invalid-script-deployment-id", meaning: "requestRestlet or requestSuitelet got a deployment that is not valid for the script.", check: "deploymentId as a customdeploy_ string, paired with the right script." },
+  { code: "SSS_AUTHORIZATION_HEADER_NOT_ALLOWED", slug: "netsuite-sss-authorization-header-not-allowed", meaning: "An Authorization header was set on requestRestlet or requestSuitelet.", check: "Remove it: NetSuite adds authentication itself." },
   { code: "SSS_INVALID_HEADER", slug: "netsuite-sss-invalid-header", meaning: "A script set a blocked or invalid header.", check: "Location, Server and security headers on Suitelet responses." },
   { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_REQUEST_TIME_EXCEEDED", slug: "netsuite-sss-request-time-exceeded", meaning: "A call to an outside server took longer than NetSuite allows.", check: "5 seconds to connect, 45 to send: time the call, send less." },
   { code: "SSS_REQUEST_LOOP_DETECTED", slug: "netsuite-sss-request-loop-detected", meaning: "A script called back into itself over HTTPS too many times.", check: "A user event and a RESTlet that trigger each other." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
+  { code: "SSS_UNKNOWN_HOST", slug: "netsuite-sss-unknown-host", meaning: "NetSuite could not find the server named in the URL.", check: "The host in the message: typos, localhost or internal names." },
 ];
 
 const allGuides = [...limitErrors, ...searchErrors, ...recordErrors, ...scriptErrors, ...loginErrors].map(
