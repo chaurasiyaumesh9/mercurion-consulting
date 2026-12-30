@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-saved-search-vs-suiteql",
+    title: "Saved Search vs SuiteQL in NetSuite: Which to Use",
+    metaTitle: "Saved Search vs SuiteQL in NetSuite | Mercurion",
+    description:
+      "Saved search or SuiteQL in SuiteScript? Oracle's result limits, data sources and governance side by side, the same query both ways, and when to use each.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-saved-search-vs-suiteql-share.webp",
+  },
+  {
     slug: "suitescript-client-vs-user-event-script",
     title: "Client Script vs User Event Script in NetSuite",
     metaTitle: "Client Script vs User Event Script in NetSuite | Mercurion",

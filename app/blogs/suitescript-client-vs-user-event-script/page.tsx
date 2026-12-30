@@ -197,6 +197,7 @@ export default function ClientVsUserEventPost() {
         <li><Link href="/blogs/suitescript-map-reduce-vs-scheduled-script" className={linkClass}>Map/reduce vs scheduled script</Link>: choosing between the two server scripts for batch work.</li>
         <li><Link href="/blogs/suitescript-governance-calculator" className={linkClass}>SuiteScript governance calculator</Link>: add up usage units per script type.</li>
         <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: when a script runs out of units.</li>
+        <li><Link href="/blogs/netsuite-saved-search-vs-suiteql" className={linkClass}>Saved search vs SuiteQL</Link>: choosing how a script reads data.</li>
         <li><Link href="/blogs/suitescript-2-0-vs-2-1" className={linkClass}>SuiteScript 2.0 vs 2.1</Link>.</li>
       </ul>
     </ArticleLayout>
