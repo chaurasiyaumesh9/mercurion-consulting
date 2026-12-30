@@ -87,6 +87,7 @@ const topics = [
       "suitescript-governance-calculator",
       "suitescript-2-0-vs-2-1",
       "suitescript-map-reduce-vs-scheduled-script",
+      "suitescript-client-vs-user-event-script",
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-error-codes",
       "netsuite-csv-import-errors",

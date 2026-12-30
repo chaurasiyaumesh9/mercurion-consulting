@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-client-vs-user-event-script",
+    title: "Client Script vs User Event Script in NetSuite",
+    metaTitle: "Client Script vs User Event Script in NetSuite | Mercurion",
+    description:
+      "Client script or user event script in SuiteScript 2.1? Where each runs, Oracle's entry points and limits side by side, and when to use both for one rule.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/suitescript-client-vs-user-event-script-share.webp",
+  },
+  {
     slug: "suitescript-map-reduce-vs-scheduled-script",
     title: "Map/Reduce vs Scheduled Script in NetSuite: Which to Use",
     metaTitle: "Map/Reduce vs Scheduled Script in NetSuite | Mercurion",
