@@ -141,6 +141,7 @@ export default function CantCreateShipLabelPost() {
 
       <H2>Similar errors and guides</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-exceeded-max-field-length" className={linkClass}>EXCEEDED_MAX_FIELD_LENGTH</Link>: such as an address line over 35 characters.</li>
         <li><Link href="/blogs/shiphawk-live-rates-suitecommerce-checkout" className={linkClass}>Live ShipHawk rates in SuiteCommerce checkout</Link>.</li>
         <li><Link href="/blogs/netsuite-missing-reqd-fld" className={linkClass}>MISSING_REQD_FLD</Link>: a required field has no value.</li>
         <li><Link href="/blogs/netsuite-split-sales-order" className={linkClass}>Splitting sales orders in NetSuite</Link>.</li>

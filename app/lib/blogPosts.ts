@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-dup-rcrd",
+    title: "DUP_RCRD in NetSuite: Record Already Exists or Matched Twice",
+    metaTitle: "DUP_RCRD in NetSuite: Duplicate Record Fixes | Mercurion",
+    description:
+      "Fix NetSuite DUP_RCRD: \"already exists with that name\" and \"Matched more than one record\". Match on internal ID, external ID or entity ID, and upsert.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-dup-rcrd-share.webp",
+  },
+  {
+    slug: "netsuite-exceeded-max-field-length",
+    title: "EXCEEDED_MAX_FIELD_LENGTH in NetSuite: Value Too Long",
+    metaTitle: "EXCEEDED_MAX_FIELD_LENGTH in NetSuite | Mercurion",
+    description:
+      "Fix NetSuite EXCEEDED_MAX_FIELD_LENGTH: the 35-character address line limit for labels, custom field limits from Oracle, and truncating in imports.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-exceeded-max-field-length-share.webp",
+  },
+  {
+    slug: "netsuite-bin-item-unavailbl",
+    title: "BIN_ITEM_UNAVAILBL: Bin Not Available for the Item",
+    metaTitle: "BIN_ITEM_UNAVAILBL in NetSuite: Bin Errors | Mercurion",
+    description:
+      "Fix NetSuite BIN_ITEM_UNAVAILBL, \"bins are not available for the specified item\": associate the bin, check the location, and send the right bin ID.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-bin-item-unavailbl-share.webp",
+  },
+  {
     slug: "netsuite-trans-unbalncd",
     title: "TRANS_UNBALNCD in NetSuite: Transaction Not in Balance",
     metaTitle: "TRANS_UNBALNCD in NetSuite: Not in Balance | Mercurion",

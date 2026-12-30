@@ -55,6 +55,9 @@ const recordErrors: ErrorEntry[] = [
   { code: "TRANS_UNBALNCD", slug: "netsuite-trans-unbalncd", meaning: "The transaction's debits and credits do not add up.", check: "Round each line to the currency precision and check tax lines." },
   { code: "INVALID_AMT", slug: "netsuite-invalid-amt", meaning: "Amount applied greater than total payments and credits.", check: "Apply no more than each invoice's amount due." },
   { code: "CANT_CREATE_SHIP_LABEL", slug: "netsuite-cant-create-ship-label", meaning: "A shipping label could not be generated: a value it needs is missing.", check: "Fill in the address field, weight or setup value the message names." },
+  { code: "DUP_RCRD", slug: "netsuite-dup-rcrd", meaning: "The record already exists, or the match found more than one record.", check: "Match on internal ID, external ID or entity ID, and upsert." },
+  { code: "EXCEEDED_MAX_FIELD_LENGTH", slug: "netsuite-exceeded-max-field-length", meaning: "A value is longer than the field allows.", check: "Shorten or truncate it to the limit in the message." },
+  { code: "BIN_ITEM_UNAVAILBL", slug: "netsuite-bin-item-unavailbl", meaning: "The bin is not available for the item.", check: "Associate the bin with the item, in the right location." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
   { code: "CANT_DELETE_… (record cannot be deleted)", slug: "netsuite-record-cannot-be-deleted", meaning: "Other records depend on the one you are deleting.", check: "Make it inactive, or remove the child records and links first." },
 ];
