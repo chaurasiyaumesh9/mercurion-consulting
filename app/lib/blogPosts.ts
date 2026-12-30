@@ -14,6 +14,24 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-transaction-subsidiary-not-valid",
+    title: "Transaction Subsidiary Is Not Valid for Item in NetSuite",
+    metaTitle: "NetSuite: Transaction Subsidiary Not Valid | Mercurion",
+    description:
+      "Fix \"Transaction subsidiary is not valid for item\" and the INVALID_TRANS_SUB_ITEM, LOC, ACCT, DEPT, CLASS and ENTITY codes: share the record or pick another.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-transaction-subsidiary-not-valid-share.webp",
+  },
+  {
+    slug: "netsuite-invalid-sub",
+    title: "INVALID_SUB in NetSuite: Subsidiary Restriction Errors",
+    metaTitle: "INVALID_SUB in NetSuite: Subsidiary Errors | Mercurion",
+    description:
+      "Fix NetSuite INVALID_SUB: subsidiary restrictions incompatible with the account, bank account mismatch, single subsidiary only, and kit member subsidiaries.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-invalid-sub-share.webp",
+  },
+  {
     slug: "netsuite-user-error",
     title: "USER_ERROR in NetSuite: What It Means and How to Fix It",
     metaTitle: "USER_ERROR in NetSuite: What It Means | Mercurion",

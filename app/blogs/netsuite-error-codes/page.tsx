@@ -50,6 +50,8 @@ const recordErrors: ErrorEntry[] = [
   { code: "INVALID_RCRD_TRANSFRM", slug: "netsuite-invalid-rcrd-transfrm", meaning: "The record.transform pair or a default value is not allowed.", check: "Oracle’s Supported Transformation Types table, then defaultValues." },
   { code: "INVALID_RCRD_INITIALIZE", slug: "netsuite-invalid-rcrd-initialize", meaning: "A default value used to create the record was not accepted.", check: "That the field is a supported default, and the internal ID is valid." },
   { code: "CANT_MODIFY_SUB", slug: "netsuite-cant-modify-sub", meaning: "The entity has transactions, so its subsidiary cannot change.", check: "Add a secondary subsidiary instead, or stop imports sending it." },
+  { code: "INVALID_TRANS_SUB_ITEM (and _LOC, _ACCT, _DEPT, _CLASS, _ENTITY)", slug: "netsuite-transaction-subsidiary-not-valid", meaning: "Transaction subsidiary is not valid for the item, location, account or other record.", check: "Share the record with that subsidiary, or pick one that belongs to it." },
+  { code: "INVALID_SUB", slug: "netsuite-invalid-sub", meaning: "Subsidiary restrictions on two records do not fit together.", check: "Line up the subsidiaries of the item and its accounts, or pick the right bank account." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
   { code: "CANT_DELETE_… (record cannot be deleted)", slug: "netsuite-record-cannot-be-deleted", meaning: "Other records depend on the one you are deleting.", check: "Make it inactive, or remove the child records and links first." },
 ];

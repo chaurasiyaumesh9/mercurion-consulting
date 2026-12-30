@@ -187,6 +187,7 @@ export default function InvalidKeyOrRefPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-transaction-subsidiary-not-valid" className={linkClass}>Transaction subsidiary is not valid</Link>: the record is not shared with the transaction&apos;s subsidiary.</li>
         <li><Link href="/blogs/netsuite-csv-import-errors" className={linkClass}>NetSuite CSV import errors</Link>: the common import messages and their fixes in one place.</li>
         <li><Link href="/blogs/netsuite-rcrd-dsnt-exist" className={linkClass}>RCRD_DSNT_EXIST</Link>: the record you load is not found for that type.</li>
         <li><Link href="/blogs/netsuite-sss-record-type-mismatch" className={linkClass}>SSS_RECORD_TYPE_MISMATCH</Link>: the record exists, but it is a different type.</li>

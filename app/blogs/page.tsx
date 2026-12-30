@@ -98,6 +98,8 @@ const topics = [
       "netsuite-sss-invalid-type-arg",
       "netsuite-missing-reqd-fld",
       "netsuite-cant-modify-sub",
+      "netsuite-transaction-subsidiary-not-valid",
+      "netsuite-invalid-sub",
       "netsuite-sss-invalid-url",
       "netsuite-invalid-rcrd-initialize",
       "netsuite-ws-concur-session-disallwd",

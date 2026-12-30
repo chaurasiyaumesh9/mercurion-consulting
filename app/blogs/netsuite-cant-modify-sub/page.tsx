@@ -115,6 +115,7 @@ export default function CantModifySubPost() {
 
       <H2>Related errors</H2>
       <ul className="[overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-invalid-sub" className={linkClass}>INVALID_SUB</Link>: subsidiary restrictions on two records do not fit together.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference value NetSuite does not accept, often a subsidiary mismatch.</li>
         <li><Link href="/blogs/netsuite-dup-entity" className={linkClass}>DUP_ENTITY</Link>: the entity already exists.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>
