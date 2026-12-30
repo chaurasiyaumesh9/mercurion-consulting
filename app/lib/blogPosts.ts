@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-request-time-exceeded",
+    title: "SSS_REQUEST_TIME_EXCEEDED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_REQUEST_TIME_EXCEEDED in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_REQUEST_TIME_EXCEEDED in SuiteScript: Oracle's 5-second connect and 45-second request limits, slow APIs, big payloads and safe retries.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-request-time-exceeded-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-srch-operator",
+    title: "SSS_INVALID_SRCH_OPERATOR in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SRCH_OPERATOR in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_SRCH_OPERATOR in SuiteScript: which search operators each field type supports, from Oracle's table, and the usual anyof mistakes.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-invalid-srch-operator-share.webp",
+  },
+  {
+    slug: "netsuite-sss-file-content-size-exceeded",
+    title: "SSS_FILE_CONTENT_SIZE_EXCEEDED in NetSuite: Fixes",
+    metaTitle: "SSS_FILE_CONTENT_SIZE_EXCEEDED: 10 MB Fix | Mercurion",
+    description:
+      "Fix SSS_FILE_CONTENT_SIZE_EXCEEDED in SuiteScript: the 10 MB N/file limit, reading big CSVs with lines.iterator and writing them with appendLine.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-file-content-size-exceeded-share.webp",
+  },
+  {
     slug: "suitescript-governance-calculator",
     title: "SuiteScript Governance Calculator: Usage Units by API and Script Type",
     metaTitle: "SuiteScript Governance Calculator | Mercurion",

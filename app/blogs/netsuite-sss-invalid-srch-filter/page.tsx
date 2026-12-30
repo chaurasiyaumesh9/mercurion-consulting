@@ -192,6 +192,7 @@ export default function InvalidSearchFilterPost() {
 
       <H2>Related SuiteScript errors</H2>
       <ul>
+        <li><Link href="/blogs/netsuite-sss-invalid-srch-operator" className={linkClass}>SSS_INVALID_SRCH_OPERATOR</Link>: the operator does not suit the field type, with Oracle&apos;s operator table.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-srch-col" className={linkClass}>SSS_INVALID_SRCH_COL</Link>: a search column is not valid.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-srch-column-join" className={linkClass}>SSS_INVALID_SRCH_COLUMN_JOIN</Link>: a column&apos;s join is not valid.</li>
         <li><Link href="/blogs/netsuite-sss-search-timeout" className={linkClass}>SSS_SEARCH_TIMEOUT</Link>: the search took too long.</li>

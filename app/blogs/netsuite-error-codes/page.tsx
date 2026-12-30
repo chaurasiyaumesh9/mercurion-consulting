@@ -20,6 +20,7 @@ const limitErrors: ErrorEntry[] = [
   { code: "SSS_TIME_LIMIT_EXCEEDED", slug: "netsuite-sss-time-limit-exceeded", meaning: "The script ran longer than its script type allows.", check: "Log the elapsed time to find the slow step." },
   { code: "SSS_INSTRUCTION_COUNT_EXCEEDED", slug: "netsuite-sss-instruction-count-exceeded", meaning: "The script did too much JavaScript work in one run.", check: "Loops that never end, and loops inside loops." },
   { code: "SSS_REQUEST_LIMIT_EXCEEDED", slug: "netsuite-sss-request-limit-exceeded", meaning: "Too many requests reached the account at once.", check: "Jobs that start together, and the Integration Governance page." },
+  { code: "SSS_FILE_CONTENT_SIZE_EXCEEDED", slug: "netsuite-sss-file-content-size-exceeded", meaning: "A script tried to hold more than 10 MB of file content in memory.", check: "getContents on big files; read with lines.iterator instead." },
 ];
 
 const searchErrors: ErrorEntry[] = [
@@ -28,6 +29,7 @@ const searchErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_SRCH_COL", slug: "netsuite-sss-invalid-srch-col", meaning: "A search column is not valid for that search.", check: "The field ID, and whether the field needs a join." },
   { code: "SSS_INVALID_SRCH_COLUMN_JOIN", slug: "netsuite-sss-invalid-srch-column-join", meaning: "A column uses a join NetSuite does not recognise.", check: "The join ID in the Search Joins table of the Records Browser." },
   { code: "SSS_INVALID_SRCH_FILTER", slug: "netsuite-sss-invalid-srch-filter", meaning: "A filter has a value, operator or field NetSuite cannot use.", check: "Internal IDs for list fields, and the operator for the field type." },
+  { code: "SSS_INVALID_SRCH_OPERATOR", slug: "netsuite-sss-invalid-srch-operator", meaning: "A filter uses an operator that does not suit the field type.", check: "anyof for List/Record fields, and the search.Operator enum." },
   { code: "SSS_INVALID_SRCH_COLUMN_SUM", slug: "netsuite-sss-invalid-srch-column-sum", meaning: "A column has a summary type NetSuite does not accept.", check: "search.Summary values, and Sum or Average only on numbers." },
 ];
 
@@ -69,6 +71,7 @@ const loginErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_HEADER", slug: "netsuite-sss-invalid-header", meaning: "A script set a blocked or invalid header.", check: "Location, Server and security headers on Suitelet responses." },
   { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
+  { code: "SSS_REQUEST_TIME_EXCEEDED", slug: "netsuite-sss-request-time-exceeded", meaning: "A call to an outside server took longer than NetSuite allows.", check: "5 seconds to connect, 45 to send: time the call, send less." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
 ];
 

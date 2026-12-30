@@ -161,6 +161,7 @@ export default function SssConnectionTimeOutPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2">
+        <li><Link href="/blogs/netsuite-sss-request-time-exceeded" className={linkClass}>SSS_REQUEST_TIME_EXCEEDED</Link>: the call connected but took too long, with fixes for slow APIs and big payloads.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-host-cert" className={linkClass}>SSS_INVALID_HOST_CERT</Link>: NetSuite does not trust the server&apos;s certificate.</li>
         <li><Link href="/blogs/netsuite-sss-request-limit-exceeded" className={linkClass}>SSS_REQUEST_LIMIT_EXCEEDED</Link>: too many requests to NetSuite at once.</li>
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: the whole script ran too long.</li>
