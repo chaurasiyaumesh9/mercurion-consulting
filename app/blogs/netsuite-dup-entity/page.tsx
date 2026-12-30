@@ -170,6 +170,7 @@ export default function DupEntityPost() {
         <li><Link href="/blogs/netsuite-please-enter-values-for" className={linkClass}>Please enter value(s) for</Link>: required fields are empty on the record you are saving.</li>
         <li><Link href="/blogs/netsuite-invalid-key-or-ref" className={linkClass}>INVALID_KEY_OR_REF</Link>: a reference field has an ID NetSuite will not accept.</li>
         <li><Link href="/blogs/celigo-netsuite-errors" className={linkClass}>Common Celigo NetSuite errors</Link>, including duplicate orders from a sync.</li>
+        <li><Link href="/blogs/netsuite-unique-cust-id-reqd" className={linkClass}>UNIQUE_CUST_ID_REQD</Link>: another customer already has that Customer ID.</li>
       </ul>
     </ArticleLayout>
   );

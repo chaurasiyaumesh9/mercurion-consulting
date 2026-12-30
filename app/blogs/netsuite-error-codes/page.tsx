@@ -41,6 +41,7 @@ const recordErrors: ErrorEntry[] = [
   { code: "Please enter value(s) for", slug: "netsuite-please-enter-values-for", meaning: "Required fields are empty.", check: "The fields listed after the colon, including ones the UI fills in." },
   { code: "MISSING_REQD_FLD", slug: "netsuite-missing-reqd-fld", meaning: "A SOAP request left a mandatory field empty.", check: "The field in the message, and the custom form the request uses." },
   { code: "DUP_ENTITY", slug: "netsuite-dup-entity", meaning: "The entity would duplicate one that already exists.", check: "An entity saved search on External ID." },
+  { code: "UNIQUE_CUST_ID_REQD", slug: "netsuite-unique-cust-id-reqd", meaning: "Another customer already has that Customer ID.", check: "Match on external ID before creating, or use auto-numbering." },
   { code: "RCRD_DSNT_EXIST", slug: "netsuite-rcrd-dsnt-exist", meaning: "No record with that ID for that record type.", check: "The type, whether it was deleted, and sandbox versus production." },
   { code: "SSS_RECORD_TYPE_MISMATCH", slug: "netsuite-sss-record-type-mismatch", meaning: "The record exists but is a different type.", check: "Load it with its real type, such as a search result’s recordType." },
   { code: "INVALID_RCRD_TYPE", slug: "netsuite-invalid-rcrd-type", meaning: "NetSuite did not accept the record type.", check: "The record.Type enum, custom record IDs, and turned-off features." },
@@ -50,6 +51,7 @@ const recordErrors: ErrorEntry[] = [
   { code: "INVALID_RCRD_INITIALIZE", slug: "netsuite-invalid-rcrd-initialize", meaning: "A default value used to create the record was not accepted.", check: "That the field is a supported default, and the internal ID is valid." },
   { code: "CANT_MODIFY_SUB", slug: "netsuite-cant-modify-sub", meaning: "The entity has transactions, so its subsidiary cannot change.", check: "Add a secondary subsidiary instead, or stop imports sending it." },
   { code: "RCRD_LOCKED_BY_WF", slug: "netsuite-rcrd-locked-by-wf", meaning: "A workflow’s Lock Record action locked the record.", check: "The workflow, and the action’s Contexts field." },
+  { code: "CANT_DELETE_… (record cannot be deleted)", slug: "netsuite-record-cannot-be-deleted", meaning: "Other records depend on the one you are deleting.", check: "Make it inactive, or remove the child records and links first." },
 ];
 
 const scriptErrors: ErrorEntry[] = [
@@ -63,6 +65,7 @@ const scriptErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_UI_OBJECT_TYPE", slug: "netsuite-sss-invalid-ui-object-type", meaning: "A method was used on the wrong kind of field or UI object.", check: "insertSelectOption works only on custpage select fields." },
   { code: "SSS_STACK_FRAME_DEPTH_EXCEEDED", slug: "netsuite-sss-stack-frame-depth-exceeded", meaning: "Functions called each other until the call stack ran out.", check: "Recursion with no exit, and fieldChanged loops." },
   { code: "UNEXPECTED_ERROR", slug: "netsuite-unexpected-error", meaning: "NetSuite’s catch-all error; the message names no cause.", check: "Save the Error ID and check scripts on the record." },
+  { code: "USER_ERROR", slug: "netsuite-user-error", meaning: "A general error code: the message carries the real cause.", check: "o:errorDetails in REST, a 429 means retry; scripts and workflows." },
 ];
 
 const loginErrors: ErrorEntry[] = [

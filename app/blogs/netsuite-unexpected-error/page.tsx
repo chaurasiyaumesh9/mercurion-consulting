@@ -159,6 +159,7 @@ export default function UnexpectedErrorPost() {
         <li><Link href="/blogs/netsuite-invalid-login-attempt" className={linkClass}>INVALID_LOGIN_ATTEMPT</Link>: the request did not log in.</li>
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: a script ran too long.</li>
         <li><Link href="/blogs/netsuite-please-enter-values-for" className={linkClass}>Please enter value(s) for</Link>: required fields are empty.</li>
+        <li><Link href="/blogs/netsuite-user-error" className={linkClass}>USER_ERROR</Link>: a general error whose message carries the cause.</li>
       </ul>
     </ArticleLayout>
   );

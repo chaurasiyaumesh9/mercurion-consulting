@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-user-error",
+    title: "USER_ERROR in NetSuite: What It Means and How to Fix It",
+    metaTitle: "USER_ERROR in NetSuite: What It Means | Mercurion",
+    description:
+      "USER_ERROR in NetSuite is a general code: how to read the real message in REST, SOAP and scripts, the 429 concurrency case, and errors from workflows.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-user-error-share.webp",
+  },
+  {
+    slug: "netsuite-unique-cust-id-reqd",
+    title: "UNIQUE_CUST_ID_REQD in NetSuite: Stop Duplicate Customers",
+    metaTitle: "UNIQUE_CUST_ID_REQD in NetSuite: Fix | Mercurion",
+    description:
+      "Fix UNIQUE_CUST_ID_REQD (a customer record with this ID already exists) in NetSuite integrations and imports: match on external ID and auto-numbering.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-unique-cust-id-reqd-share.webp",
+  },
+  {
+    slug: "netsuite-record-cannot-be-deleted",
+    title: "NetSuite Record Cannot Be Deleted: CANT_DELETE Errors",
+    metaTitle: "NetSuite Record Cannot Be Deleted: Fixes | Mercurion",
+    description:
+      "Why a NetSuite record cannot be deleted: the common CANT_DELETE error codes and Oracle's messages, how to find what depends on it, and when to go inactive.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-record-cannot-be-deleted-share.webp",
+  },
+  {
     slug: "netsuite-invalid-script-deployment-id",
     title: "INVALID_SCRIPT_DEPLOYMENT_ID_1 in NetSuite: Fixes",
     metaTitle: "INVALID_SCRIPT_DEPLOYMENT_ID_1 in NetSuite | Mercurion",
