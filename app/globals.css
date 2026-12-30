@@ -132,3 +132,8 @@
   }
 }
 
+
+/* Lift the floating buttons above the blog popup bar on phones. */
+.popup-bar-open [data-floating] {
+  transform: translateY(-64px);
+}

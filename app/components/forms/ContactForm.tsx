@@ -32,7 +32,14 @@ const INITIAL_FORM: FormState = {
   attachment: null,
 };
 
-export default function ContactForm() {
+type ContactFormProps = {
+  /** Sent with the enquiry and the contact_form_submit event. */
+  formName?: string;
+};
+
+export default function ContactForm({
+  formName = "contact_form",
+}: ContactFormProps = {}) {
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<Status>("idle");
@@ -98,6 +105,8 @@ export default function ContactForm() {
       formData.append("company", form.company);
       formData.append("message", form.message);
       appendLeadSource(formData);
+      formData.append("formName", formName);
+      formData.append("formPage", window.location.pathname);
       if (IS_CAPTCHA_ENABLED) {
         formData.append("cf-turnstile-response", captchaToken);
       }
@@ -121,7 +130,7 @@ export default function ContactForm() {
       }
 
       pushDataLayerEvent("contact_form_submit", {
-        form_name: "contact_form",
+        form_name: formName,
         page_path: window.location.pathname,
       });
 

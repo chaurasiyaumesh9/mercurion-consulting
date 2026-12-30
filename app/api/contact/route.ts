@@ -97,6 +97,11 @@ export async function POST(req: Request) {
     const company = formData.get("company");
     const message = formData.get("message");
     const file = formData.get("attachment") as File | null;
+    const formNameValue = formData.get("formName");
+    const isBlogPopup = formNameValue === "blog_popup";
+    const formPageValue = formData.get("formPage");
+    const formPage =
+      typeof formPageValue === "string" ? formPageValue.slice(0, 200) : "";
 
     const leadSourceHtml = LEAD_SOURCE_FIELDS.map(([field, label]) => {
       const value = formData.get(field);
@@ -136,7 +141,7 @@ export async function POST(req: Request) {
       // ⭐ CC YOU
       cc: "chaurasiyaumesh9@gmail.com",
 
-      subject: `New Enquiry from ${name}`,
+      subject: `New Enquiry from ${name}${isBlogPopup ? " (blog popup)" : ""}`,
 
       html: `
         <h3>New Website Enquiry</h3>
@@ -151,6 +156,8 @@ export async function POST(req: Request) {
 
         <hr>
         <h4>Lead source</h4>
+        <p><b>Form:</b> ${isBlogPopup ? "Blog popup" : "Contact form"}</p>
+        <p><b>Page with the form:</b> ${escapeHtml(formPage || "not available")}</p>
         ${leadSourceHtml}
       `,
 

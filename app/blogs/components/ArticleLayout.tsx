@@ -5,6 +5,8 @@ import type { ReactNode } from "react";
 import { Footer } from "@/app/components/layout/Footer";
 import { Navigation } from "@/app/components/layout/Navigation";
 import { type BlogPost, formatPostDate } from "@/app/lib/blogPosts";
+import { BlogLeadPopup } from "./BlogLeadPopup";
+import { getPopupCopy } from "./popupCopy";
 import {
   getBlogPostingSchema,
   getFaqPageSchema,
@@ -319,6 +321,7 @@ export function ArticleLayout({
       </main>
 
       <Footer />
+      <BlogLeadPopup copy={getPopupCopy(post)} />
     </div>
   );
 }

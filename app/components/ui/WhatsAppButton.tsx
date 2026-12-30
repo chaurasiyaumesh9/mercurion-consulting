@@ -16,6 +16,7 @@ export function WhatsAppButton() {
       title="Chat with us on WhatsApp"
       eventName="whatsapp_click"
       eventParams={{ link_location: "floating_button" }}
+      data-floating=""
       className="fixed bottom-6 right-6 z-50 h-14 w-14 rounded-full bg-[#25D366] text-white shadow-lg inline-flex items-center justify-center transition-colors hover:bg-[#1DA851] focus:outline-none focus:ring-2 focus:ring-[#0F3D3E] focus:ring-offset-2 print:hidden"
     >
       <svg
