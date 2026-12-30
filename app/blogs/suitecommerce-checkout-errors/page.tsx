@@ -170,6 +170,9 @@ export default function CheckoutErrorsPost() {
       <p>
         If guests see &quot;NOT ALLOWED&quot; when they try to check out, that has its own causes; see our guide to <Link href="/blogs/suitecommerce-guest-checkout-not-allowed" className={linkClass}>SuiteCommerce guest checkout and the NOT ALLOWED error</Link>. If the same release has several of these bugs, read <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>what to check before a SuiteCommerce Advanced upgrade</Link>.
       </p>
+      <p>
+        If the error comes from a custom checkout extension, our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer services</Link> page explains how we find and fix checkout problems.
+      </p>
     </ArticleLayout>
   );
 }

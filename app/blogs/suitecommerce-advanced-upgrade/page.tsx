@@ -192,6 +192,9 @@ export default function SuiteCommerceAdvancedUpgradePost() {
         Thinking of leaving SCA instead of upgrading it? See <Link href="/blogs/suitecommerce-advanced-to-suitecommerce" className={linkClass}>SuiteCommerce Advanced to SuiteCommerce: should you migrate?</Link>{" "}
         Your storefront scripts are a separate question. See <Link href="/blogs/suitecommerce-suitescript-2-1" className={linkClass}>whether SuiteCommerce needs to move to SuiteScript 2.1</Link>. For the mistakes that make upgrades harder, see <Link href="/blogs/common-suitecommerce-mistakes" className={linkClass}>common SuiteCommerce mistakes</Link>. To choose someone for the work, see <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>how to hire a SuiteCommerce developer</Link>.
       </p>
+      <p>
+        Planning an upgrade? We work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce Advanced developer</Link> on upgrades, sorting customizations and rebuilding core edits as extensions.
+      </p>
     </ArticleLayout>
   );
 }

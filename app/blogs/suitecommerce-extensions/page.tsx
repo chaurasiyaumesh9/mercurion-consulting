@@ -174,6 +174,9 @@ export default function SuiteCommerceExtensionsPost() {
       <p>
         Extensions are the right tool when the store needs new behaviour that settings cannot give. Examples from our own work include live shipping rates in checkout, which we describe in our guide to <Link href="/blogs/shiphawk-live-rates-suitecommerce-checkout" className={linkClass}>ShipHawk rates in SuiteCommerce checkout</Link>, <Link href="/blogs/suitecommerce-preorders-backorders" className={linkClass}>preorders and backorders</Link> in the same cart, and a <Link href="/blogs/suitecommerce-gift-with-purchase" className={linkClass}>gift with purchase</Link>. You can read more on our <Link href="/case-studies" className={linkClass}>case studies</Link> page.
       </p>
+      <p>
+        Need an extension built? See our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer services</Link>.
+      </p>
     </ArticleLayout>
   );
 }

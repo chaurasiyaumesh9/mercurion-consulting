@@ -179,6 +179,9 @@ export default function CommonSuiteCommerceMistakesPost() {
       <p>
         Mistakes 2, 6, 7 and 8 can often be checked and fixed by a store administrator. Mistakes 1, 3 and 10, and anything that touches extensions or checkout code, usually need a SuiteCommerce developer. If you are not sure which you are dealing with, our page on <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>hiring a SuiteCommerce developer</Link> explains what to look for.
       </p>
+      <p>
+        For code-level fixes, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce development services</Link>.
+      </p>
     </ArticleLayout>
   );
 }

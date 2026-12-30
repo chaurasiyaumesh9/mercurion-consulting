@@ -180,6 +180,9 @@ export default function ShipHawkRatesPost() {
       <p>
         If your store sells preorders, also test a cart that mixes preorder and in-stock items, because it may ship in more than one delivery. See our guide to <Link href="/blogs/suitecommerce-preorders-backorders" className={linkClass}>preorders and backorders in SuiteCommerce</Link>.
       </p>
+      <p>
+        Need live rates set up in your checkout? See how we work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> on checkout and shipping integrations.
+      </p>
     </ArticleLayout>
   );
 }

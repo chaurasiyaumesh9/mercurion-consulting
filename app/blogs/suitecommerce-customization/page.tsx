@@ -289,6 +289,9 @@ export default function SuiteCommerceCustomizationPost() {
       <p>
         If you are hiring someone for the work, our guide to <Link href="/blogs/hire-suitecommerce-developer" className={linkClass}>hiring a SuiteCommerce developer</Link> lists what to ask. Before you start, read the <Link href="/blogs/common-suitecommerce-mistakes" className={linkClass}>ten common SuiteCommerce mistakes</Link> we see most often.
       </p>
+      <p>
+        If you would rather hand the work over, we work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce and SuiteCommerce Advanced developer</Link> for brands and agencies, from small template changes to custom extensions.
+      </p>
     </ArticleLayout>
   );
 }

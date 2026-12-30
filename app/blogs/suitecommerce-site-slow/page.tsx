@@ -176,6 +176,9 @@ export default function SuiteCommerceSlowPost() {
       <p>
         Oracle&apos;s <a href={PERFORMANCE} className={linkClass}>SuiteCommerce performance section</a> also links a performance checklist and standards from NetSuite&apos;s performance team. If your site was heavily customized, read <Link href="/blogs/suitecommerce-customization" className={linkClass}>how SuiteCommerce customization works</Link>, because code in the wrong place is a common cause of slow pages.
       </p>
+      <p>
+        If the cause is in custom code, a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> can profile the theme and extensions and fix the slow parts. That is work we do for brands and agencies.
+      </p>
     </ArticleLayout>
   );
 }

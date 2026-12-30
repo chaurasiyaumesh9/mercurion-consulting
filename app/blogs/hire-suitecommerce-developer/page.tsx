@@ -205,6 +205,9 @@ export default function HireSuiteCommerceDeveloperPost() {
       <p>
         Mercurion is an India-based consultancy that works with US brands and US NetSuite agencies. Umesh Chaurasiya, our founder and lead consultant, has 8+ years of experience and works on every project himself. We bill hourly, agree the starting hours with you, and usually reply within 24 to 48 hours. You can see the work in our <Link href="/case-studies" className={linkClass}>SuiteCommerce case studies</Link>.
       </p>
+      <p>
+        To see what we build and how an engagement starts, visit our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
     </ArticleLayout>
   );
 }

@@ -170,6 +170,9 @@ export default function GulpDeployErrorsPost() {
       <p>
         If gulp says it deployed and the site still looks the same, the problem is usually activation, not deployment. See <Link href="/blogs/suitecommerce-extension-not-showing" className={linkClass}>SuiteCommerce extension not showing</Link>.
       </p>
+      <p>
+        Stuck on a deploy for an SCA site? We work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce Advanced developer</Link> for brands and NetSuite agencies.
+      </p>
     </ArticleLayout>
   );
 }

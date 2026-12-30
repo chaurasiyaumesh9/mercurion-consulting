@@ -213,6 +213,9 @@ export default function ScaToSuiteCommercePost() {
       <p>
         Whatever the steps, the same good practice applies as in Oracle&apos;s upgrade guides: test on a development domain first, go live at a quiet time, and check log in, register, My Account, cart and checkout right after the switch.
       </p>
+      <p>
+        If you want help deciding or with the move itself, see how we work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce and SCA developer</Link>.
+      </p>
     </ArticleLayout>
   );
 }

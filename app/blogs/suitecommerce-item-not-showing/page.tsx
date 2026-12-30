@@ -152,6 +152,9 @@ export default function SuiteCommerceItemNotShowingPost() {
       <p>
         If the item shows on your site but not in Google, that is a different problem. See <Link href="/blogs/suitecommerce-pages-not-indexed" className={linkClass}>SuiteCommerce pages not indexed</Link>.
       </p>
+      <p>
+        If the cause is in a theme, extension or custom module, a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> can trace the search request and fix it.
+      </p>
     </ArticleLayout>
   );
 }

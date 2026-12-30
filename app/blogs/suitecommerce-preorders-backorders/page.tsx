@@ -194,6 +194,9 @@ export default function PreordersBackordersPost() {
         <li><Link href="/blogs/suitecommerce-cancel-order" className={linkClass}>A cancelled preorder</Link></li>
         <li>The day stock arrives: which orders are filled first?</li>
       </ol>
+      <p>
+        Want preorders built and tested on your store? See our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer services</Link>.
+      </p>
     </ArticleLayout>
   );
 }

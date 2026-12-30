@@ -167,6 +167,9 @@ export default function SuiteCommerceThemeDevelopmentPost() {
       <p>
         A theme also affects speed and SEO. Heavy images and fonts slow every page. Our guide to a <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>slow SuiteCommerce site</Link> covers what to check.
       </p>
+      <p>
+        Need a theme built or fixed? See how we work as a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> on themes, extensions and checkout.
+      </p>
     </ArticleLayout>
   );
 }
