@@ -140,6 +140,7 @@ export default function InvalidFormElementNamePost() {
 
       <H2>Related SuiteScript errors</H2>
       <ul className="[overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-sss-invalid-ui-object-type" className={linkClass}>SSS_INVALID_UI_OBJECT_TYPE</Link>: a method used on the wrong kind of field, such as insertSelectOption.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: a call is missing a value it needs.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-sublist-operation" className={linkClass}>SSS_INVALID_SUBLIST_OPERATION</Link>: a sublist line does not exist or cannot be changed.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>

@@ -30,6 +30,7 @@ const searchErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_SRCH_COLUMN_JOIN", slug: "netsuite-sss-invalid-srch-column-join", meaning: "A column uses a join NetSuite does not recognise.", check: "The join ID in the Search Joins table of the Records Browser." },
   { code: "SSS_INVALID_SRCH_FILTER", slug: "netsuite-sss-invalid-srch-filter", meaning: "A filter has a value, operator or field NetSuite cannot use.", check: "Internal IDs for list fields, and the operator for the field type." },
   { code: "SSS_INVALID_SRCH_OPERATOR", slug: "netsuite-sss-invalid-srch-operator", meaning: "A filter uses an operator that does not suit the field type.", check: "anyof for List/Record fields, and the search.Operator enum." },
+  { code: "SSS_INVALID_SRCH_FILTER_JOIN", slug: "netsuite-sss-invalid-srch-filter-join", meaning: "A filter uses a join NetSuite does not recognise.", check: "join = the link field ID, name = the field on the joined record." },
   { code: "SSS_INVALID_SRCH_COLUMN_SUM", slug: "netsuite-sss-invalid-srch-column-sum", meaning: "A column has a summary type NetSuite does not accept.", check: "search.Summary values, and Sum or Average only on numbers." },
 ];
 
@@ -59,6 +60,7 @@ const scriptErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_SUBLIST_OPERATION", slug: "netsuite-sss-invalid-sublist-operation", meaning: "The script used a sublist line that does not exist, or a sublist that does not allow it.", check: "The line number against getLineCount; lines start at 0." },
   { code: "INSUFFICIENT_PERMISSION", slug: "netsuite-insufficient-permission", meaning: "The role the script runs with is not allowed to do this.", check: "Which role runs the script, then the permission named in the message." },
   { code: "SSS_INVALID_FORM_ELEMENT_NAME", slug: "netsuite-sss-invalid-form-element-name", meaning: "A field or sublist was added with an ID NetSuite will not accept.", check: "The custpage prefix, lowercase, and no spaces or symbols." },
+  { code: "SSS_INVALID_UI_OBJECT_TYPE", slug: "netsuite-sss-invalid-ui-object-type", meaning: "A method was used on the wrong kind of field or UI object.", check: "insertSelectOption works only on custpage select fields." },
   { code: "SSS_STACK_FRAME_DEPTH_EXCEEDED", slug: "netsuite-sss-stack-frame-depth-exceeded", meaning: "Functions called each other until the call stack ran out.", check: "Recursion with no exit, and fieldChanged loops." },
   { code: "UNEXPECTED_ERROR", slug: "netsuite-unexpected-error", meaning: "NetSuite’s catch-all error; the message names no cause.", check: "Save the Error ID and check scripts on the record." },
 ];
@@ -72,6 +74,7 @@ const loginErrors: ErrorEntry[] = [
   { code: "SSS_INVALID_URL", slug: "netsuite-sss-invalid-url", meaning: "An https call got a URL that is not complete.", check: "The https:// and host, and url.resolveScript for Suitelets." },
   { code: "SSS_CONNECTION_TIME_OUT", slug: "netsuite-sss-connection-time-out", meaning: "A call to an outside server did not connect in time.", check: "That the host is up, and the size of the request." },
   { code: "SSS_REQUEST_TIME_EXCEEDED", slug: "netsuite-sss-request-time-exceeded", meaning: "A call to an outside server took longer than NetSuite allows.", check: "5 seconds to connect, 45 to send: time the call, send less." },
+  { code: "SSS_REQUEST_LOOP_DETECTED", slug: "netsuite-sss-request-loop-detected", meaning: "A script called back into itself over HTTPS too many times.", check: "A user event and a RESTlet that trigger each other." },
   { code: "SSS_INVALID_HOST_CERT", slug: "netsuite-sss-invalid-host-cert", meaning: "NetSuite would not trust the server’s secure connection.", check: "The URL spelling first, then the server’s certificate." },
 ];
 

@@ -165,6 +165,7 @@ export default function InvalidColumnJoinPost() {
 
       <H2>Related SuiteScript errors</H2>
       <ul>
+        <li><Link href="/blogs/netsuite-sss-invalid-srch-filter-join" className={linkClass}>SSS_INVALID_SRCH_FILTER_JOIN</Link>: the same problem in a search filter.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-srch-col" className={linkClass}>SSS_INVALID_SRCH_COL</Link>: the column itself is not valid.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-srch-filter" className={linkClass}>SSS_INVALID_SRCH_FILTER</Link>: a search filter is not valid.</li>
         <li><Link href="/blogs/netsuite-sss-search-timeout" className={linkClass}>SSS_SEARCH_TIMEOUT</Link>: the search took too long.</li>

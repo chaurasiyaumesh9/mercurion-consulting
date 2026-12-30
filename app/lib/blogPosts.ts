@@ -14,6 +14,33 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-request-loop-detected",
+    title: "SSS_REQUEST_LOOP_DETECTED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_REQUEST_LOOP_DETECTED in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_REQUEST_LOOP_DETECTED in SuiteScript: find the user event and RESTlet calling each other over HTTPS, and break the loop with a context check.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-request-loop-detected-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-ui-object-type",
+    title: "SSS_INVALID_UI_OBJECT_TYPE in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_UI_OBJECT_TYPE in NetSuite: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_UI_OBJECT_TYPE in SuiteScript: why insertSelectOption fails on standard fields, and how to use a custpage select field instead.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-invalid-ui-object-type-share.webp",
+  },
+  {
+    slug: "netsuite-sss-invalid-srch-filter-join",
+    title: "SSS_INVALID_SRCH_FILTER_JOIN in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_INVALID_SRCH_FILTER_JOIN: Fixes | Mercurion",
+    description:
+      "Fix SSS_INVALID_SRCH_FILTER_JOIN in SuiteScript: find valid join IDs in the Records Browser, set join and name correctly, and use filter expressions.",
+    publishedAt: "2026-12-30",
+    shareImage: "/blog/netsuite-sss-invalid-srch-filter-join-share.webp",
+  },
+  {
     slug: "netsuite-sss-request-time-exceeded",
     title: "SSS_REQUEST_TIME_EXCEEDED in NetSuite: Causes and Fixes",
     metaTitle: "SSS_REQUEST_TIME_EXCEEDED in NetSuite: Fixes | Mercurion",

@@ -152,6 +152,7 @@ export default function StackFrameDepthExceededPost() {
 
       <H2>Related SuiteScript errors</H2>
       <ul className="[overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-sss-request-loop-detected" className={linkClass}>SSS_REQUEST_LOOP_DETECTED</Link>: scripts calling each other in a loop over HTTPS.</li>
         <li><Link href="/blogs/netsuite-sss-instruction-count-exceeded" className={linkClass}>SSS_INSTRUCTION_COUNT_EXCEEDED</Link>: the script did too much work in one run.</li>
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: the script ran too long.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>
