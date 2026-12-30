@@ -18,6 +18,30 @@ const WHAT_CAN_I_CUSTOMIZE = `${ORACLE}/section_160978747514.html`;
 const CONFIGURE_FIRST = `${ORACLE}/article_163657338975.html`;
 const FRAMEWORK = `${ORACLE}/section_161730713682.html`;
 const RESOURCES = `${ORACLE}/section_160979742962.html`;
+const SCA_BEST = `${ORACLE}/section_4501068327.html`;
+const SCA_TEMPLATE = `${ORACLE}/section_4497747777.html`;
+const SCA_CHILD_VIEW = `${ORACLE}/section_4501478548.html`;
+const SCA_MODULE = `${ORACLE}/section_4184021456.html`;
+const SCA_OVERRIDE_BUG = `${ORACLE}/section_157125259037.html`;
+
+const codeClass =
+  "overflow-x-auto rounded-xl bg-[#0F3D3E] text-[#E2F3F1] p-5 text-[14px] leading-relaxed";
+
+const scaFileRules = [
+  ["JavaScript or TypeScript (views, models, routers)", "Extend with the prototype in a custom module", "Do not override the file. An override replaces the whole file, so fixes in a new SCA version are lost"],
+  ["Templates (.tpl)", "Override the whole file with an overrides entry in ns.package.json", "Each template can be overridden only once. Use only the data the view's getContext() returns"],
+  ["Sass", "A Sass file in a custom module that uses @extend and adds new styles", "Put only the styles you change or add in it"],
+  ["Configuration (Vinson and later)", "Custom JSON configuration files, or the Configuration Modification method", "Never edit or delete configurationManifest.json"],
+  ["Configuration (before Vinson)", "A custom module that redefines only the property you change", "Do not redefine the whole configuration object"],
+  ["Language files, images and resource files", "File override", "Each can be overridden only once, so keep all changes in one file"],
+];
+
+const scaVersions = [
+  ["Kilimanjaro and earlier", "No extension framework. Customize with the SCA developer tools", "Modules/extensions"],
+  ["Aconcagua to 2019.1", "Themes and extensions first. Developer tools only for what the Extensibility API cannot reach", "Modules/extensions (JavaScript files)"],
+  ["2019.2", "Same as above. Source modules are TypeScript", "SC_19.2_Live/extensions"],
+  ["2020.1 and later", "Same as above. Source modules are TypeScript", "SC_<version>/extensions"],
+];
 
 const ways = [
   ["Settings and tools", "Turn on or adjust what SuiteCommerce already has", "No code. Configuration record, website setup record, Site Management Tools, Theme Skin Manager", "SuiteCommerce and SCA"],
@@ -47,6 +71,11 @@ const beforeYouStart = [
 ];
 
 const faqs = [
+  {
+    question: "How do you customize SuiteCommerce Advanced safely?",
+    answer:
+      "Use themes and extensions first if the site is on Aconcagua or later. When you need the SCA developer tools, put your code in custom modules: extend JavaScript with the prototype, override templates as whole files, extend Sass with @extend, and change configuration through JSON files. Never edit the core source files, so upgrades stay possible.",
+  },
   {
     question: "What can you customize in SuiteCommerce?",
     answer:
@@ -146,6 +175,86 @@ export default function SuiteCommerceCustomizationPost() {
       </p>
       <p>
         On SCA, Oracle still recommends themes and extensions first. Use the SCA developer tools only when the Extensibility API cannot reach what you need, or when the site is on Kilimanjaro or earlier. Even then, override or extend the source code. Do not edit the source files directly, because it makes upgrades much harder. Before an upgrade, read <Link href="/blogs/suitecommerce-advanced-upgrade" className={linkClass}>what can break when you upgrade SuiteCommerce Advanced</Link>.
+      </p>
+
+      <h3 className="font-heading text-[20px] font-bold text-[#12201F]">Which method fits your SCA version?</h3>
+      <DataTable
+        label="SuiteCommerce Advanced versions and how to customize them"
+        headers={["SCA version", "How to customize", "Where custom modules go"]}
+        rows={scaVersions}
+        cardsOnPhone
+      />
+      <p>
+        Oracle&apos;s <a href={SCA_BEST} className={linkClass}>Best Practices for Customizing SCA</a> also asks for a version in every custom module name, such as <code>MyCustomModule@1.0.0</code> or <code>CaseExtension@1.0.0</code>, and every module name must be unique, even in different folders.
+      </p>
+
+      <h3 className="font-heading text-[20px] font-bold text-[#12201F]">How to change each kind of SCA file</h3>
+      <p>
+        Each kind of file has its own safe method. The aim is the same every time: keep the original code in place, so a newer SCA version can still bring its fixes.
+      </p>
+      <DataTable
+        label="How to customize each kind of SuiteCommerce Advanced file"
+        headers={["File", "Method", "Watch out for"]}
+        rows={scaFileRules}
+        cardsOnPhone
+      />
+
+      <h3 className="font-heading text-[20px] font-bold text-[#12201F]">Example: extend a view with the prototype</h3>
+      <p>
+        This follows Oracle&apos;s <a href={SCA_CHILD_VIEW} className={linkClass}>Add a Child View to a Composite View</a> example. A custom module adds a message to the header by extending <code>childViews</code> on the prototype, so the rest of <code>Header.View</code> stays as Oracle wrote it:
+      </p>
+      <pre className={codeClass} tabIndex={0} aria-label="SCA custom module that adds a child view to Header.View with the prototype">
+{`define('HeaderExtension', [
+  'Header.View',
+  'GlobalViews.Message.View'
+], function (HeaderView, GlobalViewsMessageView) {
+  'use strict';
+  return {
+    mountToApp: function (application) {
+      HeaderView.prototype.childViews.HeaderExtension = function () {
+        return new GlobalViewsMessageView({
+          message: 'Free shipping on orders over $100',
+          type: 'success',
+          closable: true
+        });
+      };
+    }
+  };
+});`}
+      </pre>
+      <p>
+        The child view only shows if the template has a place for it, such as <code>{'<div data-view="HeaderExtension"></div>'}</code>. That means a template override too. The module also needs an <code>ns.package.json</code> file and an entry in <code>distro.json</code>, as Oracle&apos;s <a href={SCA_MODULE} className={linkClass}>Create a Custom Module</a> guide shows. On 2019.2 and later the same module is written in TypeScript.
+      </p>
+
+      <h3 className="font-heading text-[20px] font-bold text-[#12201F]">Example: override a template</h3>
+      <p>
+        A template cannot be changed in parts, so you copy the whole file into your module, edit the copy, and map it in <code>ns.package.json</code>. This is the shape from Oracle&apos;s <a href={SCA_TEMPLATE} className={linkClass}>Override a Template File</a> guide for 2019.2 and later:
+      </p>
+      <pre className={codeClass} tabIndex={0} aria-label="ns.package.json with an overrides entry for the item details template">
+{`{
+  "gulp": {
+    "templates": ["Templates/*"],
+    "sass": ["Sass/**/*.scss"]
+  },
+  "overrides": {
+    "Advanced/ItemDetails/Templates/item_details.tpl": "Templates/item_details.tpl"
+  }
+}`}
+      </pre>
+      <p>
+        On 2019.1 and earlier the left side starts with <code>suitecommerce/ItemDetails@x.y.z/</code>, where x.y.z is the module version in your SCA release. Because each template can be overridden only once, Oracle suggests keeping template overrides in their own module, so several modules can extend the same view.
+      </p>
+
+      <h3 className="font-heading text-[20px] font-bold text-[#12201F]">Common SCA customization mistakes</h3>
+      <ul>
+        <li><strong>Editing the source files directly.</strong> The change is lost or clashes with the next SCA version.</li>
+        <li><strong>Overriding a JavaScript file instead of extending it.</strong> Every fix Oracle ships for that file is replaced by your copy.</li>
+        <li><strong>Two modules overriding the same template.</strong> Only one override can apply, so one change seems to vanish.</li>
+        <li><strong>Editing configurationManifest.json.</strong> It is rebuilt from the JSON configuration files on every deploy.</li>
+        <li><strong>Overrides not applying on 2018.2.</strong> A known issue with <code>gulp ssp-libraries</code>, fixed in 2019.1. Oracle gives a <a href={SCA_OVERRIDE_BUG} className={linkClass}>patch for older sites</a>.</li>
+      </ul>
+      <p>
+        If a deploy fails while you test these changes, see our guide to <Link href="/blogs/suitecommerce-gulp-deploy-errors" className={linkClass}>SuiteCommerce gulp deploy errors</Link>.
       </p>
 
       <H2>Common changes and how they are done</H2>

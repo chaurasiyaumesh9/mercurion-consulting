@@ -593,10 +593,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "suitecommerce-customization",
     title: "SuiteCommerce Customization: What You Can Change and How",
-    metaTitle: "SuiteCommerce Customization Guide (SC and SCA) | Mercurion",
+    metaTitle: "SuiteCommerce and Advanced (SCA) Customization | Mercurion",
     description:
-      "SuiteCommerce and SuiteCommerce Advanced customization: what you can change without code, when to use a theme or an extension, and when to touch SCA code.",
+      "SuiteCommerce and SuiteCommerce Advanced customization: settings, themes, extensions, and how to extend SCA JavaScript, templates and Sass safely.",
     publishedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     shareImage: "/blog/suitecommerce-customization-share.webp",
   },
   {
