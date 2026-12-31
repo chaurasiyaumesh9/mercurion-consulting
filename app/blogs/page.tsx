@@ -105,6 +105,7 @@ const topics = [
       "netsuite-transaction-subsidiary-not-valid",
       "netsuite-invalid-sub",
       "netsuite-trans-unbalncd",
+      "netsuite-closed-tran-prd",
       "netsuite-invalid-amt",
       "netsuite-cant-create-ship-label",
       "netsuite-dup-rcrd",

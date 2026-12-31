@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-closed-tran-prd",
+    title: "CLOSED_TRAN_PRD in NetSuite: Closed Period Errors and Fixes",
+    metaTitle: "CLOSED_TRAN_PRD: NetSuite Closed Period Fix | Mercurion",
+    description:
+      "CLOSED_TRAN_PRD means a NetSuite save would change a closed period. See locked vs closed periods, the related codes and fixes for scripts and imports.",
+    publishedAt: "2026-12-31",
+    shareImage: "/blog/netsuite-closed-tran-prd-share.webp",
+  },
+  {
     slug: "netsuite-sss-memory-usage-exceeded",
     title: "SSS_MEMORY_USAGE_EXCEEDED in NetSuite: Causes and Fixes",
     metaTitle: "SSS_MEMORY_USAGE_EXCEEDED: NetSuite Fix | Mercurion",

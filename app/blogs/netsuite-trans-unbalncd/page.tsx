@@ -140,6 +140,7 @@ export default function TransUnbalncdPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-closed-tran-prd" className={linkClass}>CLOSED_TRAN_PRD</Link>: the save would change a closed accounting period.</li>
         <li><Link href="/blogs/netsuite-invalid-amt" className={linkClass}>INVALID_AMT</Link>: amount applied greater than total payments and credits.</li>
         <li><Link href="/blogs/netsuite-user-error" className={linkClass}>USER_ERROR</Link>: such as &quot;Inventory items must have a positive amount&quot;.</li>
         <li><Link href="/blogs/netsuite-invalid-fld-value" className={linkClass}>INVALID_FLD_VALUE</Link>: a value the field does not accept.</li>
