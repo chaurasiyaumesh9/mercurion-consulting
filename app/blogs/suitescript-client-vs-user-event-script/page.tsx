@@ -194,6 +194,7 @@ export default function ClientVsUserEventPost() {
 
       <H2>Related guides</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-workflow-vs-suitescript" className={linkClass}>Workflow vs SuiteScript</Link>: when a workflow is enough and when you need a script.</li>
         <li><Link href="/blogs/suitescript-map-reduce-vs-scheduled-script" className={linkClass}>Map/reduce vs scheduled script</Link>: choosing between the two server scripts for batch work.</li>
         <li><Link href="/blogs/suitescript-governance-calculator" className={linkClass}>SuiteScript governance calculator</Link>: add up usage units per script type.</li>
         <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: when a script runs out of units.</li>

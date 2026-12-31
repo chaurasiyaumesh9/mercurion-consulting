@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-workflow-vs-suitescript",
+    title: "NetSuite Workflow vs SuiteScript: When to Use Each",
+    metaTitle: "NetSuite Workflow vs SuiteScript: Which to Use | Mercurion",
+    description:
+      "NetSuite workflow or SuiteScript? Compare what each can do, governance, sublists and integrations, and when to combine them with a workflow action script.",
+    publishedAt: "2026-12-31",
+    shareImage: "/blog/netsuite-workflow-vs-suitescript-share.webp",
+  },
+  {
     slug: "netsuite-closed-tran-prd",
     title: "CLOSED_TRAN_PRD in NetSuite: Closed Period Errors and Fixes",
     metaTitle: "CLOSED_TRAN_PRD: NetSuite Closed Period Fix | Mercurion",
