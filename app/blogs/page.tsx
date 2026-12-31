@@ -150,6 +150,7 @@ const topics = [
       "netsuite-sss-invalid-srch-column-join",
       "netsuite-sss-search-timeout",
       "netsuite-sss-instruction-count-exceeded",
+      "netsuite-sss-memory-usage-exceeded",
       "netsuite-sss-file-content-size-exceeded",
       "netsuite-sss-invalid-sublist-operation",
       "netsuite-insufficient-permission",

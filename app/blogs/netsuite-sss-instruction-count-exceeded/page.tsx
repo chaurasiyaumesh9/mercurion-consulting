@@ -193,7 +193,8 @@ export default function InstructionCountPost() {
         rows={relatedTable}
         cardsOnPhone
       />
-      <ul>
+      <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-sss-memory-usage-exceeded" className={linkClass}>SSS_MEMORY_USAGE_EXCEEDED</Link>: the script held too much data in memory.</li>
         <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: too many governance units.</li>
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: the script ran too long.</li>
         <li><Link href="/blogs/netsuite-sss-search-timeout" className={linkClass}>SSS_SEARCH_TIMEOUT</Link>: one search took too long.</li>

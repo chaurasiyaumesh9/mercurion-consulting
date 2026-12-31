@@ -157,6 +157,7 @@ export default function SssFileContentSizeExceededPost() {
 
       <H2>Similar errors</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-sss-memory-usage-exceeded" className={linkClass}>SSS_MEMORY_USAGE_EXCEEDED</Link>: the script held too much data in memory.</li>
         <li><Link href="/blogs/netsuite-sss-instruction-count-exceeded" className={linkClass}>SSS_INSTRUCTION_COUNT_EXCEEDED</Link>: the script did too much work in one run.</li>
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: the script ran too long.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-type-arg" className={linkClass}>SSS_INVALID_TYPE_ARG</Link>: a wrong file.Type passed to file.create.</li>

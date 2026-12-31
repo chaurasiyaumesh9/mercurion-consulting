@@ -19,6 +19,7 @@ const limitErrors: ErrorEntry[] = [
   { code: "SSS_USAGE_LIMIT_EXCEEDED", slug: "netsuite-sss-usage-limit-exceeded", meaning: "The script ran out of governance units.", check: "Calls that repeat inside a loop, such as load and save." },
   { code: "SSS_TIME_LIMIT_EXCEEDED", slug: "netsuite-sss-time-limit-exceeded", meaning: "The script ran longer than its script type allows.", check: "Log the elapsed time to find the slow step." },
   { code: "SSS_INSTRUCTION_COUNT_EXCEEDED", slug: "netsuite-sss-instruction-count-exceeded", meaning: "The script did too much JavaScript work in one run.", check: "Loops that never end, and loops inside loops." },
+  { code: "SSS_MEMORY_USAGE_EXCEEDED", slug: "netsuite-sss-memory-usage-exceeded", meaning: "The script held too much data in memory at once.", check: "Search results stored in one array, big files, huge strings." },
   { code: "SSS_REQUEST_LIMIT_EXCEEDED", slug: "netsuite-sss-request-limit-exceeded", meaning: "Too many requests reached the account at once.", check: "Jobs that start together, and the Integration Governance page." },
   { code: "SSS_FILE_CONTENT_SIZE_EXCEEDED", slug: "netsuite-sss-file-content-size-exceeded", meaning: "A script tried to hold more than 10 MB of file content in memory.", check: "getContents on big files; read with lines.iterator instead." },
 ];

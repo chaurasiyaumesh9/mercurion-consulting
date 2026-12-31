@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-memory-usage-exceeded",
+    title: "SSS_MEMORY_USAGE_EXCEEDED in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_MEMORY_USAGE_EXCEEDED: NetSuite Fix | Mercurion",
+    description:
+      "SSS_MEMORY_USAGE_EXCEEDED means a NetSuite script held too much data in memory. See the limits Oracle publishes and how to fix searches, files and map/reduce.",
+    publishedAt: "2026-12-31",
+    shareImage: "/blog/netsuite-sss-memory-usage-exceeded-share.webp",
+  },
+  {
     slug: "hire-netsuite-integration-developer",
     title: "How to Hire a NetSuite Integration Developer",
     metaTitle: "Hire a NetSuite Integration Developer | Mercurion",
