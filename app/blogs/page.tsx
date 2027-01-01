@@ -159,6 +159,7 @@ const topics = [
       "netsuite-sss-usage-limit-exceeded",
       "netsuite-sss-request-limit-exceeded",
       "netsuite-sss-missing-reqd-argument",
+      "netsuite-sss-author-must-be-employee",
       "netsuite-split-sales-order",
       "netsuite-ai-connector-permissions",
     ],

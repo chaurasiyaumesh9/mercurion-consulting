@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-sss-author-must-be-employee",
+    title: "SSS_AUTHOR_MUST_BE_EMPLOYEE in NetSuite: Causes and Fixes",
+    metaTitle: "SSS_AUTHOR_MUST_BE_EMPLOYEE: NetSuite Fix | Mercurion",
+    description:
+      "SSS_AUTHOR_MUST_BE_EMPLOYEE means the email author in your NetSuite script is not an employee. Causes, fixes and safer email.send code.",
+    publishedAt: "2027-01-01",
+    shareImage: "/blog/netsuite-sss-author-must-be-employee-share.webp",
+  },
+  {
     slug: "netsuite-workflow-vs-suitescript",
     title: "NetSuite Workflow vs SuiteScript: When to Use Each",
     metaTitle: "NetSuite Workflow vs SuiteScript: Which to Use | Mercurion",

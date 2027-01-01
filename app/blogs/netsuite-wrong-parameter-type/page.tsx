@@ -129,6 +129,7 @@ export default function WrongParameterTypePost() {
       <ul className="[overflow-wrap:anywhere]">
         <li><Link href="/blogs/netsuite-sss-invalid-type-arg" className={linkClass}>SSS_INVALID_TYPE_ARG</Link>: the same kind of problem on other APIs, such as file.create and runSuiteQL.</li>
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: the parameter was not passed at all.</li>
+        <li><Link href="/blogs/netsuite-sss-author-must-be-employee" className={linkClass}>SSS_AUTHOR_MUST_BE_EMPLOYEE</Link>: the email sender is not an employee.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>
       </ul>
     </ArticleLayout>

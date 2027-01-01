@@ -234,6 +234,7 @@ export default function MissingArgumentPost() {
         <li><Link href="/blogs/netsuite-sss-invalid-srch-col" className={linkClass}>SSS_INVALID_SRCH_COL</Link>: a search column name is wrong.</li>
         <li><Link href="/blogs/netsuite-sss-invalid-sublist-operation" className={linkClass}>SSS_INVALID_SUBLIST_OPERATION</Link>: a sublist line or field does not exist.</li>
         <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: the script ran out of governance units.</li>
+        <li><Link href="/blogs/netsuite-sss-author-must-be-employee" className={linkClass}>SSS_AUTHOR_MUST_BE_EMPLOYEE</Link>: the email sender is not an employee.</li>
       </ul>
     </ArticleLayout>
   );
