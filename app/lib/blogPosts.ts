@@ -428,7 +428,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-invalid-search",
     title: "INVALID_SEARCH in NetSuite: Causes and Fixes",
-    metaTitle: "INVALID_SEARCH in NetSuite: Causes and Fixes | Mercurion",
+    metaTitle: "INVALID_SEARCH: That Search Does Not Exist in NetSuite",
     description:
       "INVALID_SEARCH means NetSuite could not find the saved search a script asked for. Check the customsearch ID, the account, and options.type for standalone types.",
     publishedAt: "2026-12-28",
@@ -573,7 +573,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-unexpected-error",
     title: "UNEXPECTED_ERROR in NetSuite: How to Find the Cause",
-    metaTitle: "UNEXPECTED_ERROR in NetSuite: What to Do | Mercurion",
+    metaTitle: "NetSuite \"An Unexpected Error Occurred\": What to Do",
     description:
       "Fix UNEXPECTED_ERROR in NetSuite: save the Error ID, check scripts on the record and the data, and know when to contact Customer Support. Based on Oracle.",
     publishedAt: "2026-12-26",
@@ -582,7 +582,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-invalid-login-attempt",
     title: "INVALID_LOGIN_ATTEMPT in NetSuite: Causes and Fixes",
-    metaTitle: "INVALID_LOGIN_ATTEMPT in NetSuite: Fixes | Mercurion",
+    metaTitle: "Invalid Login Attempt in NetSuite (INVALID_LOGIN_ATTEMPT)",
     description:
       "Fix INVALID_LOGIN_ATTEMPT in NetSuite RESTlets, REST and SOAP: read the Login Audit Trail, then fix InvalidSignature, NonceUsed, timestamps and tokens.",
     publishedAt: "2026-12-26",
@@ -627,7 +627,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-invalid-fld-value",
     title: "INVALID_FLD_VALUE in NetSuite: Causes and Fixes",
-    metaTitle: "INVALID_FLD_VALUE in NetSuite: Fixes | Mercurion",
+    metaTitle: "INVALID_FLD_VALUE: You Have Entered an Invalid Field Value",
     description:
       "Fix INVALID_FLD_VALUE (You have entered an Invalid Field Value) in SuiteScript and CSV imports: date objects, number formats, setText and date preferences.",
     publishedAt: "2026-12-25",
@@ -645,7 +645,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-invalid-key-or-ref",
     title: "INVALID_KEY_OR_REF in NetSuite: Causes and Fixes",
-    metaTitle: "INVALID_KEY_OR_REF in NetSuite: Fixes | Mercurion",
+    metaTitle: "INVALID_KEY_OR_REF: Invalid Reference Key in NetSuite",
     description:
       "Fix INVALID_KEY_OR_REF (Invalid reference key) in SuiteScript, CSV imports and integrations: wrong IDs, names sent as IDs, and values a field will not accept.",
     publishedAt: "2026-12-25",
@@ -672,7 +672,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-rcrd-locked-by-wf",
     title: "RCRD_LOCKED_BY_WF in NetSuite: Causes and Fixes",
-    metaTitle: "RCRD_LOCKED_BY_WF in NetSuite: Fixes | Mercurion",
+    metaTitle: "RCRD_LOCKED_BY_WF: Record Locked by a Workflow in NetSuite",
     description:
       "Fix RCRD_LOCKED_BY_WF when a workflow Lock Record action blocks SuiteScript or SOAP: find the workflow, limit the lock by context, or skip locked records.",
     publishedAt: "2026-12-25",
