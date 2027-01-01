@@ -170,6 +170,10 @@ export default function SeoPageGeneratorPost() {
         Under Version 1, some sites hit syntax errors when extensions used modern JavaScript. Version 2 runs all JavaScript during rendering, which fixes that, but it also means runtime errors and scripts that never finish can now stop a page from rendering fully. If your store has extensions from several developers, check your main templates (home, category, product) with the V2 log.
       </p>
 
+      <p>
+        If your store needs SEO changes built into the theme or extensions, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
+
       <H2>Other SEO tools in SuiteCommerce</H2>
       <p>
         The page generator is one of several <a href={SEO_TOOLS} className={linkClass}>SEO tools</a> Oracle lists for Commerce sites: image alt text, page titles and meta descriptions through Content Delivery, <Link href="/blogs/suitecommerce-item-urls" className={linkClass}>descriptive item URLs</Link>, a <Link href="/blogs/suitecommerce-sitemap-generator" className={linkClass}>sitemap generator</Link>, <Link href="/blogs/suitecommerce-structured-data" className={linkClass}>JSON-LD structured data</Link> (2020.1 and later), <Link href="/blogs/suitecommerce-robots-txt" className={linkClass}>robots.txt</Link> and Google Analytics 4. If the store is also slow for shoppers, see <Link href="/blogs/suitecommerce-site-slow" className={linkClass}>why a SuiteCommerce site is slow</Link>.

@@ -149,6 +149,10 @@ export default function LoginToSeePricesPost() {
         Override patches replace a whole file, so check whether your theme already changed <code>product_views_price.tpl</code> before you copy Oracle&apos;s version. How patches are applied is covered in our guide to <Link href="/blogs/suitecommerce-checkout-errors" className={linkClass}>SuiteCommerce checkout errors and Oracle&apos;s patches</Link>.
       </p>
 
+      <p>
+        If you want a developer to build login-only pricing or a custom B2B flow, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
+
       <H2>Before you go live</H2>
       <ul className="list-disc pl-6 space-y-2">
         <li>Check a product page, a category page and search results in a private window, logged out.</li>

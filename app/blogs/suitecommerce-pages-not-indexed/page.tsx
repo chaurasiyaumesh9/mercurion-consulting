@@ -137,6 +137,10 @@ export default function PagesNotIndexedPost() {
         <li><strong>One domain.</strong> If www and non-www both work without a primary domain set, Google sees two sites.</li>
       </ul>
 
+      <p>
+        If the fix needs code changes on the store, a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> can make them in an extension or theme.
+      </p>
+
       <H2>After the fix</H2>
       <p>
         Regenerate the sitemap, resubmit it in Search Console, and request indexing for a handful of important URLs. Then give it time and watch the Page indexing report. If pages are indexed but get no clicks, look at titles and descriptions next, and at whether the product data Google reads is complete; see our <Link href="/blogs/suitecommerce-structured-data" className={linkClass}>structured data guide</Link>.

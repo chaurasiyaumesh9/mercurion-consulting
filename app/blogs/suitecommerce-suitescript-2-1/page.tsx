@@ -117,6 +117,10 @@ export default function SuiteCommerceSuiteScriptPost() {
         NetSuite has preferences that run 2.0 and 2.x server scripts on the 2.1 engine. Oracle says <a href={`${ORACLE}/section_157960966997.html`} className={linkClass}>scripts not yet supported in 2.1 are not affected</a>. Even so, turn them on in a sandbox first and place full test orders: guest, logged in, with a promotion, and with each payment and shipping method. Server scripts on the order can change how checkout behaves.
       </p>
 
+      <p>
+        If you want a developer to update your store scripts, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
+
       <H2>What to do now</H2>
       <ul>
         <li>Keep maintaining your store as you do today. Fixes and small changes are fine.</li>

@@ -109,7 +109,7 @@ export default function HireSuiteCommerceDeveloperPost() {
       }}
     >
       <p className="bg-[#EEF7F6] rounded-xl p-6">
-        <strong>Short answer:</strong> Match the developer to the job. Theme work, checkout changes and integrations need different skills. Ask to see SuiteCommerce work, ask how they test and release, and start with one small paid task before you give them a large project.
+        <strong>Short answer:</strong> Match the developer to the job. Theme work, checkout changes and integrations need different skills. Ask to see SuiteCommerce work, ask how they test and release, and start with one small paid task before you give them a large project. If you want us to do the work, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> service.
       </p>
 
       <H2>First, decide what kind of work it is</H2>
@@ -125,7 +125,7 @@ export default function HireSuiteCommerceDeveloperPost() {
         Also find out which product you have. SuiteCommerce is updated by NetSuite, and <a href={`${ORACLE}/section_161730713682.html`} className={linkClass}>you cannot change its source code</a>. SuiteCommerce Advanced gives you the source code, and your team has to manage the upgrades.
       </p>
 
-      <H2>Hiring a SuiteCommerce Advanced developer</H2>
+      <H2>Extra checks for SuiteCommerce Advanced work</H2>
       <p>
         SuiteCommerce Advanced needs a few extra checks, because the developer works with source code and your team owns the upgrades:
       </p>

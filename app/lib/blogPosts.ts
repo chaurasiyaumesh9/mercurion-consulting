@@ -880,7 +880,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "suitecommerce-customization",
     title: "SuiteCommerce Customization: What You Can Change and How",
-    metaTitle: "SuiteCommerce and Advanced (SCA) Customization | Mercurion",
+    metaTitle: "SuiteCommerce Advanced Customization: What You Can Change",
     description:
       "SuiteCommerce and SuiteCommerce Advanced customization: settings, themes, extensions, and how to extend SCA JavaScript, templates and Sass safely.",
     publishedAt: "2026-12-24",
@@ -953,10 +953,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hire-suitecommerce-developer",
-    title: "How to Hire a SuiteCommerce or SuiteCommerce Advanced Developer",
-    metaTitle: "Hire a SuiteCommerce Advanced Developer: 10 Questions",
+    title: "How to Hire for SuiteCommerce Work: 10 Questions to Ask",
+    metaTitle: "Hiring for SuiteCommerce Work: 10 Questions to Ask",
     description:
-      "How to hire a SuiteCommerce or SuiteCommerce Advanced developer: skills each job needs, freelancer or agency, 10 questions to ask and warning signs to avoid.",
+      "Before you hire for SuiteCommerce work: the skills each job needs, freelancer or agency, 10 questions to ask, warning signs and a small first task to try.",
     publishedAt: "2026-12-20",
     updatedAt: "2026-12-26",
   },

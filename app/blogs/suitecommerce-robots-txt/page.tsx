@@ -192,6 +192,10 @@ export default function RobotsTxtPost() {
         Two things trip people up. First, if one of your custom domains is the Primary Web Site URL, create the redirect on that domain. Second, a wildcard cannot redirect one descriptive URL to another. For bulk work, the <a href={REDIRECT_IMPORT} className={linkClass}>import assistant</a> needs the Web Site and Host HTML Files features and the Set Up Web Site permission. If a row matches an existing domain and From URL, the import updates it instead of adding a new one.
       </p>
 
+      <p>
+        If your store needs redirect or SEO changes built, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
+
       <H2>One robots.txt per domain</H2>
       <p>
         If two domains share the same file cabinet root, they would also share one robots.txt, and so one sitemap line. Oracle&apos;s fix is a redirect per domain, for example <code className="[overflow-wrap:anywhere]">www.store1.com/robots.txt</code> to <code>/robots-store1.txt</code>, and the same for the second domain.

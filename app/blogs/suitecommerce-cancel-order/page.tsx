@@ -160,6 +160,10 @@ export default function CancelOrderPost() {
         A SuiteCommerce store wanted to give eligible customers a way to cancel orders without creating unnecessary work for its service team. We added a controlled self-service cancellation option to the storefront, using SuiteCommerce Advanced and SuiteScript.
       </p>
 
+      <p>
+        If you want a developer to build cancellation rules like this for your store, our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page explains how we work.
+      </p>
+
       <H2>What to test before launch</H2>
       <ol>
         <li>An order in each status</li>

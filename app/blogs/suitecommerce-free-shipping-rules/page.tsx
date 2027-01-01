@@ -150,6 +150,10 @@ export default function FreeShippingRulesPost() {
         One store needed free shipping to apply accurately for different customers, locations, order values and products. We configured shipping rules based on the customer address, the cart subtotal and specific cart items, using SuiteCommerce Advanced and Scriptable Cart.
       </p>
 
+      <p>
+        If you want a developer to build shipping rules like these, our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page explains how we work.
+      </p>
+
       <H2>What to test before launch</H2>
       <ol>
         <li>A cart just below, exactly at and just above the amount</li>

@@ -133,6 +133,10 @@ export default function GuestCheckoutPost() {
         Guests have to type their details again on every order. If repeat buyers complain about that, optional registration lets them create an account after the order, and NetSuite adds the details to the existing customer record.
       </p>
 
+      <p>
+        If checkout needs changes beyond the settings, a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> can build them as an extension.
+      </p>
+
       <H2>If the settings and release are fine</H2>
       <ol className="list-decimal pl-6 space-y-2">
         <li>Test in a private browser window, so an old session does not hide the problem.</li>

@@ -155,6 +155,10 @@ export default function ItemUrlsPost() {
         Visitors on an alias domain are then redirected to the primary one, and Oracle says search engines treat that as a 301. Every alias needs a matching CNAME record with your DNS provider.
       </p>
 
+      <p>
+        If your store needs custom URL or redirect work, see our <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> page.
+      </p>
+
       <H2>After you change URLs</H2>
       <p>
         Regenerate the sitemap so it lists the new URLs; our <Link href="/blogs/suitecommerce-sitemap-generator" className={linkClass}>Sitemap Generator guide</Link> covers that. Then check a few changed pages with URL Inspection in Google Search Console, and look at the product data search engines read in our guide to <Link href="/blogs/suitecommerce-structured-data" className={linkClass}>SuiteCommerce structured data</Link>.

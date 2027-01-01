@@ -137,6 +137,10 @@ export default function SecureDomainPost() {
         Oracle pages: <a href={SSL_PATCH} className={linkClass}>SSL patches, including the Elbrus login error</a>; <a href={PRICE_LOGIN} className={linkClass}>Page Not Found on the price login link</a>; <a href={REMOVE_ITEM} className={linkClass}>cart item removal on Site Builder</a>. More on the price login issue in our guide to <Link href="/blogs/suitecommerce-login-to-see-prices" className={linkClass}>Require Login for Pricing</Link>.
       </p>
 
+      <p>
+        If custom code on your store breaks after the switch, a <Link href="/services/suitecommerce-development" className={linkClass}>SuiteCommerce developer</Link> can find and fix it.
+      </p>
+
       <H2>Test before and after</H2>
       <ul className="list-disc pl-6 space-y-2">
         <li>Browse, add to cart and remove an item as a guest and as a logged-in customer.</li>
