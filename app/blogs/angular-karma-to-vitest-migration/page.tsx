@@ -89,7 +89,7 @@ export default function AngularKarmaToVitestPost() {
         alt="Karma to Vitest checks. If the project uses the webpack browser builder, move to the application builder first. If the test target has its own styles, assets or polyfills, move them to a build configuration. If specs use Jasmine, run the refactor schematic and review it. If tests need real layout or browser APIs, add a Vitest browser provider. If CI does not set the CI variable, turn watch mode off in the test command."
         caption="What to check before and during the move."
         desktop={{ width: 800, height: 622 }}
-        mobile={{ width: 360, height: 1075 }}
+        mobile={{ width: 360, height: 1098 }}
       />
 
       <H2>Check the build system first</H2>
