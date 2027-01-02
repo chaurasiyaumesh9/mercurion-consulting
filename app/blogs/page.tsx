@@ -174,6 +174,7 @@ const topics = [
     service: { href: "/services/netsuite-integrations", label: "NetSuite integration services" },
     slugs: [
       "hire-netsuite-integration-developer",
+      "shopify-2027-deadlines-netsuite",
       "celigo-vs-netsuite-connector-shopify",
       "shopify-refund-not-syncing-netsuite",
       "netsuite-item-group-wrong-prices",

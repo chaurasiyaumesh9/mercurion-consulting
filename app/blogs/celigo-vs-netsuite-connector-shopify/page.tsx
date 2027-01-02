@@ -146,6 +146,7 @@ export default function CeligoVsNetSuiteConnectorPost() {
         <li><Link href="/services/celigo-netsuite-integration" className={linkClass}>Celigo NetSuite integration services</Link></li>
         <li><Link href="/blogs/netsuite-item-group-wrong-prices" className={linkClass}>Item group prices wrong on Shopify orders</Link></li>
         <li><Link href="/blogs/celigo-woocommerce-netsuite-integration" className={linkClass}>WooCommerce and NetSuite with Celigo</Link></li>
+        <li><Link href="/blogs/shopify-2027-deadlines-netsuite" className={linkClass}>Shopify 2027 deadlines for NetSuite integrations</Link></li>
       </ul>
     </ArticleLayout>
   );
