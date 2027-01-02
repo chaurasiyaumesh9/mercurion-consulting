@@ -200,6 +200,7 @@ export default function ClientVsUserEventPost() {
         <li><Link href="/blogs/netsuite-sss-usage-limit-exceeded" className={linkClass}>SSS_USAGE_LIMIT_EXCEEDED</Link>: when a script runs out of units.</li>
         <li><Link href="/blogs/netsuite-saved-search-vs-suiteql" className={linkClass}>Saved search vs SuiteQL</Link>: choosing how a script reads data.</li>
         <li><Link href="/blogs/suitescript-2-0-vs-2-1" className={linkClass}>SuiteScript 2.0 vs 2.1</Link>.</li>
+        <li><Link href="/blogs/netsuite-next-customizations" className={linkClass}>NetSuite Next and your customizations</Link>: which scripts to test first.</li>
       </ul>
     </ArticleLayout>
   );

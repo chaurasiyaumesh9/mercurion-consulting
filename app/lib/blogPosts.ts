@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-next-customizations",
+    title: "NetSuite Next and Your Customizations: What to Test First",
+    metaTitle: "NetSuite Next: Will Customizations Work? | Mercurion",
+    description:
+      "Oracle expects scripts to keep working in NetSuite Next, with exceptions. Which ones to review, where to test and how to control access.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/netsuite-next-customizations-share.webp",
+  },
+  {
     slug: "shopify-2027-deadlines-netsuite",
     title: "Shopify 2027 Deadlines: What NetSuite Integrations Must Check",
     metaTitle: "Shopify 2027 Deadlines for NetSuite Users | Mercurion",

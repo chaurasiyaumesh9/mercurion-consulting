@@ -194,6 +194,7 @@ const topics = [
     intro: "SOAP removal, TBA to OAuth 2.0, and what changes in upcoming NetSuite releases.",
     service: { href: "/netsuite-consultant", label: "NetSuite consultant services" },
     slugs: [
+      "netsuite-next-customizations",
       "netsuite-2027-1-changes",
       "netsuite-oauth-2-invalid-grant",
       "netsuite-tba-to-oauth-2",

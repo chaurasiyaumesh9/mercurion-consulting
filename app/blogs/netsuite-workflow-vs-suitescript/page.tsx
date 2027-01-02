@@ -229,6 +229,7 @@ export default function WorkflowVsSuiteScriptPost() {
         <li><Link href="/blogs/netsuite-rcrd-locked-by-wf" className={linkClass}>RCRD_LOCKED_BY_WF</Link>: when a workflow locks the record a script wants to edit.</li>
         <li><Link href="/blogs/suitescript-governance-calculator" className={linkClass}>SuiteScript governance calculator</Link>: check usage units before you build.</li>
         <li><Link href="/blogs/hire-suitescript-developer" className={linkClass}>How to hire a SuiteScript developer</Link>.</li>
+        <li><Link href="/blogs/netsuite-next-customizations" className={linkClass}>NetSuite Next and your customizations</Link>: which scripts to test first.</li>
       </ul>
     </ArticleLayout>
   );
