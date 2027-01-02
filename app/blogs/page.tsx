@@ -85,6 +85,7 @@ const topics = [
     service: { href: "/services/suitescript-development", label: "SuiteScript development services" },
     slugs: [
       "hire-suitescript-developer",
+      "suitescript-1-0-upgrade-same-file",
       "suitescript-1-0-to-2-1-api-map",
       "suitescript-governance-calculator",
       "suitescript-2-0-vs-2-1",

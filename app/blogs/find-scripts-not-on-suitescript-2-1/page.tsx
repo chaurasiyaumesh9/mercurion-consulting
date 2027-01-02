@@ -148,7 +148,7 @@ export default function FindOldScriptsPost() {
       />
       <p>
         Plan the critical scripts first, but practice on simple ones. Oracle also recommends starting with low-complexity scripts.
-        For 1.0 scripts, our <Link href="/blogs/suitescript-1-0-to-2-1-api-map" className={linkClass}>SuiteScript 1.0 to 2.1 API map</Link> shows the 2.1 equivalent of every nlapi and nlobj call.
+        For 1.0 scripts, our <Link href="/blogs/suitescript-1-0-to-2-1-api-map" className={linkClass}>SuiteScript 1.0 to 2.1 API map</Link> shows the 2.1 equivalent of every nlapi and nlobj call. When the code is ready, you can <Link href="/blogs/suitescript-1-0-upgrade-same-file" className={linkClass}>upgrade the script in its existing file</Link>.
       </p>
 
       <H2>Test 2.0 scripts before you change them</H2>

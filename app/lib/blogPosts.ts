@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitescript-1-0-upgrade-same-file",
+    title: "Upgrade a SuiteScript 1.0 Script to 2.1 in the Same File",
+    metaTitle: "Upgrade SuiteScript 1.0 to 2.1 in the Same File | Mercurion",
+    description:
+      "NetSuite now lets you upgrade a SuiteScript 1.0 script to 2.1 by replacing the code in its existing file. Options, limits and safe steps.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/suitescript-same-file-upgrade-share.webp",
+  },
+  {
     slug: "angular-karma-to-vitest-migration",
     title: "Angular Karma to Vitest Migration: Steps and Pitfalls",
     metaTitle: "Angular Karma to Vitest Migration Guide | Mercurion",

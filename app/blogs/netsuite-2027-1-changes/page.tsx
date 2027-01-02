@@ -170,6 +170,7 @@ export default function NetSuite20271Post() {
         <li><Link href="/blogs/netsuite-oauth-2-invalid-grant" className={linkClass}>Fixing OAuth 2.0 invalid_grant errors</Link></li>
         <li><Link href="/blogs/netsuite-soap-to-rest-migration" className={linkClass}>NetSuite SOAP to REST migration</Link></li>
         <li><Link href="/blogs/find-scripts-not-on-suitescript-2-1" className={linkClass}>How to find scripts that are not on SuiteScript 2.1</Link></li>
+        <li><Link href="/blogs/suitescript-1-0-upgrade-same-file" className={linkClass}>Upgrading a SuiteScript 1.0 script in the same file</Link></li>
       </ul>
     </ArticleLayout>
   );
