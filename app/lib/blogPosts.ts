@@ -926,10 +926,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "netsuite-2027-1-changes",
     title: "NetSuite 2027.1: What Will Break and How to Check",
-    metaTitle: "NetSuite 2027.1 Changes: What Will Break | Mercurion",
+    metaTitle: "NetSuite 2027.1: Release Date, Changes and What Breaks",
     description:
       "What breaks in NetSuite 2027.1: NLAuth stops, new TBA and SOAP integrations end, PKCE and 2FA become required. How to check your account and what to fix first.",
     publishedAt: "2026-12-24",
+    updatedAt: "2027-01-02",
     shareImage: "/blog/netsuite-2027-1-changes-share.webp",
   },
   {

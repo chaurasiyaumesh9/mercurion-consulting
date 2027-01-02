@@ -76,7 +76,7 @@ const faqs = [
   {
     question: "When is NetSuite 2027.1 released?",
     answer:
-      "Upgrades are scheduled account by account. Check the New Release portlet on your NetSuite home page for your Release Preview and upgrade dates.",
+      "There is no single date. NetSuite upgrades accounts one by one. Your upgrade date is in the New Release portlet on your production home page, and your sandbox is upgraded within 7 days after production.",
   },
 ];
 
@@ -133,6 +133,23 @@ export default function NetSuite20271Post() {
       </ul>
       <p>
         That makes 2027.1 a warning, not a deadline, for most accounts. The bigger date is 2028.2, when SOAP is removed, all scripts must use SuiteScript 2.1, and TBA support is planned to end.
+      </p>
+
+      <H2>When does NetSuite 2027.1 reach your account?</H2>
+      <p>
+        NetSuite upgrades accounts one by one, so there is no single release date. Oracle gives each account its own date. Here is where to find yours and how to prepare, from Oracle&apos;s <a href={`${ORACLE}/article_1120120832.html`} className={linkClass}>upgrade FAQ</a> and <a href={`${ORACLE}/section_4471776042.html`} className={linkClass}>Release Preview guide</a>.
+      </p>
+      <ul>
+        <li><strong>Your upgrade date:</strong> shown in the New Release portlet on your production home page. If you do not see it, click Personalize on the home page and add New Release from the Standard Content tab.</li>
+        <li><strong>Your current version:</strong> shown at the bottom of your home page.</li>
+        <li><strong>Release Preview:</strong> an administrator requests it at Setup &gt; Company &gt; Release Preview. Oracle says it takes about 5 to 7 calendar days to create, and it ends on the day your production account is upgraded.</li>
+        <li><strong>Sandbox:</strong> upgraded within 7 days after production. A sandbox refresh fails if it does not finish before the scheduled upgrade starts, so do not request one close to the date.</li>
+        <li><strong>A different date:</strong> you can reschedule the upgrade with Customer-Scheduled Maintenance.</li>
+      </ul>
+
+      <H2>Where are the NetSuite 2027.1 release notes?</H2>
+      <p>
+        Oracle publishes the release notes for each version in the NetSuite Help Center, under What&apos;s New. Before a release, it first posts <a href={`${ORACLE}/chapter_N3859207.html`} className={linkClass}>Sneak Peeks</a>, which Oracle says are subject to change. The 2027.1 changes on this page come from Oracle&apos;s <a href={AUTH_NOTES} className={linkClass}>authentication notes</a>, which are already published. Check the full release notes again when your Release Preview is ready.
       </p>
 
       <H2>A simple order of work</H2>
