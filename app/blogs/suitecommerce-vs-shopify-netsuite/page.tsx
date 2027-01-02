@@ -140,6 +140,7 @@ export default function SuiteCommerceVsShopifyPost() {
         <li><Link href="/services/shopify-netsuite-integration" className={linkClass}>Shopify NetSuite integration services</Link></li>
         <li><Link href="/blogs/suitecommerce-advanced-to-suitecommerce" className={linkClass}>SuiteCommerce migration: SCA to SuiteCommerce and back</Link></li>
         <li><Link href="/blogs/common-suitecommerce-mistakes" className={linkClass}>Common SuiteCommerce mistakes</Link></li>
+        <li><Link href="/blogs/suitecommerce-cookie-consent" className={linkClass}>SuiteCommerce cookie consent setup</Link></li>
       </ul>
     </ArticleLayout>
   );

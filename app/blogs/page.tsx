@@ -43,6 +43,7 @@ const topics = [
     intro: "Store setup, customization, upgrades, checkout and performance.",
     service: { href: "/services/suitecommerce-development", label: "SuiteCommerce development services" },
     slugs: [
+      "suitecommerce-cookie-consent",
       "suitecommerce-vs-shopify-netsuite",
       "suitecommerce-angular-hybrid-frontend",
       "common-suitecommerce-mistakes",

@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "suitecommerce-cookie-consent",
+    title: "SuiteCommerce Cookie Consent: Banner and Setup Guide",
+    metaTitle: "SuiteCommerce Cookie Consent Setup Guide | Mercurion",
+    description:
+      "SuiteCommerce has two cookie tools: the standard banner and the SC Cookie Consent extension. How to choose, set up and test each one.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/suitecommerce-cookie-consent-share.webp",
+  },
+  {
     slug: "netsuite-failed-to-submit-job-request-1",
     title: "FAILED_TO_SUBMIT_JOB_REQUEST_1 in NetSuite: Causes and Fixes",
     metaTitle: "FAILED_TO_SUBMIT_JOB_REQUEST_1: Failed to Submit Job Request",
