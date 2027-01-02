@@ -141,6 +141,7 @@ export default function SuiteCommerceVsShopifyPost() {
         <li><Link href="/blogs/suitecommerce-advanced-to-suitecommerce" className={linkClass}>SuiteCommerce migration: SCA to SuiteCommerce and back</Link></li>
         <li><Link href="/blogs/common-suitecommerce-mistakes" className={linkClass}>Common SuiteCommerce mistakes</Link></li>
         <li><Link href="/blogs/suitecommerce-cookie-consent" className={linkClass}>SuiteCommerce cookie consent setup</Link></li>
+        <li><Link href="/suitecommerce-checkout-customization" className={linkClass}>SuiteCommerce checkout customization services</Link></li>
       </ul>
     </ArticleLayout>
   );
