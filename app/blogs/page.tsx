@@ -160,6 +160,7 @@ const topics = [
       "netsuite-sss-request-limit-exceeded",
       "netsuite-sss-missing-reqd-argument",
       "netsuite-sss-author-must-be-employee",
+      "netsuite-failed-to-submit-job-request-1",
       "netsuite-split-sales-order",
       "netsuite-ai-connector-permissions",
     ],

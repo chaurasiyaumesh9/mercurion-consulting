@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-failed-to-submit-job-request-1",
+    title: "FAILED_TO_SUBMIT_JOB_REQUEST_1 in NetSuite: Causes and Fixes",
+    metaTitle: "FAILED_TO_SUBMIT_JOB_REQUEST_1: Failed to Submit Job Request",
+    description:
+      "FAILED_TO_SUBMIT_JOB_REQUEST_1 means NetSuite rejected a script's scheduled or map/reduce submit. Check deployments, status and roles.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/netsuite-failed-to-submit-job-request-1-share.webp",
+  },
+  {
     slug: "netsuite-sss-author-must-be-employee",
     title: "SSS_AUTHOR_MUST_BE_EMPLOYEE in NetSuite: Causes and Fixes",
     metaTitle: "SSS_AUTHOR_MUST_BE_EMPLOYEE: NetSuite Fix | Mercurion",

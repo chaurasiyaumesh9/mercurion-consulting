@@ -181,6 +181,7 @@ export default function MapReduceVsScheduledPost() {
         <li><Link href="/blogs/netsuite-sss-time-limit-exceeded" className={linkClass}>SSS_TIME_LIMIT_EXCEEDED</Link>: when a script runs too long.</li>
         <li><Link href="/blogs/suitescript-client-vs-user-event-script" className={linkClass}>Client script vs user event script</Link>: where form and record logic should run.</li>
         <li><Link href="/blogs/suitescript-2-0-vs-2-1" className={linkClass}>SuiteScript 2.0 vs 2.1</Link>.</li>
+        <li><Link href="/blogs/netsuite-failed-to-submit-job-request-1" className={linkClass}>FAILED_TO_SUBMIT_JOB_REQUEST_1</Link>: a script could not start a background job.</li>
       </ul>
     </ArticleLayout>
   );

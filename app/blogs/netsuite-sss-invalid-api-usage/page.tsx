@@ -137,6 +137,7 @@ export default function InvalidApiUsagePost() {
         <li><Link href="/blogs/netsuite-sss-missing-reqd-argument" className={linkClass}>SSS_MISSING_REQD_ARGUMENT</Link>: a required argument such as fieldId is missing.</li>
         <li><Link href="/blogs/suitescript-2-0-vs-2-1" className={linkClass}>SuiteScript 2.0 vs 2.1</Link>: what changes when you move scripts to 2.1.</li>
         <li><Link href="/blogs/netsuite-error-codes" className={linkClass}>All NetSuite error codes</Link> we have written about.</li>
+        <li><Link href="/blogs/netsuite-failed-to-submit-job-request-1" className={linkClass}>FAILED_TO_SUBMIT_JOB_REQUEST_1</Link>: a script could not start a background job.</li>
       </ul>
     </ArticleLayout>
   );
