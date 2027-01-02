@@ -158,6 +158,10 @@ export default function AngularUpgradePost() {
         <li>The production build on the real server, not only on your laptop</li>
       </ul>
 
+      <p>
+        Still running Karma? Plan that as its own step with our <Link href="/blogs/angular-karma-to-vitest-migration" className={linkClass}>Karma to Vitest migration guide</Link>.
+      </p>
+
       <H2>If you are further behind</H2>
       <p>
         The same rule applies from any version: one major version at a time, with a test after each. An app on AngularJS (1.x) is different. That is a migration, not an update. See <Link href="/services/angular-consultant" className={linkClass}>how we handle Angular upgrades and AngularJS migrations</Link>.

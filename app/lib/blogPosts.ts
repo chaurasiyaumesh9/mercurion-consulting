@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "angular-karma-to-vitest-migration",
+    title: "Angular Karma to Vitest Migration: Steps and Pitfalls",
+    metaTitle: "Angular Karma to Vitest Migration Guide | Mercurion",
+    description:
+      "Move an Angular app from Karma and Jasmine to Vitest: build system, angular.json changes, the refactor schematic, spies, fakeAsync and CI.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/angular-karma-to-vitest-share.webp",
+  },
+  {
     slug: "suitecommerce-cookie-consent",
     title: "SuiteCommerce Cookie Consent: Banner and Setup Guide",
     metaTitle: "SuiteCommerce Cookie Consent Setup Guide | Mercurion",

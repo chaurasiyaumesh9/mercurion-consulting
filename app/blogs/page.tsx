@@ -204,7 +204,7 @@ const topics = [
     name: "Angular",
     intro: "Upgrading and maintaining Angular applications.",
     service: { href: "/services/angular-consultant", label: "Angular consulting services" },
-    slugs: ["suitecommerce-angular-hybrid-frontend", "angular-20-to-22-upgrade"],
+    slugs: ["angular-karma-to-vitest-migration", "suitecommerce-angular-hybrid-frontend", "angular-20-to-22-upgrade"],
   },
 ];
 
