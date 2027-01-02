@@ -7,11 +7,15 @@ const services = [
       "Storefront customization across checkout, cart, PLP, and PDP; SCA theme and extension development; and controlled version upgrades for production eCommerce sites.",
     href: "/services/suitecommerce-development",
     linkLabel: "Explore SuiteCommerce development",
+    extraHref: "/services/suitecommerce-consultant",
+    extraLabel: "SuiteCommerce consultant",
   },
   {
     title: "SuiteScript Development",
     description:
       "SuiteScript 2.x development including Map/Reduce, Scheduled, Suitelet, User Event, Client Scripts, and Scriptable Cart automation.",
+    href: "/services/suitescript-development",
+    linkLabel: "Explore SuiteScript development",
   },
   {
     title: "NetSuite System Integrations",
@@ -24,6 +28,8 @@ const services = [
     title: "Angular Frontend Engineering",
     description:
       "A complementary capability for teams modernizing storefront or internal-tool frontends alongside NetSuite, backed by enterprise tax-compliance application delivery using ngRx, RxJS, and ag-grid.",
+    href: "/services/angular-consultant",
+    linkLabel: "Explore Angular consulting",
   },
 ];
 
@@ -52,16 +58,22 @@ export function ConsultingServices() {
                   {service.description}
                 </p>
               </div>
-              {"href" in service && service.href && (
-                <div>
+              <div className="flex flex-wrap items-center gap-x-6">
+                <Link
+                  href={service.href}
+                  className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
+                >
+                  {service.linkLabel}
+                </Link>
+                {"extraHref" in service && service.extraHref && (
                   <Link
-                    href={service.href}
+                    href={service.extraHref}
                     className="min-h-11 inline-flex items-center font-bold text-[#0F766E] hover:text-[#0F3D3E] transition-colors"
                   >
-                    {service.linkLabel}
+                    {service.extraLabel}
                   </Link>
-                </div>
-              )}
+                )}
+              </div>
             </article>
           ))}
         </div>

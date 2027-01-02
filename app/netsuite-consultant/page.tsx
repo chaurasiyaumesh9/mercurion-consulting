@@ -53,11 +53,11 @@ const services = [
     link: "Explore SuiteCommerce development",
   },
   {
-    title: "SuiteCommerce consulting",
+    title: "SuiteCommerce consultant",
     description:
       "Help deciding what to build: SuiteCommerce or SCA, when to upgrade, apps or custom work, and what to fix first.",
     href: "/services/suitecommerce-consultant",
-    link: "Explore SuiteCommerce consulting",
+    link: "Explore our SuiteCommerce consultant service",
   },
   {
     title: "SuiteCommerce support",
