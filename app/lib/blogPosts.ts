@@ -14,6 +14,15 @@ export type BlogPost = {
 // Newest first. Adding a post here puts it on /blogs, the homepage and the sitemap.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "netsuite-suiteql-pagination",
+    title: "NetSuite SuiteQL Pagination: Row Limits and How to Page",
+    metaTitle: "NetSuite SuiteQL Pagination and Limits | Mercurion",
+    description:
+      "NetSuite SuiteQL pagination: the 5,000 and 100,000 row limits, runSuiteQLPaged in SuiteScript, REST limit and offset, and larger result sets.",
+    publishedAt: "2027-01-02",
+    shareImage: "/blog/netsuite-suiteql-pagination-share.webp",
+  },
+  {
     slug: "netsuite-next-customizations",
     title: "NetSuite Next and Your Customizations: What to Test First",
     metaTitle: "NetSuite Next: Will Customizations Work? | Mercurion",

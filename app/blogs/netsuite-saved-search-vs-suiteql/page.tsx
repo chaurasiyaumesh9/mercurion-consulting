@@ -190,6 +190,7 @@ export default function SavedSearchVsSuiteQLPost() {
 
       <H2>Related guides</H2>
       <ul className="list-disc pl-6 space-y-2 [overflow-wrap:anywhere]">
+        <li><Link href="/blogs/netsuite-suiteql-pagination" className={linkClass}>SuiteQL pagination</Link>: row limits and paging loops.</li>
         <li><Link href="/blogs/netsuite-sss-search-timeout" className={linkClass}>SSS_SEARCH_TIMEOUT</Link>: when a search runs too long.</li>
         <li><Link href="/blogs/netsuite-invalid-search" className={linkClass}>INVALID_SEARCH</Link>: when a saved search can&apos;t be loaded or run.</li>
         <li><Link href="/blogs/suitescript-map-reduce-vs-scheduled-script" className={linkClass}>Map/reduce vs scheduled script</Link>: where to run large queries.</li>

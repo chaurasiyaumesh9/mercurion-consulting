@@ -93,6 +93,7 @@ const topics = [
       "suitescript-client-vs-user-event-script",
       "netsuite-workflow-vs-suitescript",
       "netsuite-saved-search-vs-suiteql",
+      "netsuite-suiteql-pagination",
       "find-scripts-not-on-suitescript-2-1",
       "netsuite-error-codes",
       "netsuite-csv-import-errors",
